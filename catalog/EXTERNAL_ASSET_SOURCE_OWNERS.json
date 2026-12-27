@@ -117,6 +117,55 @@
       "sourceUrl": "https://github.com/ravaunrichards/Tikora-References",
       "relationship": "master-provenance-registry",
       "policy": "Canonical source manifest, source pins, hashes and route assignments; not an original art delivery store."
+    },
+    {
+      "domain": "authentication-reference",
+      "owner": "ravaunrichards/Tikora-Authentication-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-Authentication-References",
+      "relationship": "technical-reference-only",
+      "policy": "Reference material only. Existing TIKORA authentication remains canonical; do not create parallel identity."
+    },
+    {
+      "domain": "database-reference",
+      "owner": "ravaunrichards/Tikora-Database-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-Database-References",
+      "relationship": "technical-reference-only",
+      "policy": "Schema evidence only. No migrations or database creation from this asset repository."
+    },
+    {
+      "domain": "api-reference",
+      "owner": "ravaunrichards/Tikora-API-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-API-References",
+      "relationship": "technical-reference-only",
+      "policy": "API docs and test references only. No secrets or invented endpoint contracts."
+    },
+    {
+      "domain": "security-reference",
+      "owner": "ravaunrichards/Tikora-Security-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-Security-References",
+      "relationship": "technical-reference-only",
+      "policy": "Security and privacy design references only. Preserve production security controls."
+    },
+    {
+      "domain": "infrastructure-reference",
+      "owner": "ravaunrichards/Tikora-Infrastructure-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-Infrastructure-References",
+      "relationship": "technical-reference-only",
+      "policy": "Deployment and infrastructure documentation only. Do not provision duplicate services."
+    },
+    {
+      "domain": "vehicle-game-reference",
+      "owner": "ravaunrichards/Tikora_Cars",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora_Cars",
+      "relationship": "rights-and-format-review-required",
+      "policy": "Treat vehicle/game media as unverified. No import into commercial originals until format, provenance and redistribution rights are proven."
+    },
+    {
+      "domain": "temporary-gift-video-reference",
+      "owner": "ravaunrichards/Temporary-animations-gifts-references-live-gifts",
+      "sourceUrl": "https://github.com/ravaunrichards/Temporary-animations-gifts-references-live-gifts",
+      "relationship": "historical-reference-source-unavailable",
+      "policy": "Repository returned 404 during the 27 December 2026 audit. Preserve known reference paths only; do not invent or substitute missing bytes."
     }
   ]
 }
