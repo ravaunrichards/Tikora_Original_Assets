@@ -1,7 +1,7 @@
 """Build original TIKORA LIVE gift prototypes with Blender.
 Run: blender -b --python tooling/blender/build_gift_assets.py
 Outputs: build/gifts/<asset-id>/{source.blend,model.glb,preview.png,manifest.json}
-These are original procedural prototype models, not final human-art-directed hero assets.
+These are original procedural prototype models, not final human-art-directed hero assets. Minimal Linux CI workers must install EGL/OpenGL runtime libraries before launching Blender.
 """
 import bpy, math, json, os, hashlib, platform
 from mathutils import Vector
