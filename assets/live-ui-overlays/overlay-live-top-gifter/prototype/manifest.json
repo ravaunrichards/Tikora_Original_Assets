@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "overlay-live-top-gifter",
+  "collection": "live-ui-overlays",
+  "displayName": "LIVE Top Gifter Overlay",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3694784,
+      "sha256": "45a46c8f86546c21fef21ae8bfe10c39b74e9ee5190ba7a027f88b6ce79924ff"
+    },
+    "model.glb": {
+      "bytes": 1185388,
+      "sha256": "3edf3f9438220ebbc9c60289ae51c141be488526d29496b2b8874b2fdf3fd431"
+    },
+    "preview.png": {
+      "bytes": 780630,
+      "sha256": "fefbf1ee891276920584eeab731af9507c9a10c364f5fdb76f9a507a60a693fe"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}

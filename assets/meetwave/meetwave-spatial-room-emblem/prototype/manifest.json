@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "meetwave-spatial-room-emblem",
+  "collection": "meetwave",
+  "displayName": "MeetWave Spatial Room Emblem",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2550816,
+      "sha256": "75a7da27e8c22e11f3b4d860a83e5ad332eb6e678777dc8c1406e076b4b9ad61"
+    },
+    "model.glb": {
+      "bytes": 624980,
+      "sha256": "0e2e5a76f2c1e5ba446d2c60eb929a5d4c6daafd3948dc1144ba3facdb95d2bb"
+    },
+    "preview.png": {
+      "bytes": 808651,
+      "sha256": "eea67e684af91589eed7a027c0307ddffa44690ffc3fa4cfbed7e329423f120b"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "live-effect-battle-victory",
+  "collection": "live-effects",
+  "displayName": "Battle Victory Sequence",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3418896,
+      "sha256": "55419bc840e1e6564a3ebe1ef904fda21229594cbb7fdbd5c744ee7ddb3ff429"
+    },
+    "model.glb": {
+      "bytes": 1131344,
+      "sha256": "476796573197628db4c647853575463c981515bcdefa4f55586bedc044071cde"
+    },
+    "preview.png": {
+      "bytes": 774721,
+      "sha256": "98a1807c13ef83ee9d6280311b406ba8615369f0b522a222f6a49dac337814ae"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}

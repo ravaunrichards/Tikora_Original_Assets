@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "academy-masterclass-emblem",
+  "collection": "academy",
+  "displayName": "Academy Masterclass Emblem",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 1682316,
+      "sha256": "fa6dafaeb378c956278f3182616e6b3aad5f80015351f5a49e090decaab72c8d"
+    },
+    "model.glb": {
+      "bytes": 413820,
+      "sha256": "a78818f178f4483d2d3b9c85e4e314a50bcfd9f0feaa01ee7c701dabc8a8b7ca"
+    },
+    "preview.png": {
+      "bytes": 722379,
+      "sha256": "f011e8db598e52c237db5c68b017cc2a7c00a9b36aadb5be46315b5e4f944d4c"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}

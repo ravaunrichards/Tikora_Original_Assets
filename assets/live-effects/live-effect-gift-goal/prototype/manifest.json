@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "live-effect-gift-goal",
+  "collection": "live-effects",
+  "displayName": "Gift Goal Completion",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2215988,
+      "sha256": "8b306adca9adf6eb547ba83e2f5444ae24b78f76697534dce0fa3cfd1925e194"
+    },
+    "model.glb": {
+      "bytes": 617488,
+      "sha256": "40528cb01f1c88fd3a3c0b0c0a3842147004e49d635b4b98d630f63d06a23703"
+    },
+    "preview.png": {
+      "bytes": 783339,
+      "sha256": "97c00dafe6878c34aee7e530605e06e33b7b2289506baf96156f16446860abed"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}

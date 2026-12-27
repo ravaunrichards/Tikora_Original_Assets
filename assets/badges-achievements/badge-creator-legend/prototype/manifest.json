@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "badge-creator-legend",
+  "collection": "badges-achievements",
+  "displayName": "Creator Legend Badge",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 1849596,
+      "sha256": "6e14efd0173769796ca6a8cb2b6da38863a29737ac039f146b738c69f8b4e9d3"
+    },
+    "model.glb": {
+      "bytes": 427788,
+      "sha256": "d087336692b998ced06d74f762d4650bc60952919cd279b69c4129319892a562"
+    },
+    "preview.png": {
+      "bytes": 721922,
+      "sha256": "d91f01752a93430ede0303497c344050be6a639bcfff452f7df63cefe25c7ff5"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}

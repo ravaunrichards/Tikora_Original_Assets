@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "live-effect-gift-combo",
+  "collection": "live-effects",
+  "displayName": "Gift Combo Celebration",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2707872,
+      "sha256": "913a5c8c9c3bae0a190eba3cde811cb44cfd37ecbd1038bf9938dc7548412b4f"
+    },
+    "model.glb": {
+      "bytes": 728792,
+      "sha256": "91ae14169e53f7cb7ea8e5731b25da76b044d9c6b4211a3c6051010667fc0ce5"
+    },
+    "preview.png": {
+      "bytes": 860943,
+      "sha256": "6ed4613d09b2cec51cf1094373516e9535db6cfe6857b9426e38a3a6c2f164a9"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}

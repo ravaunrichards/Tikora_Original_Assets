@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "commerce-prism-coin",
+  "collection": "commerce-wallet",
+  "displayName": "TIKORA Prism Coin",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 1924872,
+      "sha256": "dad4855014b67eb37b32b6b16770d8a5fdfee224749b38dac8e5cb13e56dd0d8"
+    },
+    "model.glb": {
+      "bytes": 477328,
+      "sha256": "7bace185d4ce0353f752c1977807f67edfaa8916f7058eb4b43f868fd1c49334"
+    },
+    "preview.png": {
+      "bytes": 775469,
+      "sha256": "305678cae93b98063571295d8f0d5c85a4823838cb9add70a9a182f7dad911dd"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}

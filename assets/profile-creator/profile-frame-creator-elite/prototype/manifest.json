@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "profile-frame-creator-elite",
+  "collection": "profile-creator",
+  "displayName": "Creator Elite Frame",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2068752,
+      "sha256": "043b5b899f532fde407fc7dd4b6a0934744e9b5a034f234fa0d58b9170aaed66"
+    },
+    "model.glb": {
+      "bytes": 470148,
+      "sha256": "49a065c563080e5e224c856edab1c120ba525e30c20e90bafa1ed6d2865aa09d"
+    },
+    "preview.png": {
+      "bytes": 737821,
+      "sha256": "8916f02630bd2d291fb45f8ee9be0f619f7ac2be730a4f433f0e9a05d93c18c0"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}

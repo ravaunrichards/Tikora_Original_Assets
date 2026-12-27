@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "reaction-prism-heart",
+  "collection": "social-reactions",
+  "displayName": "Prism Heart Reaction",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 1737688,
+      "sha256": "3077ed3180dc8ae36f11f85deb3ddfd5e71642b43ae80c405a919a7e377ce20c"
+    },
+    "model.glb": {
+      "bytes": 393348,
+      "sha256": "2bbfffde007e27a1d52431d4121f4d9ca078112da890378774d78e53eefe1062"
+    },
+    "preview.png": {
+      "bytes": 743769,
+      "sha256": "ad1279e0d71d5a9568b99ae2f380fe6123569a2f64b1866e170143859098c8ee"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}

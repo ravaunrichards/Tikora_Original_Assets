@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "gamewave-holographic-controller",
+  "collection": "gamewave",
+  "displayName": "GameWave Holographic Controller",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_collection_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2800296,
+      "sha256": "95aa975af3eeffeb2a5347f11455a3bf576dbdf75a2673343d4a697b3399b18b"
+    },
+    "model.glb": {
+      "bytes": 1057956,
+      "sha256": "c166889ccf15a216ead6e5730893331adcd007e2875c5c74728562d248f2bb89"
+    },
+    "preview.png": {
+      "bytes": 722332,
+      "sha256": "6107fd77364a2ba3ad0727d17e7a40d83893f259985d6d1892a10f627a09b641"
+    }
+  },
+  "qualityNote": "Original procedural concept prototype only. Requires human art direction, detailed refinement, animation/audio where relevant, accessibility, device performance, rights and integration approval before production."
+}
