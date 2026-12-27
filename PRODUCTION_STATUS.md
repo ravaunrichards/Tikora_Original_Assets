@@ -1,22 +1,36 @@
 # Production Status
 
-## Current deliverable boundary
+**Current state:** Standalone repository foundation restored and organized. Production asset completion is still in progress.
 
-This repository contains the original asset library foundation and an automated Blender pipeline for five independently authored TIKORA gift prototypes. The pipeline generates editable `.blend` sources, GLB runtime models, transparent PNG previews and SHA-256 manifests.
+## Present in this repository
 
-These procedural models are prototype geometry, not final photorealistic hero assets. They are deliberately labeled `prototype` and are not production-enabled. Final approval still requires professional sculpting/material refinement, animation clips, original sound masters, mobile/desktop performance tests, accessibility review, rights review and integration QA.
+- Asset taxonomy, art direction and review standards.
+- Production catalogue, historical reference gift index and reference-twin map.
+- Source repository audit, rights boundaries, and TIKORA integration contract.
+- Five independently authored gift prototype briefs.
+- Blender procedural prototype generator and build-package validator.
+- Catalogue/provenance validator, JSON schemas and GitHub Actions workflows.
+
+## What the pipeline produces
+
+The Blender workflow builds editable `.blend` sources, GLB models, transparent PNG previews and SHA-256 manifests for five procedural gift prototypes. The workflow publishes these as a temporary build artifact; it does not automatically approve or deploy them to TIKORA production.
+
+These procedural models are prototype geometry, not final photorealistic hero assets. They require professional modeling/material refinement, authored animation clips, original sound masters, mobile/desktop performance tests, accessibility review, rights review and integration QA.
 
 ## Build and validate
 
-From repository root:
+From the repository root:
 
 ```bash
-blender --background --python assets/tikora-original-assets/tooling/blender/build_gift_assets.py
-python3 assets/tikora-original-assets/tooling/validate_gift_build.py
+python tooling/validate_library.py
+blender --background --python tooling/blender/build_gift_assets.py
+python3 tooling/validate_gift_build.py
 ```
 
-GitHub Actions runs the same pipeline and publishes a 30-day artifact. The workflow does not deploy assets to TIKORA production or alter the wallet/gift ledger.
+GitHub Actions provides:
+- **Asset Library Validation** — checks catalogue structure and provenance on relevant pushes and pull requests.
+- **Build Gift Asset Prototypes** — builds and validates the five procedural prototypes and uploads a 30-day workflow artifact.
 
 ## Safe production rule
 
-Only assets with status `approved`, `optimized` and `integrated`, complete provenance and a verified QA record may be served in production. Prototype outputs remain excluded from the production catalogue.
+Only assets with status `approved`, `optimized` and `integrated`, complete provenance and a verified QA record may be served in production. Prototype outputs remain excluded from the production catalogue. Do not introduce a parallel TIKORA identity, wallet, gift ledger or storage project.
