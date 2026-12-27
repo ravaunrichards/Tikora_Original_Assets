@@ -11,7 +11,7 @@ on:
       - ".github/workflows/build-gift-prototypes.yml"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -34,6 +34,30 @@ jobs:
 
       - name: Verify files, manifests, checksums and GLB headers
         run: python3 tooling/validate_gift_build.py
+
+      - name: Commit generated prototype sources and exports
+        run: |
+          set -euo pipefail
+          for asset_id in \
+            gift-abyssal-sovereign \
+            gift-veloce-aether-gt \
+            gift-embermane-crown \
+            gift-astral-meridian \
+            gift-tempest-regent
+          do
+            destination="assets/live-gifts/${asset_id}/prototype"
+            mkdir -p "$destination"
+            cp -a "build/gifts/${asset_id}/." "$destination/"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live-gifts/*/prototype/
+          if git diff --cached --quiet; then
+            echo "Prototype files already match the repository."
+          else
+            git commit -m "Build and publish TIKORA original gift prototype packages"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
 
       - name: Publish prototype package
         uses: actions/upload-artifact@v4
