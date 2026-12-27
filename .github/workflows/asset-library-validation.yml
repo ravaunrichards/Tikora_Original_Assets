@@ -1,0 +1,33 @@
+name: Asset Library Validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "catalog/**"
+      - "tooling/validate_library.py"
+      - ".github/workflows/asset-library-validation.yml"
+  pull_request:
+    paths:
+      - "catalog/**"
+      - "tooling/validate_library.py"
+      - ".github/workflows/asset-library-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate catalogue and provenance
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate asset library
+        run: python tooling/validate_library.py
