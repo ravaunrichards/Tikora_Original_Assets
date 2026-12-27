@@ -2,7 +2,7 @@
 """Validate the original procedural TIKORA sound cue package."""
 import hashlib,json,sys,wave
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 MANIFEST=ROOT/"assets/sound-effects/procedural-original/manifest.json"
 errors=[]
 try:
