@@ -101,6 +101,26 @@ def validate() -> list[str]:
     except (OSError, json.JSONDecodeError, AttributeError) as exc:
         fail(f"unable to validate feature matrix: {exc}", errors)
 
+    owners_path = ROOT / "catalog" / "EXTERNAL_ASSET_SOURCE_OWNERS.json"
+    try:
+        owners = json.loads(owners_path.read_text(encoding="utf-8"))
+        if owners.get("defaultVariant") != "tikora-original":
+            fail("external source owner registry default variant must remain tikora-original", errors)
+        if owners.get("runtimeVariantSwitchingEnabled") is not False:
+            fail("reference switching must remain disabled until integration and rights approval", errors)
+        sources = owners.get("sources")
+        if not isinstance(sources, list) or not sources:
+            fail("external asset source owner registry must contain sources", errors)
+        else:
+            domain_ids = [entry.get("domain") for entry in sources]
+            if len(domain_ids) != len(set(domain_ids)) or any(not value for value in domain_ids):
+                fail("external source owner domains must be present and unique", errors)
+            for entry in sources:
+                if not entry.get("owner") or not entry.get("sourceUrl") or not entry.get("relationship"):
+                    fail("external source owner entries require owner, sourceUrl and relationship", errors)
+    except (OSError, json.JSONDecodeError, AttributeError) as exc:
+        fail(f"unable to validate external source owner registry: {exc}", errors)
+
     return errors
 
 if __name__ == "__main__":
