@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27",
+  "defaultVariant": "tikora-original",
+  "referenceVariantPolicy": "research-only-until-rights-approved",
+  "runtimeVariantSwitchingEnabled": false,
+  "principle": "One canonical owner per asset domain. This repository owns newly authored shared originals and twin mappings; it does not create duplicate storage, identity, database, wallet or media registries.",
+  "sources": [
+    {
+      "domain": "production-runtime",
+      "owner": "ravaunrichards/Tikora",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora",
+      "relationship": "runtime-integration-source-of-truth",
+      "policy": "Integrate approved assets through existing APIs, authenticated session and existing storage. Preserve existing wallet, ledger and gift transaction flow."
+    },
+    {
+      "domain": "brand-identity",
+      "owner": "ravaunrichards/TIKORA_SOCIAL_PLATFORM_BRAND_KIT",
+      "sourceUrl": "https://github.com/ravaunrichards/TIKORA_SOCIAL_PLATFORM_BRAND_KIT",
+      "relationship": "canonical-brand-source",
+      "policy": "Use exact approved wordmark and symbol files. Do not redraw, recolor or approximate the source logo."
+    },
+    {
+      "domain": "premium-3d-icons",
+      "owner": "ravaunrichards/Premium-3D-icon-library",
+      "sourceUrl": "https://github.com/ravaunrichards/Premium-3D-icon-library",
+      "relationship": "canonical-icon-library",
+      "policy": "Extend through its renderer/catalogue owner; don't copy its binary assets into shared-ui."
+    },
+    {
+      "domain": "characters",
+      "owner": "ravaunrichards/Tikora-Characters-",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-Characters-",
+      "relationship": "canonical-character-registry",
+      "policy": "One shared identity registry with ownership, licensing, consent and access controls."
+    },
+    {
+      "domain": "themes",
+      "owner": "ravaunrichards/Tikora_Themes",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora_Themes",
+      "relationship": "canonical-theme-library",
+      "policy": "Link theme IDs and source assets; no unmanaged copies."
+    },
+    {
+      "domain": "wallpapers",
+      "owner": "ravaunrichards/Tikora_Wallpaper",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora_Wallpaper",
+      "relationship": "canonical-wallpaper-library",
+      "policy": "Link wallpaper IDs and source assets; no unmanaged copies."
+    },
+    {
+      "domain": "system-sounds",
+      "owner": "ravaunrichards/Tikora_System_Sound",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora_System_Sound",
+      "relationship": "canonical-system-audio-library",
+      "policy": "Link approved system audio records; verify binary presence, licenses, codecs and normalization before release."
+    },
+    {
+      "domain": "notification-sounds",
+      "owner": "ravaunrichards/Tikora_Notification_Sound",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora_Notification_Sound",
+      "relationship": "canonical-notification-audio-library",
+      "policy": "Link approved notification audio records; verify binary presence, licenses, codecs and normalization before release."
+    },
+    {
+      "domain": "ringtones",
+      "owner": "ravaunrichards/Tikora_Ringtones",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora_Ringtones",
+      "relationship": "canonical-ringtone-library",
+      "policy": "Link the ten original WAV assets and generator; don't duplicate masters."
+    },
+    {
+      "domain": "live-streaming-references",
+      "owner": "ravaunrichards/Tikora-Live-Streaming-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-Live-Streaming-References",
+      "relationship": "reference-only",
+      "policy": "Use for high-level LIVE product research; no source media promotion without rights."
+    },
+    {
+      "domain": "multi-guest-references",
+      "owner": "ravaunrichards/Tikora-Multi-Guest-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-Multi-Guest-References",
+      "relationship": "reference-only",
+      "policy": "Keep separate from Co-Host; preserve source paths and permission-state behavior."
+    },
+    {
+      "domain": "cohost-references",
+      "owner": "ravaunrichards/Tikora-CoHost-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-CoHost-References",
+      "relationship": "reference-only",
+      "policy": "Keep separate from Multi-Guest; preserve host roles, layouts and source provenance."
+    },
+    {
+      "domain": "messaging-references",
+      "owner": "ravaunrichards/Tikora-Messaging-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-Messaging-References",
+      "relationship": "reference-only",
+      "policy": "Research only unless the destination file is an independently authored TIKORA original."
+    },
+    {
+      "domain": "profile-references",
+      "owner": "ravaunrichards/TIKORA-SOCIAL-MEDIA-PROFILE-REFERENCES",
+      "sourceUrl": "https://github.com/ravaunrichards/TIKORA-SOCIAL-MEDIA-PROFILE-REFERENCES",
+      "relationship": "reference-only",
+      "policy": "Compare product patterns; do not copy other platforms' logos, marks or protected layouts."
+    },
+    {
+      "domain": "ui-ux-references",
+      "owner": "ravaunrichards/Tikora-UI-UX-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-UI-UX-References",
+      "relationship": "reference-only",
+      "policy": "Preserve source commit, path, Git blob SHA and manual-review flag."
+    },
+    {
+      "domain": "technical-reference",
+      "owner": "ravaunrichards/Tikora-References",
+      "sourceUrl": "https://github.com/ravaunrichards/Tikora-References",
+      "relationship": "master-provenance-registry",
+      "policy": "Canonical source manifest, source pins, hashes and route assignments; not an original art delivery store."
+    }
+  ]
+}
