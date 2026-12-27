@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "gift-tempest-regent",
+  "displayName": "Tempest Regent",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_gift_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2901464,
+      "sha256": "da73560bfeea92876573e3f5ac9fd1447f9d22de52e8936c063d1e0623e21d98"
+    },
+    "model.glb": {
+      "bytes": 770988,
+      "sha256": "9938541123cfff7d31d62fa713dcfaf8f4f4d73c2735ed89e8e597392e5693d7"
+    },
+    "preview.png": {
+      "bytes": 1704757,
+      "sha256": "660f7643a37e036d85b104256ff909af6c789a29b0a9d426acf455053b0c4b14"
+    }
+  },
+  "qualityNote": "Procedural 3D prototype. Requires human art direction, visual QA, animation, audio and performance approval before production use."
+}

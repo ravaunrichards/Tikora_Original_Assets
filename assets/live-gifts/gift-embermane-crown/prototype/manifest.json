@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "gift-embermane-crown",
+  "displayName": "Embermane Crown",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_gift_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3803028,
+      "sha256": "c34cb6ecd83b69569ed5ffb53d101bc90f1ebef519b86d8ca4b113986407e9ad"
+    },
+    "model.glb": {
+      "bytes": 1189948,
+      "sha256": "6f28fec5a330f9f8477fd62d2b2df8062f87a3f42c8756326fae2cb455d3295c"
+    },
+    "preview.png": {
+      "bytes": 1682124,
+      "sha256": "45c5d2f0e75e7638f95a35baa5f0c2862fd7d97177ca46ba48c54bf4fe2f7a02"
+    }
+  },
+  "qualityNote": "Procedural 3D prototype. Requires human art direction, visual QA, animation, audio and performance approval before production use."
+}

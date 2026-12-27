@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "gift-abyssal-sovereign",
+  "displayName": "Abyssal Sovereign",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_gift_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2532788,
+      "sha256": "49e2e35b3f2d08aaf6f4c2003b2b9bb3e8dc703dc9636631e1aa85a9e96e1a25"
+    },
+    "model.glb": {
+      "bytes": 729044,
+      "sha256": "1d468eabb8c1311a3c4cbacd957e8957a2311c182fa5c911db154f9417125de2"
+    },
+    "preview.png": {
+      "bytes": 1561623,
+      "sha256": "fa71afbc0fcbb76a562e46707625b39e048a8afc201d307b95c3531e5570061a"
+    }
+  },
+  "qualityNote": "Procedural 3D prototype. Requires human art direction, visual QA, animation, audio and performance approval before production use."
+}

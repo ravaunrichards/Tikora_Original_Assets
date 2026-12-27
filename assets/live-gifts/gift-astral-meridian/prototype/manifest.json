@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "gift-astral-meridian",
+  "displayName": "Astral Meridian",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_gift_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3213596,
+      "sha256": "275772cc5c6b6c2673a895dd66105546d3b1b359992282ec4f8f954aadebdb17"
+    },
+    "model.glb": {
+      "bytes": 810692,
+      "sha256": "fd2f8bf2fc8f6e5e96bf093982ed80bf0af444cdf99335e4a31da2aa3d3dcde2"
+    },
+    "preview.png": {
+      "bytes": 1844916,
+      "sha256": "007911db3614ffa08aaa2bfd7381b6738b4bd93f771bbc6c5e9fbc4f83c8e2f5"
+    }
+  },
+  "qualityNote": "Procedural 3D prototype. Requires human art direction, visual QA, animation, audio and performance approval before production use."
+}

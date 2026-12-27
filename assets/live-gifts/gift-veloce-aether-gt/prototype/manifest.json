@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "gift-veloce-aether-gt",
+  "displayName": "Veloce Aether GT",
+  "variant": "tikora-original",
+  "status": "prototype",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_gift_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3077440,
+      "sha256": "49405c47f6931bfc3ae8a4fdb05b22a6219d37625639495ea80afa907f1cdce2"
+    },
+    "model.glb": {
+      "bytes": 991204,
+      "sha256": "9c16182183443fe6f5b8cfa0668b014c5d68d601c3b6ecf9a429048b6821e2f5"
+    },
+    "preview.png": {
+      "bytes": 1633845,
+      "sha256": "f9e1c5bc43c4edb6e39f35ff8728b0457fbde08ab0fb35fbacba1be42918f3da"
+    }
+  },
+  "qualityNote": "Procedural 3D prototype. Requires human art direction, visual QA, animation, audio and performance approval before production use."
+}
