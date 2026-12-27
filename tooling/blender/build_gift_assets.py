@@ -103,7 +103,7 @@ def setup(title, target=(0,0,0), distance=9):
     bpy.ops.object.select_all(action="SELECT"); bpy.ops.object.delete(use_global=False)
     scene=bpy.context.scene; scene.render.engine="CYCLES"
     scene.cycles.device="CPU"; scene.cycles.samples=48
-    scene.cycles.use_denoising=True
+    scene.cycles.use_denoising=False  # Ubuntu Blender package may be built without OpenImageDenoiser.
     scene.render.resolution_x=1024; scene.render.resolution_y=1024; scene.render.resolution_percentage=100
     scene.render.image_settings.color_mode="RGBA"
     scene.render.image_settings.file_format="PNG"; scene.render.film_transparent=True
