@@ -1,0 +1,41 @@
+name: Build TIKORA Original Sound Effects
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tooling/audio/**"
+      - ".github/workflows/build-original-sfx.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tikora-original-audio-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate original cues without external services
+        run: python3 tooling/audio/generate_original_sfx.py
+      - name: Validate audio packages
+        run: python3 tooling/audio/validate_original_sfx.py
+      - name: Publish original sound assets
+        run: |
+          set -euo pipefail
+          git fetch origin "$GITHUB_REF_NAME"
+          git rebase "origin/$GITHUB_REF_NAME"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/sound-effects/procedural-original/
+          if git diff --cached --quiet; then
+            echo "Sound cue packages already current."
+          else
+            git commit -m "Build original TIKORA procedural sound cues"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
