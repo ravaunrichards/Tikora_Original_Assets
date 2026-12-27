@@ -78,3 +78,20 @@ The GitHub Actions workflows run catalogue validation and can build the prototyp
 ## Standalone repository recovery
 
 This standalone repository was seeded from the recovered asset-library foundation in `ravaunrichards/Tikora`. The main TIKORA repository remains the runtime integration source of truth; this repository owns the shared original-asset catalogue, production standards and authoring/build pipeline. Existing domain-specific asset repositories remain canonical for their own assets.
+
+
+## Expanded reference coverage
+
+- The 2026 public product-surface research is in docs/TIKTOK_SYSTEM_RESEARCH_2026.md.
+- Repository ownership, source availability, SHA state and manifest discrepancies are recorded in docs/REFERENCE_REPOSITORY_INGESTION_AND_OWNERSHIP.md.
+- catalog/FEATURE_ASSET_MATRIX.json maps 20 TikTok-like public product surfaces to planned original TIKORA asset families and formats.
+- catalog/source-twin-registry/ preserves every row of the latest central reference routing manifest: 3,450 records across four source partitions. These are planning/provenance records, not finished deliverables.
+- The source twin CI gate checks source Git hashes, unique IDs, rights state, variant policy, record totals and matrix completeness.
+
+## Original asset source layout
+
+All newly authored asset files belong under assets/ by collection. Keep editable Blender/design/audio sources separate from optimized exports and previews. Collection folders document their required file structure. Do not mirror source screenshots, TikTok artwork, audio, models or other third-party files into production collections without verified rights.
+
+## Current verification boundary
+
+The standalone repository's catalogue validator passed on 27 December 2026, and the latest available prototype build workflow also passed. Earlier prototype attempts failed before corrected successful runs. The expanded twin-registry validator is now part of CI and will be considered verified only after its new run completes. These CI results do not establish photorealistic asset quality, human visual/rights approval, full performance QA or TIKORA production integration.
