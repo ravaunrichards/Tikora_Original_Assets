@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ravaunrichards/Tikora_Original_Assets/blob/main/catalog/schemas/reference-twin-map.schema.json",
+  "title": "TIKORA Original Asset Reference Twin Map",
+  "type": "object",
+  "required": ["schemaVersion", "generatedAt", "purpose", "defaultVariant", "entries"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "generatedAt": { "type": "string", "format": "date" },
+    "purpose": { "type": "string", "minLength": 1 },
+    "defaultVariant": { "const": "tikora-original" },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["referenceId", "referenceName", "referenceRepository", "referencePath", "referenceKind", "rightsStatus", "tikoraAssetId", "tikoraOriginalName", "variantPolicy", "status"],
+        "properties": {
+          "referenceId": { "type": "string", "minLength": 1 },
+          "referenceName": { "type": "string", "minLength": 1 },
+          "referenceRepository": { "type": "string", "minLength": 1 },
+          "referencePath": { "type": "string", "minLength": 1 },
+          "referenceKind": { "type": "string", "minLength": 1 },
+          "rightsStatus": { "type": "string", "minLength": 1 },
+          "tikoraAssetId": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "tikoraOriginalName": { "type": "string", "minLength": 1 },
+          "variantPolicy": { "type": "string", "minLength": 1 },
+          "status": { "enum": ["planned", "concept", "draft", "review", "approved", "optimized", "integrated"] }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}
