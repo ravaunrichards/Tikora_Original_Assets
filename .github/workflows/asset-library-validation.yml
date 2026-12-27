@@ -6,6 +6,7 @@ on:
     paths:
       - "catalog/**"
       - "tooling/validate_library.py"
+      - "tooling/validate_source_twin_registry.py"
       - ".github/workflows/asset-library-validation.yml"
   pull_request:
     paths:
