@@ -30,4 +30,6 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate asset library
-        run: python tooling/validate_library.py
+        run: |
+          python tooling/validate_library.py
+          python tooling/validate_source_twin_registry.py
