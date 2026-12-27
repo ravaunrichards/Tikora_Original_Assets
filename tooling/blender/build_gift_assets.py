@@ -28,6 +28,20 @@ def mat(name, color, metallic=0.0, rough=0.35, emission=None, strength=0.0):
         socket = "Emission Color" if "Emission Color" in p.inputs else "Emission"
         p.inputs[socket].default_value=(*emission,1)
         if "Emission Strength" in p.inputs: p.inputs["Emission Strength"].default_value=strength
+    # Subtle procedural micro-surface: no external texture dependency.
+    tex=m.node_tree.nodes.new("ShaderNodeTexCoord")
+    noise=m.node_tree.nodes.new("ShaderNodeTexNoise")
+    noise.inputs["Scale"].default_value=58.0 if metallic > .5 else 24.0
+    noise.inputs["Detail"].default_value=3.0
+    bump=m.node_tree.nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value=.13
+    bump.inputs["Distance"].default_value=.018
+    m.node_tree.links.new(tex.outputs["Generated"],noise.inputs["Vector"])
+    m.node_tree.links.new(noise.outputs["Fac"],bump.inputs["Height"])
+    m.node_tree.links.new(bump.outputs["Normal"],p.inputs["Normal"])
+    if "Coat Weight" in p.inputs:
+        p.inputs["Coat Weight"].default_value=.22 if metallic > .35 else .08
+        p.inputs["Coat Roughness"].default_value=.2
     return m
 
 GRAPHITE=mat("TIKORA | Obsidian Graphite",(0.018,0.025,0.04),.72,.24)
@@ -87,14 +101,15 @@ def fin(name, verts, faces, material):
 
 def setup(title, target=(0,0,0), distance=9):
     bpy.ops.object.select_all(action="SELECT"); bpy.ops.object.delete(use_global=False)
-    scene=bpy.context.scene; scene.render.engine="BLENDER_WORKBENCH"
-    scene.display.shading.light="STUDIO"; scene.display.shading.color_type="MATERIAL"
-    scene.display.shading.show_shadows=True; scene.display.shading.show_cavity=True
-    scene.display.shading.show_specular_highlight=True; scene.display.shading.background_type="WORLD"
-    scene.render.resolution_x=768; scene.render.resolution_y=768; scene.render.resolution_percentage=100
+    scene=bpy.context.scene; scene.render.engine="CYCLES"
+    scene.cycles.device="CPU"; scene.cycles.samples=48
+    scene.cycles.use_denoising=True
+    scene.render.resolution_x=1024; scene.render.resolution_y=1024; scene.render.resolution_percentage=100
     scene.render.image_settings.color_mode="RGBA"
     scene.render.image_settings.file_format="PNG"; scene.render.film_transparent=True
-    scene.view_settings.view_transform="Standard"
+    scene.view_settings.view_transform="AgX"
+    scene.view_settings.look="AgX - Medium High Contrast"
+    scene.render.resolution_percentage=100
     world=bpy.data.worlds.new(title+" | Studio World") if not bpy.data.worlds else bpy.data.worlds[0]
     scene.world=world; world.use_nodes=True; world.node_tree.nodes["Background"].inputs[0].default_value=(.018,.025,.04,1)
     world.node_tree.nodes["Background"].inputs[1].default_value=.28
@@ -110,6 +125,18 @@ def setup(title, target=(0,0,0), distance=9):
         l.data.energy=power; l.data.shape="DISK"; l.data.size=size; l.data.color=color
         l.rotation_euler=(Vector(target)-l.location).to_track_quat("-Z","Y").to_euler()
     return scene
+
+
+def premium_stage():
+    """Shared collectible-style presentation base, authored entirely in Blender."""
+    base=cyl("TIKORA | machined graphite presentation plinth",(0,0,-1.52),3.25,.34,GRAPHITE,vertices=128)
+    bevel=base.modifiers.new("Precision machined edge","BEVEL"); bevel.width=.12; bevel.segments=6
+    base.modifiers.new("Weighted presentation normals","WEIGHTED_NORMAL")
+    torus("TIKORA | champagne perimeter inlay",(0,0,-1.34),3.05,.035,GOLD)
+    torus("TIKORA | inner light guide",(0,0,-1.33),2.86,.018,CYAN)
+    floor=mat("TIKORA | studio ground",(0.012,.018,.028),.32,.42)
+    bpy.ops.mesh.primitive_plane_add(size=200, location=(0,0,-1.70))
+    ground=bpy.context.object; ground.name="TIKORA | seamless studio floor"; apply(ground,floor)
 
 def whale():
     uv("Abyssal | sculpted body",(0,0,0),(2.5,.95,1.05),GRAPHITE,96,48)
@@ -202,6 +229,7 @@ for asset_id, display, kind in ASSETS:
     folder=os.path.join(OUT,asset_id); os.makedirs(folder,exist_ok=True)
     scene=setup(display, target=(0,0,.25), distance=9 if kind!="hypercar" else 11)
     BUILDERS[kind]()
+    premium_stage()
     scene.render.filepath=os.path.join(folder,"preview.png")
     bpy.ops.wm.save_as_mainfile(filepath=os.path.join(folder,"source.blend"))
     bpy.ops.render.render(write_still=True)
