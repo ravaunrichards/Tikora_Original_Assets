@@ -25,9 +25,11 @@ jobs:
       - name: Install Blender
         run: |
           sudo apt-get update
-          sudo apt-get install --yes blender libegl1 libgl1 libxrender1 libxi6 libxfixes3 libxxf86vm1
+          sudo apt-get install --yes blender libegl1 libgl1 libxrender1 libxi6 libxfixes3 libxxf86vm1 python3-numpy
 
       - name: Build editable sources, GLB models and previews
+        env:
+          PYTHONPATH: /usr/lib/python3/dist-packages
         run: blender --background --factory-startup --python tooling/blender/build_gift_assets.py
 
       - name: Verify files, manifests, checksums and GLB headers
