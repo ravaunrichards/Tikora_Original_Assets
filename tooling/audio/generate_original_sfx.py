@@ -6,7 +6,7 @@ from __future__ import annotations
 import hashlib, json, math, os, random, struct, wave
 from pathlib import Path
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 OUT=ROOT/"assets"/"sound-effects"/"procedural-original"
 RATE=48000
 DURATION=2.4
