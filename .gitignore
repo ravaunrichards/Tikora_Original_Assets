@@ -1,0 +1,20 @@
+# Blender outputs and caches
+build/
+*.blend1
+*.blend2
+*.blend@
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local authoring and render caches
+.cache/
+.render-cache/
+.DS_Store
+Thumbs.db
