@@ -270,6 +270,106 @@
       "status": "planned",
       "rightsStatus": "original-work-to-be-authored",
       "qaEvidence": []
+    },
+    {
+      "id": "sfx-gift-prism-shimmer",
+      "name": "Gift Prism Shimmer",
+      "collection": "sound-effects",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "tooling/audio/generate_original_sfx.py"
+      ],
+      "deliveryFiles": [
+        "assets/sound-effects/procedural-original/sfx-gift-prism-shimmer.wav",
+        "assets/sound-effects/procedural-original/manifest.json"
+      ],
+      "status": "draft",
+      "rightsStatus": "originally-synthesized-by-tikora-build-script",
+      "qaEvidence": [
+        "Generated locally with Python standard library; no network, paid service or external sample.",
+        "SHA-256 and WAV container metadata recorded in manifest.",
+        "Automated peak/RMS/DC/clipping validation added; creative, loudness, accessibility and device review remain outstanding."
+      ]
+    },
+    {
+      "id": "sfx-coin-soft-chime",
+      "name": "Coin Soft Chime",
+      "collection": "sound-effects",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "tooling/audio/generate_original_sfx.py"
+      ],
+      "deliveryFiles": [
+        "assets/sound-effects/procedural-original/sfx-coin-soft-chime.wav",
+        "assets/sound-effects/procedural-original/manifest.json"
+      ],
+      "status": "draft",
+      "rightsStatus": "originally-synthesized-by-tikora-build-script",
+      "qaEvidence": [
+        "Generated locally with Python standard library; no network, paid service or external sample.",
+        "SHA-256 and WAV container metadata recorded in manifest.",
+        "Automated peak/RMS/DC/clipping validation added; creative, loudness, accessibility and device review remain outstanding."
+      ]
+    },
+    {
+      "id": "sfx-live-session-start",
+      "name": "LIVE Session Start",
+      "collection": "sound-effects",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "tooling/audio/generate_original_sfx.py"
+      ],
+      "deliveryFiles": [
+        "assets/sound-effects/procedural-original/sfx-live-session-start.wav",
+        "assets/sound-effects/procedural-original/manifest.json"
+      ],
+      "status": "draft",
+      "rightsStatus": "originally-synthesized-by-tikora-build-script",
+      "qaEvidence": [
+        "Generated locally with Python standard library; no network, paid service or external sample.",
+        "SHA-256 and WAV container metadata recorded in manifest.",
+        "Automated peak/RMS/DC/clipping validation added; creative, loudness, accessibility and device review remain outstanding."
+      ]
+    },
+    {
+      "id": "sfx-action-success",
+      "name": "Action Success",
+      "collection": "sound-effects",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "tooling/audio/generate_original_sfx.py"
+      ],
+      "deliveryFiles": [
+        "assets/sound-effects/procedural-original/sfx-action-success.wav",
+        "assets/sound-effects/procedural-original/manifest.json"
+      ],
+      "status": "draft",
+      "rightsStatus": "originally-synthesized-by-tikora-build-script",
+      "qaEvidence": [
+        "Generated locally with Python standard library; no network, paid service or external sample.",
+        "SHA-256 and WAV container metadata recorded in manifest.",
+        "Automated peak/RMS/DC/clipping validation added; creative, loudness, accessibility and device review remain outstanding."
+      ]
+    },
+    {
+      "id": "sfx-notification-orbit",
+      "name": "Notification Orbit",
+      "collection": "sound-effects",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "tooling/audio/generate_original_sfx.py"
+      ],
+      "deliveryFiles": [
+        "assets/sound-effects/procedural-original/sfx-notification-orbit.wav",
+        "assets/sound-effects/procedural-original/manifest.json"
+      ],
+      "status": "draft",
+      "rightsStatus": "originally-synthesized-by-tikora-build-script",
+      "qaEvidence": [
+        "Generated locally with Python standard library; no network, paid service or external sample.",
+        "SHA-256 and WAV container metadata recorded in manifest.",
+        "Automated peak/RMS/DC/clipping validation added; creative, loudness, accessibility and device review remain outstanding."
+      ]
     }
   ]
 }
