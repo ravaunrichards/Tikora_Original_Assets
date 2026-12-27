@@ -1,0 +1,80 @@
+name: Build TIKORA Collection Prototypes
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tooling/blender/build_collection_assets.py"
+      - "tooling/validate_collection_build.py"
+      - ".github/workflows/build-collection-prototypes.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tikora-original-gift-build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and publish collection prototypes
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install Blender and export dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes blender libegl1 libgl1 libxrender1 libxi6 libxfixes3 libxxf86vm1 python3-numpy
+
+      - name: Build editable collection source and GLB previews
+        env:
+          PYTHONPATH: /usr/lib/python3/dist-packages
+        run: blender --background --factory-startup --python tooling/blender/build_collection_assets.py
+
+      - name: Validate all collection prototypes
+        run: python3 tooling/validate_collection_build.py
+
+      - name: Commit prototype files to their owning collection folders
+        run: |
+          set -euo pipefail
+          for pair in \
+            "live-effects live-effect-gift-combo" \
+            "live-effects live-effect-battle-victory" \
+            "live-effects live-effect-gift-goal" \
+            "profile-creator profile-frame-creator-elite" \
+            "badges-achievements badge-creator-legend" \
+            "social-reactions reaction-prism-heart" \
+            "live-ui-overlays overlay-live-top-gifter" \
+            "gamewave gamewave-holographic-controller" \
+            "meetwave meetwave-spatial-room-emblem" \
+            "academy academy-masterclass-emblem" \
+            "commerce-wallet commerce-prism-coin"
+          do
+            read -r collection asset_id <<< "$pair"
+            destination="assets/$collection/$asset_id/prototype"
+            mkdir -p "$destination"
+            cp -a "build/collections/$collection/$asset_id/." "$destination/"
+          done
+          git fetch origin "$GITHUB_REF_NAME"
+          git rebase "origin/$GITHUB_REF_NAME"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live-effects/*/prototype/ assets/profile-creator/*/prototype/ assets/badges-achievements/*/prototype/ assets/social-reactions/*/prototype/ assets/live-ui-overlays/*/prototype/ assets/gamewave/*/prototype/ assets/meetwave/*/prototype/ assets/academy/*/prototype/ assets/commerce-wallet/*/prototype/
+          if git diff --cached --quiet; then
+            echo "Collection prototypes already match the repository."
+          else
+            git commit -m "Build and publish TIKORA collection asset prototypes"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+
+      - name: Publish collection prototype package
+        uses: actions/upload-artifact@v4
+        with:
+          name: tikora-original-collection-prototypes
+          path: build/collections/
+          if-no-files-found: error
+          retention-days: 30
