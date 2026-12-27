@@ -31,3 +31,13 @@
 ## Release lifecycle
 
 Only an asset with approved rights/provenance, visual and technical sign-off, an optimized delivery package, accessibility treatment, target-device performance evidence, a stable checksum, release version and integration tests may be marked approved/optimized/integrated. The current five gift files are procedural prototypes and remain excluded from production selection.
+
+
+## Original sound-effect integration
+
+- Product-specific sound effects in the `sound-effects` collection are separate from the canonical system sounds, notification sounds and ringtones maintained in their dedicated repositories.
+- Current procedural WAVs are draft source masters only. Do not wire them into production playback until audio mastering, loudness/true-peak targets, loop/cut behavior, mobile codec exports, accessibility and device QA are approved.
+- Playback must respect the user's global sound setting, per-category controls, device mute state where applicable, reduced-stimulation preferences and LIVE host/viewer mute controls.
+- Avoid overlapping repeated cues: debounce, coalesce, priority-limit and rate-limit notifications and gift effects. Provide a silent fallback and never block video, microphone, room state or payment processing on audio decode/playback.
+- Sound is presentation only. A sound cue must never be treated as evidence that a gift, purchase, wallet credit or other financial transaction succeeded. Only the existing server-verified transaction/ledger event can authorize the associated premium gift animation.
+- Keep WAV source masters and their hashes/provenance in this repository. Generate runtime codecs and target-specific variants only through a deterministic, documented build step with quality checks and retained source hashes.
