@@ -57,3 +57,24 @@ Only `approved` and `integrated` assets may be selected for production. Variant 
 ## Scope note
 
 The current commit establishes the library architecture, verified source mapping and quality gates. It does **not** claim that all planned 3D models, animation clips, audio masters, textures or export packs have been produced.
+
+## Repository validation and build
+
+Run the catalogue and provenance checks:
+
+```bash
+python tooling/validate_library.py
+```
+
+Build and verify the five procedural gift prototypes (requires Blender):
+
+```bash
+blender --background --python tooling/blender/build_gift_assets.py
+python3 tooling/validate_gift_build.py
+```
+
+The GitHub Actions workflows run catalogue validation and can build the prototype package as a temporary workflow artifact. A passing workflow is not production approval. See `docs/BUILD_STATUS.md` and `docs/RELEASE_AND_CHANGE_CONTROL.md` for the current completion boundary and release gates.
+
+## Standalone repository recovery
+
+This standalone repository was seeded from the recovered asset-library foundation in `ravaunrichards/Tikora`. The main TIKORA repository remains the runtime integration source of truth; this repository owns the shared original-asset catalogue, production standards and authoring/build pipeline. Existing domain-specific asset repositories remain canonical for their own assets.
