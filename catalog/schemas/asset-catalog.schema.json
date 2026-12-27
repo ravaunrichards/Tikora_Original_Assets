@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ravaunrichards/Tikora_Original_Assets/blob/main/catalog/schemas/asset-catalog.schema.json",
+  "title": "TIKORA Original Asset Catalogue",
+  "type": "object",
+  "required": ["schemaVersion", "generatedAt", "statusLegend", "defaultVariant", "collections", "assets"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "generatedAt": { "type": "string", "format": "date" },
+    "statusLegend": {
+      "type": "array",
+      "items": { "enum": ["planned", "concept", "draft", "review", "approved", "optimized", "integrated"] },
+      "uniqueItems": true
+    },
+    "defaultVariant": { "const": "tikora-original" },
+    "collections": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }, "uniqueItems": true },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "collection", "variant", "sourceFiles", "deliveryFiles", "status", "rightsStatus", "qaEvidence"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "name": { "type": "string", "minLength": 1 },
+          "collection": { "type": "string" },
+          "referenceConcept": { "type": "string" },
+          "creativeBrief": { "type": "string" },
+          "variant": { "const": "tikora-original" },
+          "sourceFiles": { "type": "array" },
+          "deliveryFiles": { "type": "array" },
+          "status": { "enum": ["planned", "concept", "draft", "review", "approved", "optimized", "integrated"] },
+          "rightsStatus": { "type": "string", "minLength": 1 },
+          "qaEvidence": { "type": "array" }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}
