@@ -27,7 +27,8 @@
     "shared-ui",
     "social-reactions",
     "system-ui-icons",
-    "vehicles-worlds"
+    "vehicles-worlds",
+    "sound-effects"
   ],
   "assets": [
     {
