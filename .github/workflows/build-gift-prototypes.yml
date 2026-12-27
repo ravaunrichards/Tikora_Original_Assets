@@ -1,0 +1,42 @@
+name: Build Gift Asset Prototypes
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tooling/blender/**"
+      - "tooling/validate_gift_build.py"
+      - "docs/LIVE_GIFT_ART_DIRECTION_BRIEFS.md"
+      - ".github/workflows/build-gift-prototypes.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and verify original prototypes
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes blender
+
+      - name: Build editable sources, GLB models and previews
+        run: blender --background --python tooling/blender/build_gift_assets.py
+
+      - name: Verify files, manifests, checksums and GLB headers
+        run: python3 tooling/validate_gift_build.py
+
+      - name: Publish prototype package
+        uses: actions/upload-artifact@v4
+        with:
+          name: tikora-original-gift-prototypes
+          path: build/gifts/
+          if-no-files-found: error
+          retention-days: 30
