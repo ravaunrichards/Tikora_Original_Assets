@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "variant": "tikora-original",
+  "generator": "tooling/audio/generate_original_sfx.py",
+  "dependencies": "Python standard library only",
+  "networkAccess": false,
+  "paidServices": false,
+  "assets": [
+    {
+      "assetId": "sfx-gift-prism-shimmer",
+      "name": "Gift Prism Shimmer",
+      "file": "assets/sound-effects/procedural-original/sfx-gift-prism-shimmer.wav",
+      "format": "WAV PCM 16-bit stereo",
+      "sampleRateHz": 48000,
+      "durationSeconds": 2.4,
+      "sha256": "4af3e10908425d71eb6a350131dfcec8c582c01847d84c645ffe9c3ee02c3bb3",
+      "status": "draft",
+      "rightsStatus": "originally-synthesized-by-tikora-build-script",
+      "notes": "Original synthesized sound cue. Requires loudness, true-peak, device, accessibility and creative review before production."
+    },
+    {
+      "assetId": "sfx-coin-soft-chime",
+      "name": "Coin Soft Chime",
+      "file": "assets/sound-effects/procedural-original/sfx-coin-soft-chime.wav",
+      "format": "WAV PCM 16-bit stereo",
+      "sampleRateHz": 48000,
+      "durationSeconds": 2.4,
+      "sha256": "d16591b378203afa80839e7e9e741d8ff27543f6dcebf7db23c8e69e1e730c1d",
+      "status": "draft",
+      "rightsStatus": "originally-synthesized-by-tikora-build-script",
+      "notes": "Original synthesized sound cue. Requires loudness, true-peak, device, accessibility and creative review before production."
+    },
+    {
+      "assetId": "sfx-live-session-start",
+      "name": "LIVE Session Start",
+      "file": "assets/sound-effects/procedural-original/sfx-live-session-start.wav",
+      "format": "WAV PCM 16-bit stereo",
+      "sampleRateHz": 48000,
+      "durationSeconds": 2.4,
+      "sha256": "8a95db0a4d1fa7d632cdca53b6aafc14c643d067d5637f7f2beb7d21ecc0fd0e",
+      "status": "draft",
+      "rightsStatus": "originally-synthesized-by-tikora-build-script",
+      "notes": "Original synthesized sound cue. Requires loudness, true-peak, device, accessibility and creative review before production."
+    },
+    {
+      "assetId": "sfx-action-success",
+      "name": "Action Success",
+      "file": "assets/sound-effects/procedural-original/sfx-action-success.wav",
+      "format": "WAV PCM 16-bit stereo",
+      "sampleRateHz": 48000,
+      "durationSeconds": 2.4,
+      "sha256": "5f4a352b2aaad31f88375cb397296dc9acf77ba4b2a3b398d2599b05110de101",
+      "status": "draft",
+      "rightsStatus": "originally-synthesized-by-tikora-build-script",
+      "notes": "Original synthesized sound cue. Requires loudness, true-peak, device, accessibility and creative review before production."
+    },
+    {
+      "assetId": "sfx-notification-orbit",
+      "name": "Notification Orbit",
+      "file": "assets/sound-effects/procedural-original/sfx-notification-orbit.wav",
+      "format": "WAV PCM 16-bit stereo",
+      "sampleRateHz": 48000,
+      "durationSeconds": 2.4,
+      "sha256": "3a4c86349f56ad9cf2eeba421a02c5ddbb1278035d43553baeeca346c238b1f5",
+      "status": "draft",
+      "rightsStatus": "originally-synthesized-by-tikora-build-script",
+      "notes": "Original synthesized sound cue. Requires loudness, true-peak, device, accessibility and creative review before production."
+    }
+  ]
+}
