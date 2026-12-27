@@ -117,8 +117,43 @@ def validate() -> list[str]:
         if entry.get("variantPolicy", "").startswith("reference-approved"):
             errors.append(f"{where} cannot promote reference media without explicit rights review")
 
-    if not isinstance(reference_index, (dict, list)):
-        errors.append("reference gift index root must be an object or array")
+    if not isinstance(reference_index, dict):
+        errors.append("reference gift index root must be an object")
+    else:
+        index_entries = reference_index.get("entries")
+        declared_count = reference_index.get("entryCount")
+        if not isinstance(index_entries, list):
+            errors.append("reference gift index must contain an entries array")
+            index_entries = []
+        if declared_count != len(index_entries):
+            errors.append("reference gift index entryCount does not match entries length")
+        reference_ids: set[str] = set()
+        mapped_asset_ids: set[str] = set()
+        for index, entry in enumerate(index_entries):
+            where = f"referenceGiftIndex.entries[{index}]"
+            if not isinstance(entry, dict):
+                errors.append(f"{where} must be an object")
+                continue
+            rid = entry.get("referenceId")
+            aid = entry.get("tikoraAssetId")
+            if not isinstance(rid, str) or not rid:
+                errors.append(f"{where}.referenceId is required")
+            elif rid in reference_ids:
+                errors.append(f"duplicate reference gift ID: {rid}")
+            else:
+                reference_ids.add(rid)
+            if not isinstance(aid, str) or not aid:
+                errors.append(f"{where}.tikoraAssetId is required")
+            elif aid in mapped_asset_ids:
+                errors.append(f"duplicate mapped TIKORA asset ID: {aid}")
+            else:
+                mapped_asset_ids.add(aid)
+            if not entry.get("referenceName"):
+                errors.append(f"{where}.referenceName is required")
+            if entry.get("variant") != "tikora-original":
+                errors.append(f"{where}.variant must remain tikora-original")
+            if entry.get("status") in RELEASE_STATUSES:
+                errors.append(f"{where} cannot be production-ready from reference metadata alone")
 
     return errors
 
