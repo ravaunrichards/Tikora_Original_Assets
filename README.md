@@ -21,7 +21,7 @@ This library is the canonical home for newly authored TIKORA-owned assets. It us
 |---|---|---|
 | brand | Approved logo references, brand tokens, approved lockups | Brand kit |
 | live-gifts | Gift objects, hero reveals, tiers, combo and battle effects | This library |
-| live-effects | LIVE overlays, transitions, celebration, reactions, event FX | This library |
+| live-effects | LIVE overlays, transitions, celebration, reactions, event FX | This library |\n| sound-effects | Original LIVE gift, UI, success and notification sound effects | This library; dedicated system/notification/ringtone repos remain canonical for those domains |
 | profile-creator | Avatars, frames, profile decorations, creator identity accents | This library |
 | badges-achievements | Verification, creator levels, ranks, achievements, fan badges | This library |
 | social-reactions | Likes, comments, stickers, emoji-like original reactions | This library |
@@ -37,7 +37,7 @@ This library is the canonical home for newly authored TIKORA-owned assets. It us
 | characters | Original character identities, poses, expressions and 3D models | TIKORA Characters |
 | vehicles-worlds | Licensed/original vehicle and environment assets | Original asset pipeline; source models rights-reviewed |
 
-Wallpaper, theme, sound, ringtone, icon and character repositories remain their domain sources of truth. This library indexes and links them rather than making uncontrolled duplicate copies.
+Wallpaper, theme, system-sound, notification-sound, ringtone, icon and character repositories remain their domain sources of truth. This library indexes and links them rather than making uncontrolled duplicate copies. Newly authored product-specific sound effects are catalogued in `sound-effects` and must be reviewed before production.
 
 ## Asset lifecycle
 
@@ -73,7 +73,7 @@ blender --background --python tooling/blender/build_gift_assets.py
 python3 tooling/validate_gift_build.py
 ```
 
-The GitHub Actions workflows run catalogue validation and can build the prototype package as a temporary workflow artifact. A passing workflow is not production approval. See `docs/BUILD_STATUS.md` and `docs/RELEASE_AND_CHANGE_CONTROL.md` for the current completion boundary and release gates.
+Generate and validate the five original procedural sound-effect drafts (Python standard library only):\n\n```bash\npython3 tooling/audio/generate_original_sfx.py\npython3 tooling/audio/validate_original_sfx.py\n```\n\nThe GitHub Actions workflows run catalogue validation and can build the prototype package as a temporary workflow artifact. A passing workflow is not production approval. See `docs/BUILD_STATUS.md` and `docs/RELEASE_AND_CHANGE_CONTROL.md` for the current completion boundary and release gates.
 
 ## Standalone repository recovery
 
