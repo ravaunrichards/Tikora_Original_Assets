@@ -1,0 +1,377 @@
+{
+  "schemaVersion": "1.0.0",
+  "researchSnapshot": "2026-12-27",
+  "defaultVariant": "tikora-original",
+  "note": "Planning matrix derived from public TikTok product surfaces and TIKORA repository evidence. Records specify original TIKORA deliverables to author; they do not assert that assets already exist.",
+  "surfaces": [
+    {
+      "id": "feed-discovery",
+      "surface": "Home feed and discovery",
+      "families": [
+        "content-covers",
+        "creator-cards",
+        "category-emblems",
+        "search-icons",
+        "empty-states"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie or original motion"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "video-photo-creation",
+      "surface": "Video and photo creation",
+      "families": [
+        "cover-templates",
+        "editor-controls",
+        "transitions",
+        "text-treatments",
+        "media-state-icons"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie",
+        "GLB where useful"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "effects-stickers",
+      "surface": "Effects, stickers and AR-style assets",
+      "families": [
+        "sticker-packs",
+        "3d-props",
+        "effect-thumbnails",
+        "scene-overlays",
+        "expressive-reactions"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie",
+        "GLB/GLTF",
+        "textures"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "profiles-identity",
+      "surface": "Profiles and creator identity",
+      "families": [
+        "avatar-frames",
+        "profile-accents",
+        "creator-badges",
+        "account-type-emblems",
+        "achievement-art"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "GLB where useful"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "comments-community",
+      "surface": "Comments and community engagement",
+      "families": [
+        "poll-states",
+        "voice-comment-indicators",
+        "photo-video-sticker-comments",
+        "reaction-packs",
+        "bulletin-cards"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "messaging",
+      "surface": "Direct messaging and sticker sets",
+      "families": [
+        "chat-stickers",
+        "message-reactions",
+        "message-state-icons",
+        "sticker-pack-covers"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "live-studio",
+      "surface": "LIVE studio and broadcast",
+      "families": [
+        "live-stage-overlays",
+        "scene-frames",
+        "camera-source-icons",
+        "audio-mixer-states",
+        "stream-health",
+        "host-entry-cards"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie",
+        "GLB/GLTF",
+        "WebM"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "live-gifts",
+      "surface": "LIVE gifts and virtual items",
+      "families": [
+        "gift-catalogue-thumbnails",
+        "3d-gift-models",
+        "hero-animations",
+        "gift-sounds",
+        "sender-recipient-cues",
+        "fallback-art"
+      ],
+      "formats": [
+        "BLEND",
+        "GLB/GLTF",
+        "PNG/WebP",
+        "WebM",
+        "WAV/OGG"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "interactive-gift-effects",
+      "surface": "Interactive LIVE gift effects",
+      "families": [
+        "reactive-stage-effects",
+        "particles",
+        "lighting-cues",
+        "gift-combo-celebrations",
+        "creator-preview-thumbnails"
+      ],
+      "formats": [
+        "BLEND",
+        "GLB/GLTF",
+        "WebM",
+        "Lottie",
+        "WAV"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "live-match",
+      "surface": "LIVE Match",
+      "families": [
+        "team-emblems",
+        "score-widgets",
+        "countdowns",
+        "versus-transitions",
+        "victory-effects"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie",
+        "WebM"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false,
+      "domainRule": "Keep TIKORA LIVE Match Power-Ups in Live Streaming, not GameWave."
+    },
+    {
+      "id": "fan-club",
+      "surface": "Fan Club and progression",
+      "families": [
+        "fan-emblems",
+        "level-badges",
+        "entry-spotlights",
+        "special-gift-cues",
+        "progression-celebrations"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "GLB",
+        "Lottie",
+        "WebM"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "cohost",
+      "surface": "Co-Host",
+      "families": [
+        "host-stage-compositions",
+        "host-role-markers",
+        "cohost-match-overlays"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "multi-guest",
+      "surface": "Multi-Guest",
+      "families": [
+        "guest-invitations",
+        "participant-tiles",
+        "capacity-states",
+        "join-leave-cues",
+        "publishing-permission-icons"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "creator-analytics",
+      "surface": "Creator analytics and insights",
+      "families": [
+        "metric-icons",
+        "chart-motifs",
+        "trend-indicators",
+        "insight-cards",
+        "date-range-controls"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "series-paid-content",
+      "surface": "Series and premium content",
+      "families": [
+        "series-covers",
+        "episode-cards",
+        "premium-markers",
+        "progress-rings",
+        "completion-badges"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "commerce",
+      "surface": "Shop and commerce",
+      "families": [
+        "product-cards",
+        "shoppable-live-markers",
+        "offer-badges",
+        "cart-checkout-states",
+        "creator-storefront"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "coins-rewards",
+      "surface": "Coins, Gifts and creator recognition",
+      "families": [
+        "tikora-coin",
+        "recharge-icons",
+        "creator-recognition",
+        "gift-value-markers"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "GLB/GLTF"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "publishing-integrations",
+      "surface": "Publishing and external display integrations",
+      "families": [
+        "authorization-cards",
+        "privacy-selection-states",
+        "preview-frames",
+        "upload-status",
+        "posting-status",
+        "retry-errors"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "safety-accessibility",
+      "surface": "Safety, privacy and accessibility",
+      "families": [
+        "report-block-icons",
+        "moderation-states",
+        "age-eligibility-cues",
+        "reduced-motion-alternates",
+        "high-contrast-states"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    },
+    {
+      "id": "desktop-web",
+      "surface": "Desktop and responsive web presentation",
+      "families": [
+        "floating-player-states",
+        "desktop-controls",
+        "full-screen-live-overlays",
+        "responsive-empty-states"
+      ],
+      "formats": [
+        "SVG",
+        "PNG/WebP",
+        "Lottie"
+      ],
+      "status": "planned",
+      "runtimeSelectable": false
+    }
+  ]
+}
