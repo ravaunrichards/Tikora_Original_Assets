@@ -9,10 +9,9 @@ on:
   push:
     branches: [main]
     paths:
-      - "tooling/blender/**"
+      - "tooling/blender/build_gift_assets.py"
       - "tooling/validate_gift_build.py"
       - "docs/LIVE_GIFT_ART_DIRECTION_BRIEFS.md"
-      - ".github/workflows/build-gift-prototypes.yml"
 
 permissions:
   contents: write
