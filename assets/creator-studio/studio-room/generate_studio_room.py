@@ -1,4 +1,4 @@
-"""Generate original TIKORA Studio room geometry, materials, lighting and export assets."""
+"""Generate original TIKORA Studio room geometry, materials, lighting and export assets. Headless CI uses Mesa EGL."""
 import bpy
 import math
 import os
