@@ -10,7 +10,7 @@ Owns original creator/editor visual assets and effect-preview art.
 - Manifest and checksums: `generated/studio-room/asset-manifest.json`, `SHA256SUMS.txt`
 - Automated generation workflow: `.github/workflows/build-studio-assets.yml`
 
-This original procedural room is integrated into the TIKORA Studio 3D Room workspace using an interactive GLB viewer and a static preview fallback. It is an environment and equipment visualization, not yet a physical simulation where every 3D knob or fader directly controls the audio engine.
+This original procedural room is wired into the TIKORA Studio 3D Room workspace in the integration branch using an interactive GLB viewer and a static preview fallback. Production activation remains subject to merge and deployed verification. It is an environment and equipment visualization, not yet a physical simulation where every 3D knob or fader directly controls the audio engine.
 
 ## File and QA rules
 
