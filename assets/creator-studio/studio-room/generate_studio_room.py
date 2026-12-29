@@ -19,8 +19,10 @@ def material(name, color, metallic=0.0, roughness=0.45, emission=None):
     bsdf.inputs["Metallic"].default_value = metallic
     bsdf.inputs["Roughness"].default_value = roughness
     if emission:
-        bsdf.inputs["Emission Color"].default_value = (*emission, 1.0)
-        bsdf.inputs["Emission Strength"].default_value = 2.0
+        emission_input = bsdf.inputs.get("Emission Color") or bsdf.inputs.get("Emission")
+        if emission_input: emission_input.default_value = (*emission, 1.0)
+        strength_input = bsdf.inputs.get("Emission Strength")
+        if strength_input: strength_input.default_value = 2.0
     return mat
 
 MAT = {
@@ -180,8 +182,9 @@ area("Warm console fill",(-4,-1,3.8),950,(1.0,0.58,0.34),3.0,(0,0,1.2))
 area("Rear rim light",(0,3.2,4.0),1300,(0.12,0.65,0.62),3.0,(0,0,1.3))
 
 scene=bpy.context.scene
-scene.render.engine='BLENDER_EEVEE_NEXT'
-scene.eevee.taa_render_samples=64
+scene.render.engine = 'BLENDER_EEVEE' if 'BLENDER_EEVEE' in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items else 'CYCLES'
+if hasattr(scene, 'eevee') and hasattr(scene.eevee, 'taa_render_samples'):
+    scene.eevee.taa_render_samples=64
 scene.render.resolution_x=1600
 scene.render.resolution_y=1000
 scene.render.resolution_percentage=100
