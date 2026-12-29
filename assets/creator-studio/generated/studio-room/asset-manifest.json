@@ -3,8 +3,13 @@
   "category": "creator-studio",
   "source": "generate_studio_room.py",
   "sourceFormat": "Blender Python",
-  "exports": ["tikora-studio-room.blend", "tikora-studio-room.glb", "tikora-studio-room-preview.png"],
+  "exports": [
+    "tikora-studio-room.blend",
+    "tikora-studio-room.glb",
+    "tikora-studio-room-preview.png"
+  ],
   "license": "Original TIKORA procedural asset",
-  "status": "generated-awaiting-visual-and-runtime-approval",
-  "runtimeIntegrated": false
+  "status": "generated-and-linked-pending-production-verification",
+  "runtimeIntegrated": false,
+  "integrationStatus": "merged-main-pending-production-verification"
 }
