@@ -1,4 +1,4 @@
-"""Generate original TIKORA Studio room geometry, materials, lighting and export assets. Headless CI uses Mesa EGL; the build job uses runner package indexes to keep setup bounded."""
+"""Generate original TIKORA Studio room geometry, materials, lighting and export assets. Headless CI uses Mesa EGL; the build job uses refreshed runner package indexes to resolve Ubuntu mirror package versions."""
 import bpy
 import math
 import os
