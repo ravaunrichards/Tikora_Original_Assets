@@ -182,7 +182,8 @@ area("Warm console fill",(-4,-1,3.8),950,(1.0,0.58,0.34),3.0,(0,0,1.2))
 area("Rear rim light",(0,3.2,4.0),1300,(0.12,0.65,0.62),3.0,(0,0,1.3))
 
 scene=bpy.context.scene
-engine_ids = {item.identifier for item in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items}\nscene.render.engine = next((engine for engine in ('BLENDER_EEVEE_NEXT', 'BLENDER_EEVEE') if engine in engine_ids), 'CYCLES')
+engine_ids = {item.identifier for item in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items}
+scene.render.engine = next((engine for engine in ('BLENDER_EEVEE_NEXT', 'BLENDER_EEVEE') if engine in engine_ids), 'CYCLES')
 if hasattr(scene, 'eevee') and hasattr(scene.eevee, 'taa_render_samples'):
     scene.eevee.taa_render_samples=64
 scene.render.resolution_x=1600
