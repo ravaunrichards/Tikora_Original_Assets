@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'assets/creator-studio/studio-room/generate_studio_room.py'
+      - '.github/workflows/build-studio-assets.yml'
   workflow_dispatch:
 
 permissions:
