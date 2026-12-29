@@ -1,0 +1,67 @@
+name: Build original TIKORA Studio 3D room assets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/creator-studio/studio-room/generate_studio_room.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-studio-room:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout original assets
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender
+          blender --version
+      - name: Generate editable Blender source, GLB and preview
+        env:
+          TIKORA_STUDIO_ASSET_OUT: ${{ github.workspace }}/assets/creator-studio/generated/studio-room
+        run: |
+          mkdir -p "$TIKORA_STUDIO_ASSET_OUT"
+          blender --background --factory-startup --python assets/creator-studio/studio-room/generate_studio_room.py
+          test -s "$TIKORA_STUDIO_ASSET_OUT/tikora-studio-room.blend"
+          test -s "$TIKORA_STUDIO_ASSET_OUT/tikora-studio-room.glb"
+          test -s "$TIKORA_STUDIO_ASSET_OUT/tikora-studio-room-preview.png"
+          cd "$TIKORA_STUDIO_ASSET_OUT"
+          sha256sum tikora-studio-room.blend tikora-studio-room.glb tikora-studio-room-preview.png > SHA256SUMS.txt
+          cat > asset-manifest.json <<'EOF'
+          {
+            "asset": "TIKORA Studio Room",
+            "category": "creator-studio",
+            "source": "generate_studio_room.py",
+            "sourceFormat": "Blender Python",
+            "exports": ["tikora-studio-room.blend", "tikora-studio-room.glb", "tikora-studio-room-preview.png"],
+            "license": "Original TIKORA procedural asset",
+            "status": "generated-awaiting-visual-and-runtime-approval",
+            "runtimeIntegrated": false
+          }
+          EOF
+      - name: Commit generated source and exports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/creator-studio/generated/studio-room
+          if git diff --cached --quiet; then
+            echo "No generated asset changes."
+          else
+            git commit -m "Generate original TIKORA Studio room 3D assets"
+            git push origin HEAD:main
+          fi
+      - name: Upload asset build evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: tikora-studio-room-assets
+          path: assets/creator-studio/generated/studio-room/
+          if-no-files-found: error
+          retention-days: 30
