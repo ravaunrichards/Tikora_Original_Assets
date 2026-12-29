@@ -1,3 +1,4 @@
+"""Generate original TIKORA Studio room geometry, materials, lighting and export assets."""
 import bpy
 import math
 import os
