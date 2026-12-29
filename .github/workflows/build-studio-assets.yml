@@ -21,6 +21,7 @@ jobs:
           fetch-depth: 0
       - name: Install Blender
         run: |
+          sudo apt-get update -qq -o Acquire::Retries=1 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20
           timeout 180 sudo apt-get install -y blender libegl1 libgl1 libxkbcommon0 python3-numpy
           blender --version
       - name: Generate editable Blender source, GLB and preview
