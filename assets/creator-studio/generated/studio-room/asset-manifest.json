@@ -9,7 +9,8 @@
     "tikora-studio-room-preview.png"
   ],
   "license": "Original TIKORA procedural asset",
-  "status": "generated-and-linked-pending-production-verification",
-  "runtimeIntegrated": false,
-  "integrationStatus": "merged-main-pending-production-verification"
+  "status": "production-deployed",
+  "runtimeIntegrated": true,
+  "integrationStatus": "merged-main-and-deployed-to-existing-tikora-frontend",
+  "runtimeVerification": "The deployed TIKORA frontend includes the StudioRoomViewer component and references this GLB/preview. The public model-viewer runtime URL is reachable. Authenticated in-app visual interaction has not been separately exercised with a user session."
 }
