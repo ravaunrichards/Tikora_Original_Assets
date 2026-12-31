@@ -1,0 +1,85 @@
+name: Build Numbered TIKORA Recognition Prototypes
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tooling/blender/build_recognition_assets.py"
+      - "tooling/validate_recognition_build.py"
+      - "tooling/register_recognition_assets.py"
+      - ".github/workflows/build-recognition-prototypes.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tikora-recognition-prototypes-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build, validate and publish numbered recognition concepts
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install Blender and export dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes blender libegl1 libgl1 libxrender1 libxi6 libxfixes3 libxxf86vm1 python3-numpy
+
+      - name: Build 50 gifter badges and 10 rank ribbons
+        env:
+          PYTHONPATH: /usr/lib/python3/dist-packages
+        run: blender --background --factory-startup --python tooling/blender/build_recognition_assets.py
+
+      - name: Validate all GLB packages and checksums
+        run: python3 tooling/validate_recognition_build.py
+
+      - name: Register concept packages in the asset catalogue
+        run: python3 tooling/register_recognition_assets.py
+
+      - name: Validate the complete original asset catalogue
+        run: python3 tooling/validate_library.py
+
+      - name: Copy generated packages into their collection folders
+        run: |
+          set -euo pipefail
+          for level in $(seq -w 1 50); do
+            asset_id="gifter-badge-level-${level}"
+            destination="assets/badges-achievements/${asset_id}/prototype"
+            mkdir -p "${destination}"
+            cp -a "build/recognition/gifter-badges/${asset_id}/." "${destination}/"
+          done
+          for position in $(seq -w 1 10); do
+            asset_id="ranking-ribbon-position-${position}"
+            destination="assets/ranking-ribbons/${asset_id}/prototype"
+            mkdir -p "${destination}"
+            cp -a "build/recognition/ranking-ribbons/${asset_id}/." "${destination}/"
+          done
+
+      - name: Commit verified concept assets
+        run: |
+          set -euo pipefail
+          git fetch origin "${GITHUB_REF_NAME}"
+          git rebase "origin/${GITHUB_REF_NAME}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/ASSET_CATALOG.json assets/badges-achievements/gifter-badge-level-*/prototype/ assets/ranking-ribbons/*/prototype/
+          if git diff --cached --quiet; then
+            echo "Recognition concept assets are already current."
+          else
+            git commit -m "Build 50 TIKORA gifter badges and 10 ranking ribbons"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Publish validated recognition package
+        uses: actions/upload-artifact@v4
+        with:
+          name: tikora-numbered-recognition-3d-concepts
+          path: build/recognition/
+          if-no-files-found: error
+          retention-days: 30
