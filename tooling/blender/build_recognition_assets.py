@@ -1,5 +1,5 @@
 """Generate 50 original TIKORA gifter crests, 10 rank ribbons and 8 3D gift families."""
-import bpy, math, json, os, hashlib
+import bpy, math, json, os, hashlib, colorsys
 from mathutils import Vector
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),"..",".."))
 OUT=os.path.join(ROOT,"build","recognition"); os.makedirs(OUT,exist_ok=True)
@@ -99,8 +99,10 @@ def star_mesh(name,material):
  for i in range(10): faces.append((i,(i+1)%10,(i+1)%10+10,i+10))
  me=bpy.data.meshes.new(name); me.from_pydata(verts,[],faces); me.update()
  o=bpy.data.objects.new(name,me); bpy.context.collection.objects.link(o); apply(o,material); finish(o,.045); return o
-def build_gift_family(index,name,color):
- scene_setup("TIKORA original gift family "+str(index),4.2)
+def build_gift_family(index,name,color,variant_seed=0):
+ h,s,v=colorsys.rgb_to_hsv(*color)
+ color=colorsys.hsv_to_rgb((h+variant_seed/64)%1,min(1,s+(variant_seed%5)*.025),min(1,v+.025*(variant_seed%4)))
+ scene_setup("TIKORA original gift family "+str(index)+" variant "+str(variant_seed),4.2)
  metal=mat("TIKORA gift alloy "+str(index),color,.88,.2)
  enamel=mat("TIKORA gift enamel "+str(index),tuple(min(1,v*1.15) for v in color),.56,.18)
  shadow=mat("TIKORA gift shadow "+str(index),tuple(v*.35 for v in color),.72,.25)
@@ -157,18 +159,38 @@ def build_gift_family(index,name,color):
     uv("Wing feather crystal",(side*(.35+j*.22),-.12,.18+j*.18),(.09,.07,.12),crystal)
   uv("Wing central crest",(0,-.16,.02),(.32,.18,.48),metal)
   ring("Wing aura",(0,0,0),1.15,.035,crystal)
+ # Per-gift variant jewels make the 64 deterministic catalogue variants visually distinct.
+ for j in range(1+(variant_seed%6)):
+  angle=math.tau*j/max(1,1+(variant_seed%6))+(variant_seed*.11)
+  uv("Variant gemstone "+str(j),(math.cos(angle)*.94,-.58,math.sin(angle)*.94),(.065,.045,.065),crystal)
  label("TIKORA",(0,-.78,-1.18),.13,metal)
 def package_gift(index,name,color):
  folder=os.path.join(GIFT_OUT,"gift-family-"+str(index).zfill(2)); os.makedirs(folder,exist_ok=True)
- build_gift_family(index,name,color)
- s=bpy.context.scene; s.render.filepath=os.path.join(folder,"preview.png")
- bpy.ops.wm.save_as_mainfile(filepath=os.path.join(folder,"source.blend")); bpy.ops.render.render(write_still=True)
- bpy.ops.object.select_all(action="SELECT"); bpy.ops.export_scene.gltf(filepath=os.path.join(folder,"model.glb"),export_format="GLB",export_apply=True)
+ variants=os.path.join(folder,"variants"); os.makedirs(variants,exist_ok=True)
+ variant_records=[]
+ for variant_seed in range(64):
+  build_gift_family(index,name,color,variant_seed)
+  s=bpy.context.scene
+  if variant_seed==0:
+   s.render.filepath=os.path.join(folder,"preview.png")
+   bpy.ops.wm.save_as_mainfile(filepath=os.path.join(folder,"source.blend"))
+   bpy.ops.render.render(write_still=True)
+   bpy.ops.object.select_all(action="SELECT")
+   bpy.ops.export_scene.gltf(filepath=os.path.join(folder,"model.glb"),export_format="GLB",export_apply=True)
+  else:
+   s.render.resolution_x=256; s.render.resolution_y=256; s.eevee.taa_render_samples=12
+   s.render.filepath=os.path.join(variants,"variant-"+str(variant_seed).zfill(2)+".png")
+   bpy.ops.render.render(write_still=True)
+  if variant_seed==0:
+   import shutil
+   shutil.copy2(os.path.join(folder,"preview.png"),os.path.join(variants,"variant-00.png"))
+  variant_path=os.path.join(variants,"variant-"+str(variant_seed).zfill(2)+".png")
+  variant_records.append({"variantSeed":variant_seed,"file":"variants/variant-"+str(variant_seed).zfill(2)+".png","bytes":os.path.getsize(variant_path),"sha256":sha(variant_path)})
  files={}
  for fn in ("source.blend","model.glb","preview.png"):
   p=os.path.join(folder,fn); files[fn]={"bytes":os.path.getsize(p),"sha256":sha(p)}
- with open(os.path.join(folder,"manifest.json"),"w") as f: json.dump({"assetId":"gift-family-"+str(index).zfill(2),"name":name,"collection":"live-gifts","status":"prototype","generator":"tooling/blender/build_recognition_assets.py","metadata":{"familyIndex":index,"coinPriceMapping":"The full gift catalogue maps to this family by stable gift-ID hash; individual coin prices are preserved in catalog/tikora-original-gift-catalog.json"},"blenderVersion":bpy.app.version_string,"deliverables":files,"approvalRequired":True},f,indent=2)
- print("BUILT GIFT FAMILY","gift-family-"+str(index).zfill(2))
+ with open(os.path.join(folder,"manifest.json"),"w") as f: json.dump({"assetId":"gift-family-"+str(index).zfill(2),"name":name,"collection":"live-gifts","status":"prototype","generator":"tooling/blender/build_recognition_assets.py","metadata":{"familyIndex":index,"variantCount":64,"coinPriceMapping":"Every active gift maps to one of 512 original 3D preview variants by stable gift-ID hash; coin prices remain in catalog/tikora-original-gift-catalog.json"},"blenderVersion":bpy.app.version_string,"deliverables":files,"variants":variant_records,"approvalRequired":True},f,indent=2)
+ print("BUILT GIFT FAMILY","gift-family-"+str(index).zfill(2),"with 64 3D variants")
 
 def sha(p):
  h=hashlib.sha256()
