@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "ranking-ribbon-position-03",
+  "displayName": "TIKORA Ranking Ribbon #3",
+  "variant": "tikora-original",
+  "status": "concept",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4824476,
+      "sha256": "a7a4ab6133e59df34374e4d0b8c8f2bbf761457e949e0235a5e3d02f110b4681"
+    },
+    "model.glb": {
+      "bytes": 499680,
+      "sha256": "3245354285457f9c21fefc4898345b1c49863f1debe5cc4f9f757cedfa0023a9"
+    },
+    "preview.png": {
+      "bytes": 189344,
+      "sha256": "ce1420d144d57f6e9eaa6076726f6b2c21a45dbc446219494439df7a6870c5d2"
+    }
+  },
+  "qualityNote": "Original numbered 3D recognition concept. Requires art direction, visual, accessibility, rights and target-device performance review, plus TIKORA integration QA before production approval."
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "gifter-badge-level-43",
+  "displayName": "Gifter Level 43 Badge",
+  "variant": "tikora-original",
+  "status": "concept",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4457160,
+      "sha256": "74de2fc535cdfb3f914ba9d2a3a55cec43ba3b62ea3085360a537dee73bc2c4d"
+    },
+    "model.glb": {
+      "bytes": 592764,
+      "sha256": "a6dea8c08e51757a0c492e039b59999f9f367515097b7aeb45877b464a11bf59"
+    },
+    "preview.png": {
+      "bytes": 252746,
+      "sha256": "9b6f8b875528e4bce7796de4e845c26578ef5bf11ba1ed7d4addd6e757f6ebb5"
+    }
+  },
+  "qualityNote": "Original numbered 3D recognition concept. Requires art direction, visual, accessibility, rights and target-device performance review, plus TIKORA integration QA before production approval."
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-31T17:36:22.444974Z",
   "statusLegend": [
     "planned",
     "concept",
@@ -28,9 +28,987 @@
     "social-reactions",
     "system-ui-icons",
     "vehicles-worlds",
-    "sound-effects"
+    "sound-effects",
+    "ranking-ribbons"
   ],
   "assets": [
+    {
+      "id": "academy-masterclass-emblem",
+      "name": "Academy Masterclass Emblem",
+      "collection": "academy",
+      "variant": "tikora-original",
+      "sourceFiles": [],
+      "deliveryFiles": [],
+      "status": "planned",
+      "rightsStatus": "original-work-to-be-authored",
+      "qaEvidence": []
+    },
+    {
+      "id": "badge-creator-legend",
+      "name": "Creator Legend Badge",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [],
+      "deliveryFiles": [],
+      "status": "planned",
+      "rightsStatus": "original-work-to-be-authored",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-01",
+      "name": "Gifter Level 01",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-01/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-01/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-01/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-01/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-02",
+      "name": "Gifter Level 02",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-02/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-02/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-02/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-02/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-03",
+      "name": "Gifter Level 03",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-03/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-03/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-03/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-03/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-04",
+      "name": "Gifter Level 04",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-04/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-04/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-04/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-04/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-05",
+      "name": "Gifter Level 05",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-05/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-05/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-05/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-05/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-06",
+      "name": "Gifter Level 06",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-06/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-06/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-06/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-06/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-07",
+      "name": "Gifter Level 07",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-07/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-07/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-07/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-07/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-08",
+      "name": "Gifter Level 08",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-08/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-08/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-08/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-08/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-09",
+      "name": "Gifter Level 09",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-09/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-09/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-09/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-09/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-10",
+      "name": "Gifter Level 10",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-10/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-10/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-10/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-10/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-11",
+      "name": "Gifter Level 11",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-11/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-11/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-11/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-11/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-12",
+      "name": "Gifter Level 12",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-12/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-12/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-12/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-12/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-13",
+      "name": "Gifter Level 13",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-13/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-13/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-13/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-13/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-14",
+      "name": "Gifter Level 14",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-14/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-14/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-14/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-14/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-15",
+      "name": "Gifter Level 15",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-15/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-15/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-15/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-15/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-16",
+      "name": "Gifter Level 16",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-16/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-16/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-16/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-16/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-17",
+      "name": "Gifter Level 17",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-17/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-17/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-17/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-17/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-18",
+      "name": "Gifter Level 18",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-18/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-18/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-18/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-18/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-19",
+      "name": "Gifter Level 19",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-19/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-19/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-19/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-19/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-20",
+      "name": "Gifter Level 20",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-20/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-20/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-20/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-20/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-21",
+      "name": "Gifter Level 21",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-21/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-21/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-21/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-21/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-22",
+      "name": "Gifter Level 22",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-22/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-22/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-22/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-22/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-23",
+      "name": "Gifter Level 23",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-23/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-23/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-23/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-23/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-24",
+      "name": "Gifter Level 24",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-24/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-24/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-24/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-24/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-25",
+      "name": "Gifter Level 25",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-25/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-25/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-25/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-25/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-26",
+      "name": "Gifter Level 26",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-26/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-26/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-26/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-26/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-27",
+      "name": "Gifter Level 27",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-27/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-27/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-27/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-27/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-28",
+      "name": "Gifter Level 28",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-28/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-28/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-28/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-28/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-29",
+      "name": "Gifter Level 29",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-29/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-29/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-29/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-29/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-30",
+      "name": "Gifter Level 30",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-30/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-30/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-30/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-30/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-31",
+      "name": "Gifter Level 31",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-31/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-31/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-31/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-31/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-32",
+      "name": "Gifter Level 32",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-32/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-32/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-32/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-32/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-33",
+      "name": "Gifter Level 33",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-33/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-33/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-33/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-33/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-34",
+      "name": "Gifter Level 34",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-34/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-34/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-34/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-34/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-35",
+      "name": "Gifter Level 35",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-35/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-35/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-35/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-35/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-36",
+      "name": "Gifter Level 36",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-36/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-36/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-36/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-36/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-37",
+      "name": "Gifter Level 37",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-37/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-37/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-37/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-37/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-38",
+      "name": "Gifter Level 38",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-38/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-38/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-38/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-38/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-39",
+      "name": "Gifter Level 39",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-39/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-39/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-39/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-39/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-40",
+      "name": "Gifter Level 40",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-40/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-40/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-40/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-40/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-41",
+      "name": "Gifter Level 41",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-41/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-41/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-41/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-41/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-42",
+      "name": "Gifter Level 42",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-42/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-42/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-42/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-42/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-43",
+      "name": "Gifter Level 43",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-43/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-43/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-43/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-43/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-44",
+      "name": "Gifter Level 44",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-44/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-44/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-44/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-44/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-45",
+      "name": "Gifter Level 45",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-45/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-45/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-45/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-45/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-46",
+      "name": "Gifter Level 46",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-46/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-46/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-46/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-46/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-47",
+      "name": "Gifter Level 47",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-47/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-47/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-47/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-47/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-48",
+      "name": "Gifter Level 48",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-48/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-48/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-48/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-48/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-49",
+      "name": "Gifter Level 49",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-49/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-49/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-49/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-49/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "gifter-badge-level-50",
+      "name": "Gifter Level 50",
+      "collection": "badges-achievements",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/badges-achievements/gifter-badge-level-50/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/badges-achievements/gifter-badge-level-50/prototype/model.glb",
+        "assets/badges-achievements/gifter-badge-level-50/prototype/preview.png",
+        "assets/badges-achievements/gifter-badge-level-50/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "commerce-prism-coin",
+      "name": "TIKORA Prism Coin",
+      "collection": "commerce-wallet",
+      "variant": "tikora-original",
+      "sourceFiles": [],
+      "deliveryFiles": [],
+      "status": "planned",
+      "rightsStatus": "original-work-to-be-authored",
+      "qaEvidence": []
+    },
+    {
+      "id": "gamewave-holographic-controller",
+      "name": "GameWave Holographic Controller",
+      "collection": "gamewave",
+      "variant": "tikora-original",
+      "sourceFiles": [],
+      "deliveryFiles": [],
+      "status": "planned",
+      "rightsStatus": "original-work-to-be-authored",
+      "qaEvidence": []
+    },
+    {
+      "id": "live-effect-battle-victory",
+      "name": "Battle Victory Sequence",
+      "collection": "live-effects",
+      "variant": "tikora-original",
+      "sourceFiles": [],
+      "deliveryFiles": [],
+      "status": "planned",
+      "rightsStatus": "original-work-to-be-authored",
+      "qaEvidence": []
+    },
+    {
+      "id": "live-effect-gift-combo",
+      "name": "Gift Combo Celebration",
+      "collection": "live-effects",
+      "variant": "tikora-original",
+      "sourceFiles": [],
+      "deliveryFiles": [],
+      "status": "planned",
+      "rightsStatus": "original-work-to-be-authored",
+      "qaEvidence": []
+    },
+    {
+      "id": "live-effect-gift-goal",
+      "name": "Gift Goal Completion",
+      "collection": "live-effects",
+      "variant": "tikora-original",
+      "sourceFiles": [],
+      "deliveryFiles": [],
+      "status": "planned",
+      "rightsStatus": "original-work-to-be-authored",
+      "qaEvidence": []
+    },
     {
       "id": "gift-abyssal-sovereign",
       "name": "Abyssal Sovereign",
@@ -45,54 +1023,6 @@
         "assets/live-gifts/gift-abyssal-sovereign/prototype/model.glb",
         "assets/live-gifts/gift-abyssal-sovereign/prototype/preview.png",
         "assets/live-gifts/gift-abyssal-sovereign/prototype/manifest.json"
-      ],
-      "status": "draft",
-      "rightsStatus": "original-procedural-source-authored-for-tikora",
-      "qaEvidence": [
-        "Blender Cycles render completed in GitHub Actions run 52080540240",
-        "GLB 2.0 header and declared length validated",
-        "SHA-256 checksums validated against generated manifest",
-        "Procedural prototype only; final visual/audio/accessibility/performance/integration approval outstanding"
-      ]
-    },
-    {
-      "id": "gift-veloce-aether-gt",
-      "name": "Veloce Aether GT",
-      "collection": "live-gifts",
-      "referenceConcept": "Sports Car — Lime Green",
-      "creativeBrief": "fictional hypercar with bespoke bodywork, TIKORA graphite/gold trim and original wheel/lighting signature",
-      "variant": "tikora-original",
-      "sourceFiles": [
-        "assets/live-gifts/gift-veloce-aether-gt/prototype/source.blend"
-      ],
-      "deliveryFiles": [
-        "assets/live-gifts/gift-veloce-aether-gt/prototype/model.glb",
-        "assets/live-gifts/gift-veloce-aether-gt/prototype/preview.png",
-        "assets/live-gifts/gift-veloce-aether-gt/prototype/manifest.json"
-      ],
-      "status": "draft",
-      "rightsStatus": "original-procedural-source-authored-for-tikora",
-      "qaEvidence": [
-        "Blender Cycles render completed in GitHub Actions run 52080540240",
-        "GLB 2.0 header and declared length validated",
-        "SHA-256 checksums validated against generated manifest",
-        "Procedural prototype only; final visual/audio/accessibility/performance/integration approval outstanding"
-      ]
-    },
-    {
-      "id": "gift-embermane-crown",
-      "name": "Embermane Crown",
-      "collection": "live-gifts",
-      "referenceConcept": "Lion",
-      "creativeBrief": "original regal lion with ember mane, bespoke armor and non-source-specific staging",
-      "variant": "tikora-original",
-      "sourceFiles": [
-        "assets/live-gifts/gift-embermane-crown/prototype/source.blend"
-      ],
-      "deliveryFiles": [
-        "assets/live-gifts/gift-embermane-crown/prototype/model.glb",
-        "assets/live-gifts/gift-embermane-crown/prototype/preview.png",
-        "assets/live-gifts/gift-embermane-crown/prototype/manifest.json"
       ],
       "status": "draft",
       "rightsStatus": "original-procedural-source-authored-for-tikora",
@@ -128,6 +1058,30 @@
       ]
     },
     {
+      "id": "gift-embermane-crown",
+      "name": "Embermane Crown",
+      "collection": "live-gifts",
+      "referenceConcept": "Lion",
+      "creativeBrief": "original regal lion with ember mane, bespoke armor and non-source-specific staging",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/live-gifts/gift-embermane-crown/prototype/source.blend"
+      ],
+      "deliveryFiles": [
+        "assets/live-gifts/gift-embermane-crown/prototype/model.glb",
+        "assets/live-gifts/gift-embermane-crown/prototype/preview.png",
+        "assets/live-gifts/gift-embermane-crown/prototype/manifest.json"
+      ],
+      "status": "draft",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": [
+        "Blender Cycles render completed in GitHub Actions run 52080540240",
+        "GLB 2.0 header and declared length validated",
+        "SHA-256 checksums validated against generated manifest",
+        "Procedural prototype only; final visual/audio/accessibility/performance/integration approval outstanding"
+      ]
+    },
+    {
       "id": "gift-tempest-regent",
       "name": "Tempest Regent",
       "collection": "live-gifts",
@@ -152,86 +1106,33 @@
       ]
     },
     {
-      "id": "live-effect-gift-combo",
-      "name": "Gift Combo Celebration",
-      "collection": "live-effects",
+      "id": "gift-veloce-aether-gt",
+      "name": "Veloce Aether GT",
+      "collection": "live-gifts",
+      "referenceConcept": "Sports Car — Lime Green",
+      "creativeBrief": "fictional hypercar with bespoke bodywork, TIKORA graphite/gold trim and original wheel/lighting signature",
       "variant": "tikora-original",
-      "sourceFiles": [],
-      "deliveryFiles": [],
-      "status": "planned",
-      "rightsStatus": "original-work-to-be-authored",
-      "qaEvidence": []
-    },
-    {
-      "id": "live-effect-battle-victory",
-      "name": "Battle Victory Sequence",
-      "collection": "live-effects",
-      "variant": "tikora-original",
-      "sourceFiles": [],
-      "deliveryFiles": [],
-      "status": "planned",
-      "rightsStatus": "original-work-to-be-authored",
-      "qaEvidence": []
-    },
-    {
-      "id": "live-effect-gift-goal",
-      "name": "Gift Goal Completion",
-      "collection": "live-effects",
-      "variant": "tikora-original",
-      "sourceFiles": [],
-      "deliveryFiles": [],
-      "status": "planned",
-      "rightsStatus": "original-work-to-be-authored",
-      "qaEvidence": []
-    },
-    {
-      "id": "profile-frame-creator-elite",
-      "name": "Creator Elite Frame",
-      "collection": "profile-creator",
-      "variant": "tikora-original",
-      "sourceFiles": [],
-      "deliveryFiles": [],
-      "status": "planned",
-      "rightsStatus": "original-work-to-be-authored",
-      "qaEvidence": []
-    },
-    {
-      "id": "badge-creator-legend",
-      "name": "Creator Legend Badge",
-      "collection": "badges-achievements",
-      "variant": "tikora-original",
-      "sourceFiles": [],
-      "deliveryFiles": [],
-      "status": "planned",
-      "rightsStatus": "original-work-to-be-authored",
-      "qaEvidence": []
-    },
-    {
-      "id": "reaction-prism-heart",
-      "name": "Prism Heart Reaction",
-      "collection": "social-reactions",
-      "variant": "tikora-original",
-      "sourceFiles": [],
-      "deliveryFiles": [],
-      "status": "planned",
-      "rightsStatus": "original-work-to-be-authored",
-      "qaEvidence": []
+      "sourceFiles": [
+        "assets/live-gifts/gift-veloce-aether-gt/prototype/source.blend"
+      ],
+      "deliveryFiles": [
+        "assets/live-gifts/gift-veloce-aether-gt/prototype/model.glb",
+        "assets/live-gifts/gift-veloce-aether-gt/prototype/preview.png",
+        "assets/live-gifts/gift-veloce-aether-gt/prototype/manifest.json"
+      ],
+      "status": "draft",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": [
+        "Blender Cycles render completed in GitHub Actions run 52080540240",
+        "GLB 2.0 header and declared length validated",
+        "SHA-256 checksums validated against generated manifest",
+        "Procedural prototype only; final visual/audio/accessibility/performance/integration approval outstanding"
+      ]
     },
     {
       "id": "overlay-live-top-gifter",
       "name": "LIVE Top Gifter Overlay",
       "collection": "live-ui-overlays",
-      "variant": "tikora-original",
-      "sourceFiles": [],
-      "deliveryFiles": [],
-      "status": "planned",
-      "rightsStatus": "original-work-to-be-authored",
-      "qaEvidence": []
-    },
-    {
-      "id": "gamewave-holographic-controller",
-      "name": "GameWave Holographic Controller",
-      "collection": "gamewave",
       "variant": "tikora-original",
       "sourceFiles": [],
       "deliveryFiles": [],
@@ -251,9 +1152,9 @@
       "qaEvidence": []
     },
     {
-      "id": "academy-masterclass-emblem",
-      "name": "Academy Masterclass Emblem",
-      "collection": "academy",
+      "id": "profile-frame-creator-elite",
+      "name": "Creator Elite Frame",
+      "collection": "profile-creator",
       "variant": "tikora-original",
       "sourceFiles": [],
       "deliveryFiles": [],
@@ -262,9 +1163,189 @@
       "qaEvidence": []
     },
     {
-      "id": "commerce-prism-coin",
-      "name": "TIKORA Prism Coin",
-      "collection": "commerce-wallet",
+      "id": "ranking-ribbon-position-01",
+      "name": "Ranking Ribbon Position 01",
+      "collection": "ranking-ribbons",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-01/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-01/prototype/model.glb",
+        "assets/ranking-ribbons/ranking-ribbon-position-01/prototype/preview.png",
+        "assets/ranking-ribbons/ranking-ribbon-position-01/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "ranking-ribbon-position-02",
+      "name": "Ranking Ribbon Position 02",
+      "collection": "ranking-ribbons",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-02/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-02/prototype/model.glb",
+        "assets/ranking-ribbons/ranking-ribbon-position-02/prototype/preview.png",
+        "assets/ranking-ribbons/ranking-ribbon-position-02/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "ranking-ribbon-position-03",
+      "name": "Ranking Ribbon Position 03",
+      "collection": "ranking-ribbons",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-03/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-03/prototype/model.glb",
+        "assets/ranking-ribbons/ranking-ribbon-position-03/prototype/preview.png",
+        "assets/ranking-ribbons/ranking-ribbon-position-03/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "ranking-ribbon-position-04",
+      "name": "Ranking Ribbon Position 04",
+      "collection": "ranking-ribbons",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-04/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-04/prototype/model.glb",
+        "assets/ranking-ribbons/ranking-ribbon-position-04/prototype/preview.png",
+        "assets/ranking-ribbons/ranking-ribbon-position-04/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "ranking-ribbon-position-05",
+      "name": "Ranking Ribbon Position 05",
+      "collection": "ranking-ribbons",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-05/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-05/prototype/model.glb",
+        "assets/ranking-ribbons/ranking-ribbon-position-05/prototype/preview.png",
+        "assets/ranking-ribbons/ranking-ribbon-position-05/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "ranking-ribbon-position-06",
+      "name": "Ranking Ribbon Position 06",
+      "collection": "ranking-ribbons",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-06/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-06/prototype/model.glb",
+        "assets/ranking-ribbons/ranking-ribbon-position-06/prototype/preview.png",
+        "assets/ranking-ribbons/ranking-ribbon-position-06/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "ranking-ribbon-position-07",
+      "name": "Ranking Ribbon Position 07",
+      "collection": "ranking-ribbons",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-07/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-07/prototype/model.glb",
+        "assets/ranking-ribbons/ranking-ribbon-position-07/prototype/preview.png",
+        "assets/ranking-ribbons/ranking-ribbon-position-07/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "ranking-ribbon-position-08",
+      "name": "Ranking Ribbon Position 08",
+      "collection": "ranking-ribbons",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-08/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-08/prototype/model.glb",
+        "assets/ranking-ribbons/ranking-ribbon-position-08/prototype/preview.png",
+        "assets/ranking-ribbons/ranking-ribbon-position-08/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "ranking-ribbon-position-09",
+      "name": "Ranking Ribbon Position 09",
+      "collection": "ranking-ribbons",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-09/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-09/prototype/model.glb",
+        "assets/ranking-ribbons/ranking-ribbon-position-09/prototype/preview.png",
+        "assets/ranking-ribbons/ranking-ribbon-position-09/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "ranking-ribbon-position-10",
+      "name": "Ranking Ribbon Position 10",
+      "collection": "ranking-ribbons",
+      "variant": "tikora-original",
+      "sourceFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-10/prototype/source.blend",
+        "tooling/blender/build_recognition_assets.py"
+      ],
+      "deliveryFiles": [
+        "assets/ranking-ribbons/ranking-ribbon-position-10/prototype/model.glb",
+        "assets/ranking-ribbons/ranking-ribbon-position-10/prototype/preview.png",
+        "assets/ranking-ribbons/ranking-ribbon-position-10/prototype/manifest.json"
+      ],
+      "status": "concept",
+      "rightsStatus": "original-procedural-source-authored-for-tikora",
+      "qaEvidence": []
+    },
+    {
+      "id": "reaction-prism-heart",
+      "name": "Prism Heart Reaction",
+      "collection": "social-reactions",
       "variant": "tikora-original",
       "sourceFiles": [],
       "deliveryFiles": [],
@@ -273,15 +1354,15 @@
       "qaEvidence": []
     },
     {
-      "id": "sfx-gift-prism-shimmer",
-      "name": "Gift Prism Shimmer",
+      "id": "sfx-action-success",
+      "name": "Action Success",
       "collection": "sound-effects",
       "variant": "tikora-original",
       "sourceFiles": [
         "tooling/audio/generate_original_sfx.py"
       ],
       "deliveryFiles": [
-        "assets/sound-effects/procedural-original/sfx-gift-prism-shimmer.wav",
+        "assets/sound-effects/procedural-original/sfx-action-success.wav",
         "assets/sound-effects/procedural-original/manifest.json"
       ],
       "status": "draft",
@@ -313,15 +1394,15 @@
       ]
     },
     {
-      "id": "sfx-live-session-start",
-      "name": "LIVE Session Start",
+      "id": "sfx-gift-prism-shimmer",
+      "name": "Gift Prism Shimmer",
       "collection": "sound-effects",
       "variant": "tikora-original",
       "sourceFiles": [
         "tooling/audio/generate_original_sfx.py"
       ],
       "deliveryFiles": [
-        "assets/sound-effects/procedural-original/sfx-live-session-start.wav",
+        "assets/sound-effects/procedural-original/sfx-gift-prism-shimmer.wav",
         "assets/sound-effects/procedural-original/manifest.json"
       ],
       "status": "draft",
@@ -333,15 +1414,15 @@
       ]
     },
     {
-      "id": "sfx-action-success",
-      "name": "Action Success",
+      "id": "sfx-live-session-start",
+      "name": "LIVE Session Start",
       "collection": "sound-effects",
       "variant": "tikora-original",
       "sourceFiles": [
         "tooling/audio/generate_original_sfx.py"
       ],
       "deliveryFiles": [
-        "assets/sound-effects/procedural-original/sfx-action-success.wav",
+        "assets/sound-effects/procedural-original/sfx-live-session-start.wav",
         "assets/sound-effects/procedural-original/manifest.json"
       ],
       "status": "draft",

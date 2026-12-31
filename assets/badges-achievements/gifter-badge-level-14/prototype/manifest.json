@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "assetId": "gifter-badge-level-14",
+  "displayName": "Gifter Level 14 Badge",
+  "variant": "tikora-original",
+  "status": "concept",
+  "rightsStatus": "original-procedural-source-authored-for-tikora",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "blenderVersion": "4.0.2",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2463852,
+      "sha256": "a4255b910999ffce548e458d26ad01ecc20a3da95aadda0226e366e7475b046c"
+    },
+    "model.glb": {
+      "bytes": 524308,
+      "sha256": "91919cff9bf050f7523669894f6796ff365dc91f4725ba666e68462bf2f2d685"
+    },
+    "preview.png": {
+      "bytes": 253184,
+      "sha256": "214b10086a5251f530394b5da8fecd0696cfea9cf662650c730dbf2142bfc4a4"
+    }
+  },
+  "qualityNote": "Original numbered 3D recognition concept. Requires art direction, visual, accessibility, rights and target-device performance review, plus TIKORA integration QA before production approval."
+}
