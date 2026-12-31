@@ -7,7 +7,8 @@ GIFT_OUT=os.path.join(ROOT,"build","gifts"); os.makedirs(GIFT_OUT,exist_ok=True)
 TIERS=[("Spark",(.55,.66,.78)),("Ember",(.72,.31,.12)),("Crest",(.82,.57,.24)),("Aegis",(.08,.30,.64)),("Luminary",(.65,.79,.88)),("Sovereign",(.42,.20,.68)),("Mythic",(.08,.62,.72)),("Eternal",(.83,.48,.48)),("Ascendant",(.83,.85,.94)),("Apex",(.16,.19,.25))]
 NAMES=["First Spark","Kindled Flame","Bright Ember","Steady Glow","Rising Fire","Warm Welcome","Golden Flicker","Flamekeeper","Radiant Heart","Blazing Crest","Silver Laurel","Gilded Laurel","Crestbearer","Crownward","High Crest","Azure Guard","Sapphire Sentinel","Prism Aegis","Aegis Keeper","Aegis Prime","Starforged","Nova Herald","Luminous Path","Solar Beacon","Luminary Prime","Violet Regent","Amethyst Crown","Royal Constellation","Sovereign Guard","Sovereign Prime","Arcane Signal","Mythic Herald","Celestial Sigil","Mythic Crown","Mythic Prime","Everlight","Eternal Beacon","Eternal Crest","Eternal Crown","Eternal Prime","Skyward Oath","Aurora Ascendant","Ascendant Crest","Ascendant Crown","Ascendant Prime","Diamond Vanguard","Apex Radiance","Apex Sovereign","Apex Crown","Apex Eternal"]
 THRESHOLDS=[1,8,18,34,56,90,140,220,340,530,820,1260,1920,2840,4340,6420,9280,13500,19400,27600,39600,54600,75800,105000,144000,196000,265000,357000,478000,637000,845000,1120000,1470000,1920000,2500000,3230000,4180000,5380000,6890000,8780000,11200000,14100000,17800000,22300000,30000000,37500000,47500000,60000000,75000000,97500000]
-RANKS=[("Crown One",(.82,.59,.24)),("Crown Two",(.72,.79,.88)),("Crown Three",(.58,.32,.20)),("Vanguard Four",(.16,.38,.68)),("Vanguard Five",(.42,.25,.65)),("Vanguard Six",(.18,.52,.39)),("Vanguard Seven",(.68,.20,.27)),("Vanguard Eight",(.42,.48,.57)),("Vanguard Nine",(.74,.78,.83)),("Vanguard Ten",(.16,.19,.25))]
+RANK_COLORS=[(.82,.59,.24),(.72,.79,.88),(.58,.32,.20),(.16,.38,.68),(.42,.25,.65),(.18,.52,.39),(.68,.20,.27),(.42,.48,.57),(.74,.78,.83),(.16,.19,.25)]
+RANKS=[("TIKORA Rank "+str(i).zfill(3),RANK_COLORS[(i-1)%len(RANK_COLORS)]) for i in range(1,101)]
 
 GIFT_FAMILIES=[
  ("Gilded Gift Box",(.82,.57,.24)),
@@ -212,7 +213,7 @@ def package(aid,name,collection,metadata):
 for level,name in enumerate(NAMES,1):
  package("gifter-level-"+str(level).zfill(2),name,"gifter-badges",{"level":level,"tier":TIERS[(level-1)//5][0],"thresholdCoins":THRESHOLDS[level-1]})
 for position,(name,color) in enumerate(RANKS,1):
- package("rank-ribbon-"+str(position).zfill(2),name,"ranking-ribbons",{"position":position,"color":list(color)})
+ package("rank-ribbon-"+str(position).zfill(3),name,"ranking-ribbons",{"position":position,"color":list(color)})
 for index,(name,color) in enumerate(GIFT_FAMILIES,1):
  package_gift(index,name,color)
 print("Built 50 original gifter crests, 10 ranking ribbons and 8 original 3D gift families.")
