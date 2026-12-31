@@ -3,10 +3,22 @@ import bpy, math, json, os, hashlib
 from mathutils import Vector
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),"..",".."))
 OUT=os.path.join(ROOT,"build","recognition"); os.makedirs(OUT,exist_ok=True)
+GIFT_OUT=os.path.join(ROOT,"build","gifts"); os.makedirs(GIFT_OUT,exist_ok=True)
 TIERS=[("Spark",(.55,.66,.78)),("Ember",(.72,.31,.12)),("Crest",(.82,.57,.24)),("Aegis",(.08,.30,.64)),("Luminary",(.65,.79,.88)),("Sovereign",(.42,.20,.68)),("Mythic",(.08,.62,.72)),("Eternal",(.83,.48,.48)),("Ascendant",(.83,.85,.94)),("Apex",(.16,.19,.25))]
 NAMES=["First Spark","Kindled Flame","Bright Ember","Steady Glow","Rising Fire","Warm Welcome","Golden Flicker","Flamekeeper","Radiant Heart","Blazing Crest","Silver Laurel","Gilded Laurel","Crestbearer","Crownward","High Crest","Azure Guard","Sapphire Sentinel","Prism Aegis","Aegis Keeper","Aegis Prime","Starforged","Nova Herald","Luminous Path","Solar Beacon","Luminary Prime","Violet Regent","Amethyst Crown","Royal Constellation","Sovereign Guard","Sovereign Prime","Arcane Signal","Mythic Herald","Celestial Sigil","Mythic Crown","Mythic Prime","Everlight","Eternal Beacon","Eternal Crest","Eternal Crown","Eternal Prime","Skyward Oath","Aurora Ascendant","Ascendant Crest","Ascendant Crown","Ascendant Prime","Diamond Vanguard","Apex Radiance","Apex Sovereign","Apex Crown","Apex Eternal"]
 THRESHOLDS=[1,8,18,34,56,90,140,220,340,530,820,1260,1920,2840,4340,6420,9280,13500,19400,27600,39600,54600,75800,105000,144000,196000,265000,357000,478000,637000,845000,1120000,1470000,1920000,2500000,3230000,4180000,5380000,6890000,8780000,11200000,14100000,17800000,22300000,30000000,37500000,47500000,60000000,75000000,97500000]
 RANKS=[("Crown One",(.82,.59,.24)),("Crown Two",(.72,.79,.88)),("Crown Three",(.58,.32,.20)),("Vanguard Four",(.16,.38,.68)),("Vanguard Five",(.42,.25,.65)),("Vanguard Six",(.18,.52,.39)),("Vanguard Seven",(.68,.20,.27)),("Vanguard Eight",(.42,.48,.57)),("Vanguard Nine",(.74,.78,.83)),("Vanguard Ten",(.16,.19,.25))]
+
+GIFT_FAMILIES=[
+ ("Gilded Gift Box",(.82,.57,.24)),
+ ("Prism Star",(.55,.72,.92)),
+ ("Heartlight",(.88,.34,.50)),
+ ("Crownspire",(.84,.67,.30)),
+ ("Celestial Orb",(.22,.55,.83)),
+ ("Ember Flame",(.91,.28,.10)),
+ ("Regal Trophy",(.76,.55,.28)),
+ ("Aether Wings",(.52,.68,.91)),
+]
 def mat(name,color,metal=.72,rough=.22):
  m=bpy.data.materials.new(name); m.diffuse_color=(*color,1); m.use_nodes=True
  p=m.node_tree.nodes.get("Principled BSDF"); p.inputs["Base Color"].default_value=(*color,1); p.inputs["Metallic"].default_value=metal; p.inputs["Roughness"].default_value=rough
@@ -70,6 +82,94 @@ def build_ribbon(position,name,color):
   cube("Folded ribbon tail",(side*.82,-.03,-.72),(.45,.22,1.5),metal,.06,(0,0,side*.14))
   cube("Tail enamel inlay",(side*.82,-.17,-.72),(.12,.04,.82),gem,.02,(0,0,side*.14))
  label(str(position),(0,-.52,-.02),.5,metal); label("NO. "+str(position),(0,-.50,-.48),.12,gem)
+
+def cone(name,loc,radius,depth,material,rotation=(0,0,0),vertices=48):
+ bpy.ops.mesh.primitive_cone_add(vertices=vertices,radius1=radius,radius2=0,depth=depth,location=loc,rotation=rotation)
+ o=bpy.context.object; o.name=name; apply(o,material); finish(o,.025); return o
+def cylinder(name,loc,radius,depth,material,rotation=(0,0,0)):
+ bpy.ops.mesh.primitive_cylinder_add(vertices=64,radius=radius,depth=depth,location=loc,rotation=rotation)
+ o=bpy.context.object; o.name=name; apply(o,material); finish(o,.035); return o
+def star_mesh(name,material):
+ outer,inner=1.12,.48; verts=[]
+ for y in (-.16,.16):
+  for i in range(10):
+   a=math.pi/2+i*math.pi/5; r=outer if i%2==0 else inner
+   verts.append((math.cos(a)*r,y,math.sin(a)*r))
+ faces=[tuple(range(9,-1,-1)),tuple(range(10,20))]
+ for i in range(10): faces.append((i,(i+1)%10,(i+1)%10+10,i+10))
+ me=bpy.data.meshes.new(name); me.from_pydata(verts,[],faces); me.update()
+ o=bpy.data.objects.new(name,me); bpy.context.collection.objects.link(o); apply(o,material); finish(o,.045); return o
+def build_gift_family(index,name,color):
+ scene_setup("TIKORA original gift family "+str(index),4.2)
+ metal=mat("TIKORA gift alloy "+str(index),color,.88,.2)
+ enamel=mat("TIKORA gift enamel "+str(index),tuple(min(1,v*1.15) for v in color),.56,.18)
+ shadow=mat("TIKORA gift shadow "+str(index),tuple(v*.35 for v in color),.72,.25)
+ crystal=mat("TIKORA gift crystal "+str(index),(.35,.78,.9),.34,.12)
+ if index==1:
+  cube("Sculpted gift body",(0,0,0),(1.55,.95,1.35),enamel,.14)
+  cube("Gift lid",(0,0,.78),(1.72,1.02,.28),metal,.08)
+  cube("Vertical satin ribbon",(0,-.51,.08),(.22,.07,1.45),metal,.025)
+  cube("Horizontal satin ribbon",(0,-.52,.1),(1.62,.07,.2),metal,.025)
+  uv("Gift bow left",(-.23,-.58,1.02),(.28,.09,.16),crystal)
+  uv("Gift bow right",(.23,-.58,1.02),(.28,.09,.16),crystal)
+  uv("Gift bow jewel",(0,-.65,1.02),(.10,.07,.10),metal)
+ elif index==2:
+  star_mesh("Faceted eight-ray prism star",metal)
+  uv("Star center crystal",(0,-.24,0),(.32,.10,.32),crystal)
+  ring("Star halo",(0,-.08,0),1.12,.035,enamel)
+ elif index==3:
+  uv("Heart left lobe",(-.34,-.05,.34),(.52,.30,.55),enamel)
+  uv("Heart right lobe",(.34,-.05,.34),(.52,.30,.55),enamel)
+  cone("Heart tapered point",(0,-.04,-.30),.72,1.22,metal,(math.pi,0,0),64)
+  uv("Heart center jewel",(0,-.38,.16),(.19,.08,.24),crystal)
+  ring("Heart halo",(0,-.04,.05),.92,.045,metal)
+ elif index==4:
+  cylinder("Crown lower band",(0,0,-.42),.92,.28,metal)
+  cube("Crown front plate",(0,-.43,-.08),(1.72,.18,.72),enamel,.08)
+  for j in range(5):
+   x=-.72+j*.36
+   cone("Crown raised point "+str(j),(x,-.02,.55 if j%2==0 else .36),.19,.82,metal)
+   uv("Crown jewel "+str(j),(x,-.52,.02),(.09,.06,.11),crystal)
+ elif index==5:
+  uv("Celestial polished orb",(0,0,0),(.93,.76,.93),enamel)
+  ring("Orb equatorial ring",(0,0,0),1.12,.06,metal)
+  ring("Orb meridian ring",(0,0,0),1.02,.045,crystal)
+  uv("Orb heart prism",(0,-.77,.08),(.28,.10,.28),crystal)
+  for j in range(6):
+   a=math.tau*j/6; uv("Orb orbit jewel "+str(j),(math.cos(a)*1.18,-.05,math.sin(a)*1.18),(.10,.08,.10),metal)
+ elif index==6:
+  cone("Flame lower body",(0,0,-.02),.66,1.85,metal,(math.pi,0,0),64)
+  uv("Flame core",(0,-.32,-.05),(.34,.12,.68),crystal)
+  cone("Flame upper tongue",(.08,-.03,.72),.32,1.15,enamel,(0,0,.12),48)
+  for side in (-1,1): uv("Flame side flare",(side*.47,-.02,.02),(.24,.13,.52),metal)
+ elif index==7:
+  cylinder("Trophy pedestal",(0,0,-.92),.66,.22,shadow)
+  cylinder("Trophy stem",(0,0,-.52),.16,.62,metal)
+  cylinder("Trophy cup base",(0,0,-.12),.48,.16,metal)
+  cone("Trophy chalice",(0,0,.38),.72,1.05,enamel,(math.pi,0,0),64)
+  ring("Trophy rim",(0,0,.9),.69,.055,metal)
+  for side in (-1,1): ring("Trophy handle",(side*.64,0,.38),.32,.06,metal)
+  uv("Trophy center gem",(0,-.57,.32),(.18,.08,.18),crystal)
+ else:
+  for side in (-1,1):
+   for j in range(4):
+    cube("Aether wing feather",(side*(.35+j*.22),.02,.12+j*.18),(.35,.16,.78-j*.08),enamel,.07,(0,0,side*(.35+j*.06)))
+    uv("Wing feather crystal",(side*(.35+j*.22),-.12,.18+j*.18),(.09,.07,.12),crystal)
+  uv("Wing central crest",(0,-.16,.02),(.32,.18,.48),metal)
+  ring("Wing aura",(0,0,0),1.15,.035,crystal)
+ label("TIKORA",(0,-.78,-1.18),.13,metal)
+def package_gift(index,name,color):
+ folder=os.path.join(GIFT_OUT,"gift-family-"+str(index).zfill(2)); os.makedirs(folder,exist_ok=True)
+ build_gift_family(index,name,color)
+ s=bpy.context.scene; s.render.filepath=os.path.join(folder,"preview.png")
+ bpy.ops.wm.save_as_mainfile(filepath=os.path.join(folder,"source.blend")); bpy.ops.render.render(write_still=True)
+ bpy.ops.object.select_all(action="SELECT"); bpy.ops.export_scene.gltf(filepath=os.path.join(folder,"model.glb"),export_format="GLB",export_apply=True)
+ files={}
+ for fn in ("source.blend","model.glb","preview.png"):
+  p=os.path.join(folder,fn); files[fn]={"bytes":os.path.getsize(p),"sha256":sha(p)}
+ with open(os.path.join(folder,"manifest.json"),"w") as f: json.dump({"assetId":"gift-family-"+str(index).zfill(2),"name":name,"collection":"live-gifts","status":"prototype","generator":"tooling/blender/build_recognition_assets.py","metadata":{"familyIndex":index,"coinPriceMapping":"The full gift catalogue maps to this family by stable gift-ID hash; individual coin prices are preserved in catalog/tikora-original-gift-catalog.json"},"blenderVersion":bpy.app.version_string,"deliverables":files,"approvalRequired":True},f,indent=2)
+ print("BUILT GIFT FAMILY","gift-family-"+str(index).zfill(2))
+
 def sha(p):
  h=hashlib.sha256()
  with open(p,"rb") as f:
@@ -91,6 +191,8 @@ for level,name in enumerate(NAMES,1):
  package("gifter-level-"+str(level).zfill(2),name,"gifter-badges",{"level":level,"tier":TIERS[(level-1)//5][0],"thresholdCoins":THRESHOLDS[level-1]})
 for position,(name,color) in enumerate(RANKS,1):
  package("rank-ribbon-"+str(position).zfill(2),name,"ranking-ribbons",{"position":position,"color":list(color)})
-print("Built 50 gifter crests and 10 ranking ribbons.")
+for index,(name,color) in enumerate(GIFT_FAMILIES,1):
+ package_gift(index,name,color)
+print("Built 50 original gifter crests, 10 ranking ribbons and 8 original 3D gift families.")
 
 # CI trigger: recognition prototype generation is intentionally reproducible and remains marked prototype until review.
