@@ -101,7 +101,11 @@ def text_object(name,value,loc,size,mat,align="CENTER"):
     c.size=size; c.extrude=.025; c.bevel_depth=.006; c.bevel_resolution=2
     o=bpy.data.objects.new(name,c); bpy.context.collection.objects.link(o)
     o.location=loc; o.rotation_euler=(math.pi/2,0,0); o.data.materials.append(mat)
-    return o
+    bpy.ops.object.select_all(action="DESELECT")
+    o.select_set(True)
+    bpy.context.view_layer.objects.active=o
+    bpy.ops.object.convert(target="MESH")
+    return bpy.context.view_layer.objects.active
 
 def curve(name,points,thickness,mat):
     c=bpy.data.curves.new(name,"CURVE"); c.dimensions="3D"; c.bevel_depth=thickness; c.bevel_resolution=4
