@@ -21,9 +21,11 @@ jobs:
       - name: Install Blender
         run: |
           sudo apt-get update
-          sudo apt-get install --yes blender libegl1 libgl1 libxrender1 libxi6 libxfixes3 libxxf86vm1
+          sudo apt-get install --yes blender python3-numpy libegl1 libgl1 libxrender1 libxi6 libxfixes3 libxxf86vm1
       - name: Build 50 gifter crests and 10 rank ribbons
-        run: blender --background --factory-startup --python tooling/blender/build_recognition_assets.py
+        run: blender --background --factory-startup --python-exit-code 1 --python tooling/blender/build_recognition_assets.py
+        env:
+          PYTHONPATH: /usr/lib/python3/dist-packages
       - name: Validate all prototype packages
         run: python3 tooling/validate_recognition_assets.py
       - name: Commit prototype packages to the checked-out branch
