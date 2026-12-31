@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 1,
+  "brand": "TIKORA",
+  "status": "prototype",
+  "compatibility": "Retain all existing level IDs and cumulative gift-coin thresholds. This is a visual/name layer only; do not change wallet, gift ledger, XP, ranking calculations or historical records.",
+  "tiers": [
+    {
+      "name": "Spark",
+      "material": "polished silver",
+      "levels": "1-5"
+    },
+    {
+      "name": "Ember",
+      "material": "warm copper",
+      "levels": "6-10"
+    },
+    {
+      "name": "Crest",
+      "material": "champagne gold",
+      "levels": "11-15"
+    },
+    {
+      "name": "Aegis",
+      "material": "deep sapphire",
+      "levels": "16-20"
+    },
+    {
+      "name": "Luminary",
+      "material": "iridescent platinum",
+      "levels": "21-25"
+    },
+    {
+      "name": "Sovereign",
+      "material": "royal amethyst",
+      "levels": "26-30"
+    },
+    {
+      "name": "Mythic",
+      "material": "obsidian and electric cyan",
+      "levels": "31-35"
+    },
+    {
+      "name": "Eternal",
+      "material": "rose gold and crystal",
+      "levels": "36-40"
+    },
+    {
+      "name": "Ascendant",
+      "material": "white gold and aurora",
+      "levels": "41-45"
+    },
+    {
+      "name": "Apex",
+      "material": "black titanium and diamond",
+      "levels": "46-50"
+    }
+  ],
+  "gifterLevels": [
+    {
+      "level": 1,
+      "name": "First Spark",
+      "tier": "Spark",
+      "material": "polished silver",
+      "thresholdCoins": 1,
+      "assetId": "gifter-level-01"
+    },
+    {
+      "level": 2,
+      "name": "Kindled Flame",
+      "tier": "Spark",
+      "material": "polished silver",
+      "thresholdCoins": 8,
+      "assetId": "gifter-level-02"
+    },
+    {
+      "level": 3,
+      "name": "Bright Ember",
+      "tier": "Spark",
+      "material": "polished silver",
+      "thresholdCoins": 18,
+      "assetId": "gifter-level-03"
+    },
+    {
+      "level": 4,
+      "name": "Steady Glow",
+      "tier": "Spark",
+      "material": "polished silver",
+      "thresholdCoins": 34,
+      "assetId": "gifter-level-04"
+    },
+    {
+      "level": 5,
+      "name": "Rising Fire",
+      "tier": "Spark",
+      "material": "polished silver",
+      "thresholdCoins": 56,
+      "assetId": "gifter-level-05"
+    },
+    {
+      "level": 6,
+      "name": "Warm Welcome",
+      "tier": "Ember",
+      "material": "warm copper",
+      "thresholdCoins": 90,
+      "assetId": "gifter-level-06"
+    },
+    {
+      "level": 7,
+      "name": "Golden Flicker",
+      "tier": "Ember",
+      "material": "warm copper",
+      "thresholdCoins": 140,
+      "assetId": "gifter-level-07"
+    },
+    {
+      "level": 8,
+      "name": "Flamekeeper",
+      "tier": "Ember",
+      "material": "warm copper",
+      "thresholdCoins": 220,
+      "assetId": "gifter-level-08"
+    },
+    {
+      "level": 9,
+      "name": "Radiant Heart",
+      "tier": "Ember",
+      "material": "warm copper",
+      "thresholdCoins": 340,
+      "assetId": "gifter-level-09"
+    },
+    {
+      "level": 10,
+      "name": "Blazing Crest",
+      "tier": "Ember",
+      "material": "warm copper",
+      "thresholdCoins": 530,
+      "assetId": "gifter-level-10"
+    },
+    {
+      "level": 11,
+      "name": "Silver Laurel",
+      "tier": "Crest",
+      "material": "champagne gold",
+      "thresholdCoins": 820,
+      "assetId": "gifter-level-11"
+    },
+    {
+      "level": 12,
+      "name": "Gilded Laurel",
+      "tier": "Crest",
+      "material": "champagne gold",
+      "thresholdCoins": 1260,
+      "assetId": "gifter-level-12"
+    },
+    {
+      "level": 13,
+      "name": "Crestbearer",
+      "tier": "Crest",
+      "material": "champagne gold",
+      "thresholdCoins": 1920,
+      "assetId": "gifter-level-13"
+    },
+    {
+      "level": 14,
+      "name": "Crownward",
+      "tier": "Crest",
+      "material": "champagne gold",
+      "thresholdCoins": 2840,
+      "assetId": "gifter-level-14"
+    },
+    {
+      "level": 15,
+      "name": "High Crest",
+      "tier": "Crest",
+      "material": "champagne gold",
+      "thresholdCoins": 4340,
+      "assetId": "gifter-level-15"
+    },
+    {
+      "level": 16,
+      "name": "Azure Guard",
+      "tier": "Aegis",
+      "material": "deep sapphire",
+      "thresholdCoins": 6420,
+      "assetId": "gifter-level-16"
+    },
+    {
+      "level": 17,
+      "name": "Sapphire Sentinel",
+      "tier": "Aegis",
+      "material": "deep sapphire",
+      "thresholdCoins": 9280,
+      "assetId": "gifter-level-17"
+    },
+    {
+      "level": 18,
+      "name": "Prism Aegis",
+      "tier": "Aegis",
+      "material": "deep sapphire",
+      "thresholdCoins": 13500,
+      "assetId": "gifter-level-18"
+    },
+    {
+      "level": 19,
+      "name": "Aegis Keeper",
+      "tier": "Aegis",
+      "material": "deep sapphire",
+      "thresholdCoins": 19400,
+      "assetId": "gifter-level-19"
+    },
+    {
+      "level": 20,
+      "name": "Aegis Prime",
+      "tier": "Aegis",
+      "material": "deep sapphire",
+      "thresholdCoins": 27600,
+      "assetId": "gifter-level-20"
+    },
+    {
+      "level": 21,
+      "name": "Starforged",
+      "tier": "Luminary",
+      "material": "iridescent platinum",
+      "thresholdCoins": 39600,
+      "assetId": "gifter-level-21"
+    },
+    {
+      "level": 22,
+      "name": "Nova Herald",
+      "tier": "Luminary",
+      "material": "iridescent platinum",
+      "thresholdCoins": 54600,
+      "assetId": "gifter-level-22"
+    },
+    {
+      "level": 23,
+      "name": "Luminous Path",
+      "tier": "Luminary",
+      "material": "iridescent platinum",
+      "thresholdCoins": 75800,
+      "assetId": "gifter-level-23"
+    },
+    {
+      "level": 24,
+      "name": "Solar Beacon",
+      "tier": "Luminary",
+      "material": "iridescent platinum",
+      "thresholdCoins": 105000,
+      "assetId": "gifter-level-24"
+    },
+    {
+      "level": 25,
+      "name": "Luminary Prime",
+      "tier": "Luminary",
+      "material": "iridescent platinum",
+      "thresholdCoins": 144000,
+      "assetId": "gifter-level-25"
+    },
+    {
+      "level": 26,
+      "name": "Violet Regent",
+      "tier": "Sovereign",
+      "material": "royal amethyst",
+      "thresholdCoins": 196000,
+      "assetId": "gifter-level-26"
+    },
+    {
+      "level": 27,
+      "name": "Amethyst Crown",
+      "tier": "Sovereign",
+      "material": "royal amethyst",
+      "thresholdCoins": 265000,
+      "assetId": "gifter-level-27"
+    },
+    {
+      "level": 28,
+      "name": "Royal Constellation",
+      "tier": "Sovereign",
+      "material": "royal amethyst",
+      "thresholdCoins": 357000,
+      "assetId": "gifter-level-28"
+    },
+    {
+      "level": 29,
+      "name": "Sovereign Guard",
+      "tier": "Sovereign",
+      "material": "royal amethyst",
+      "thresholdCoins": 478000,
+      "assetId": "gifter-level-29"
+    },
+    {
+      "level": 30,
+      "name": "Sovereign Prime",
+      "tier": "Sovereign",
+      "material": "royal amethyst",
+      "thresholdCoins": 637000,
+      "assetId": "gifter-level-30"
+    },
+    {
+      "level": 31,
+      "name": "Arcane Signal",
+      "tier": "Mythic",
+      "material": "obsidian and electric cyan",
+      "thresholdCoins": 845000,
+      "assetId": "gifter-level-31"
+    },
+    {
+      "level": 32,
+      "name": "Mythic Herald",
+      "tier": "Mythic",
+      "material": "obsidian and electric cyan",
+      "thresholdCoins": 1120000,
+      "assetId": "gifter-level-32"
+    },
+    {
+      "level": 33,
+      "name": "Celestial Sigil",
+      "tier": "Mythic",
+      "material": "obsidian and electric cyan",
+      "thresholdCoins": 1470000,
+      "assetId": "gifter-level-33"
+    },
+    {
+      "level": 34,
+      "name": "Mythic Crown",
+      "tier": "Mythic",
+      "material": "obsidian and electric cyan",
+      "thresholdCoins": 1920000,
+      "assetId": "gifter-level-34"
+    },
+    {
+      "level": 35,
+      "name": "Mythic Prime",
+      "tier": "Mythic",
+      "material": "obsidian and electric cyan",
+      "thresholdCoins": 2500000,
+      "assetId": "gifter-level-35"
+    },
+    {
+      "level": 36,
+      "name": "Everlight",
+      "tier": "Eternal",
+      "material": "rose gold and crystal",
+      "thresholdCoins": 3230000,
+      "assetId": "gifter-level-36"
+    },
+    {
+      "level": 37,
+      "name": "Eternal Beacon",
+      "tier": "Eternal",
+      "material": "rose gold and crystal",
+      "thresholdCoins": 4180000,
+      "assetId": "gifter-level-37"
+    },
+    {
+      "level": 38,
+      "name": "Eternal Crest",
+      "tier": "Eternal",
+      "material": "rose gold and crystal",
+      "thresholdCoins": 5380000,
+      "assetId": "gifter-level-38"
+    },
+    {
+      "level": 39,
+      "name": "Eternal Crown",
+      "tier": "Eternal",
+      "material": "rose gold and crystal",
+      "thresholdCoins": 6890000,
+      "assetId": "gifter-level-39"
+    },
+    {
+      "level": 40,
+      "name": "Eternal Prime",
+      "tier": "Eternal",
+      "material": "rose gold and crystal",
+      "thresholdCoins": 8780000,
+      "assetId": "gifter-level-40"
+    },
+    {
+      "level": 41,
+      "name": "Skyward Oath",
+      "tier": "Ascendant",
+      "material": "white gold and aurora",
+      "thresholdCoins": 11200000,
+      "assetId": "gifter-level-41"
+    },
+    {
+      "level": 42,
+      "name": "Aurora Ascendant",
+      "tier": "Ascendant",
+      "material": "white gold and aurora",
+      "thresholdCoins": 14100000,
+      "assetId": "gifter-level-42"
+    },
+    {
+      "level": 43,
+      "name": "Ascendant Crest",
+      "tier": "Ascendant",
+      "material": "white gold and aurora",
+      "thresholdCoins": 17800000,
+      "assetId": "gifter-level-43"
+    },
+    {
+      "level": 44,
+      "name": "Ascendant Crown",
+      "tier": "Ascendant",
+      "material": "white gold and aurora",
+      "thresholdCoins": 22300000,
+      "assetId": "gifter-level-44"
+    },
+    {
+      "level": 45,
+      "name": "Ascendant Prime",
+      "tier": "Ascendant",
+      "material": "white gold and aurora",
+      "thresholdCoins": 30000000,
+      "assetId": "gifter-level-45"
+    },
+    {
+      "level": 46,
+      "name": "Diamond Vanguard",
+      "tier": "Apex",
+      "material": "black titanium and diamond",
+      "thresholdCoins": 37500000,
+      "assetId": "gifter-level-46"
+    },
+    {
+      "level": 47,
+      "name": "Apex Radiance",
+      "tier": "Apex",
+      "material": "black titanium and diamond",
+      "thresholdCoins": 47500000,
+      "assetId": "gifter-level-47"
+    },
+    {
+      "level": 48,
+      "name": "Apex Sovereign",
+      "tier": "Apex",
+      "material": "black titanium and diamond",
+      "thresholdCoins": 60000000,
+      "assetId": "gifter-level-48"
+    },
+    {
+      "level": 49,
+      "name": "Apex Crown",
+      "tier": "Apex",
+      "material": "black titanium and diamond",
+      "thresholdCoins": 75000000,
+      "assetId": "gifter-level-49"
+    },
+    {
+      "level": 50,
+      "name": "Apex Eternal",
+      "tier": "Apex",
+      "material": "black titanium and diamond",
+      "thresholdCoins": 97500000,
+      "assetId": "gifter-level-50"
+    }
+  ],
+  "rankingRibbons": [
+    {
+      "position": 1,
+      "name": "Crown One",
+      "assetId": "rank-ribbon-01"
+    },
+    {
+      "position": 2,
+      "name": "Crown Two",
+      "assetId": "rank-ribbon-02"
+    },
+    {
+      "position": 3,
+      "name": "Crown Three",
+      "assetId": "rank-ribbon-03"
+    },
+    {
+      "position": 4,
+      "name": "Vanguard Four",
+      "assetId": "rank-ribbon-04"
+    },
+    {
+      "position": 5,
+      "name": "Vanguard Five",
+      "assetId": "rank-ribbon-05"
+    },
+    {
+      "position": 6,
+      "name": "Vanguard Six",
+      "assetId": "rank-ribbon-06"
+    },
+    {
+      "position": 7,
+      "name": "Vanguard Seven",
+      "assetId": "rank-ribbon-07"
+    },
+    {
+      "position": 8,
+      "name": "Vanguard Eight",
+      "assetId": "rank-ribbon-08"
+    },
+    {
+      "position": 9,
+      "name": "Vanguard Nine",
+      "assetId": "rank-ribbon-09"
+    },
+    {
+      "position": 10,
+      "name": "Vanguard Ten",
+      "assetId": "rank-ribbon-10"
+    }
+  ],
+  "artDirection": {
+    "silhouette": "Original faceted crest shield with layered machined rim, inset prism and per-level geometry variation",
+    "materials": "Physically based metal, enamel and gemstone finishes",
+    "profile": "Compact art with readable level number and accessible text label",
+    "ribbon": "Original folded-ribbon silhouette with large rank number",
+    "accessibility": "No colour-only meaning; reduced-motion static variant required"
+  },
+  "releasePolicy": {
+    "status": "prototype",
+    "productionApprovalRequires": [
+      "Human visual review",
+      "Rights/provenance review",
+      "GLB validation and checksums",
+      "Mobile and desktop performance checks",
+      "Contrast and reduced-motion checks",
+      "TIKORA profile, LIVE chat and ranking integration QA"
+    ]
+  }
+}
