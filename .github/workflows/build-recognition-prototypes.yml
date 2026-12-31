@@ -7,6 +7,8 @@ on:
       - "tooling/blender/build_recognition_assets.py"
       - "tooling/validate_recognition_assets.py"
       - "catalog/recognition-system.json"
+      - "catalog/tikora-original-gift-catalog.json"
+      - "tooling/validate_tikora_gift_catalog.py"
 permissions:
   contents: write
 concurrency:
@@ -22,6 +24,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install --yes blender python3-numpy libegl1 libgl1 libxrender1 libxi6 libxfixes3 libxxf86vm1
+      - name: Validate all 1,687 original gift catalogue records
+        run: python3 tooling/validate_tikora_gift_catalog.py
       - name: Build 50 gifter crests, 10 rank ribbons and 8 original 3D gift families
         run: blender --background --factory-startup --python-exit-code 1 --python tooling/blender/build_recognition_assets.py
         env:
