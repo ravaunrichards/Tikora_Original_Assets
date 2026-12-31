@@ -10,8 +10,8 @@
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
   "deliverables": {
     "source.blend": {
-      "bytes": 3936168,
-      "sha256": "aba9ea41cfd3266042b8d809127b36d7e4167d1026289f124e44c2e84619c99e"
+      "bytes": 3933360,
+      "sha256": "121e123408a14ad2a61b3f622d000c057d1228bb28aca0a1ce10b07e42a1b48c"
     },
     "model.glb": {
       "bytes": 647176,
@@ -19,7 +19,7 @@
     },
     "preview.png": {
       "bytes": 252504,
-      "sha256": "a50788d6f21eda4af6886bea4501448897cafd79e98064af79fe2a26c712fdf0"
+      "sha256": "d8a6821c2be9c0702337ba270cfd1f305022ae635f58a8843f3dd613f7521829"
     }
   },
   "qualityNote": "Original numbered 3D recognition concept. Requires art direction, visual, accessibility, rights and target-device performance review, plus TIKORA integration QA before production approval."
