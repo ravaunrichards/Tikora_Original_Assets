@@ -76,7 +76,6 @@ def clear_scene(name):
 def finish_edges(obj,width=.04):
     bevel=obj.modifiers.new("TIKORA | machined edge highlights","BEVEL")
     bevel.width=width; bevel.segments=4
-    obj.modifiers.new("TIKORA | weighted studio normals","WEIGHTED_NORMAL")
     return obj
 
 def cylinder(name,loc,radius,depth,mat,rotation=(math.pi/2,0,0),vertices=96):
