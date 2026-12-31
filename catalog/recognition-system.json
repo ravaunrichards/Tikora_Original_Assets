@@ -460,60 +460,610 @@
   "rankingRibbons": [
     {
       "position": 1,
-      "name": "Crown One",
-      "assetId": "rank-ribbon-01"
+      "name": "TIKORA Rank 001",
+      "assetId": "rank-ribbon-001",
+      "finish": "champagne gold"
     },
     {
       "position": 2,
-      "name": "Crown Two",
-      "assetId": "rank-ribbon-02"
+      "name": "TIKORA Rank 002",
+      "assetId": "rank-ribbon-002",
+      "finish": "platinum silver"
     },
     {
       "position": 3,
-      "name": "Crown Three",
-      "assetId": "rank-ribbon-03"
+      "name": "TIKORA Rank 003",
+      "assetId": "rank-ribbon-003",
+      "finish": "burnished bronze"
     },
     {
       "position": 4,
-      "name": "Vanguard Four",
-      "assetId": "rank-ribbon-04"
+      "name": "TIKORA Rank 004",
+      "assetId": "rank-ribbon-004",
+      "finish": "sapphire steel"
     },
     {
       "position": 5,
-      "name": "Vanguard Five",
-      "assetId": "rank-ribbon-05"
+      "name": "TIKORA Rank 005",
+      "assetId": "rank-ribbon-005",
+      "finish": "amethyst steel"
     },
     {
       "position": 6,
-      "name": "Vanguard Six",
-      "assetId": "rank-ribbon-06"
+      "name": "TIKORA Rank 006",
+      "assetId": "rank-ribbon-006",
+      "finish": "emerald steel"
     },
     {
       "position": 7,
-      "name": "Vanguard Seven",
-      "assetId": "rank-ribbon-07"
+      "name": "TIKORA Rank 007",
+      "assetId": "rank-ribbon-007",
+      "finish": "ruby steel"
     },
     {
       "position": 8,
-      "name": "Vanguard Eight",
-      "assetId": "rank-ribbon-08"
+      "name": "TIKORA Rank 008",
+      "assetId": "rank-ribbon-008",
+      "finish": "titanium"
     },
     {
       "position": 9,
-      "name": "Vanguard Nine",
-      "assetId": "rank-ribbon-09"
+      "name": "TIKORA Rank 009",
+      "assetId": "rank-ribbon-009",
+      "finish": "pearl silver"
     },
     {
       "position": 10,
-      "name": "Vanguard Ten",
-      "assetId": "rank-ribbon-10"
+      "name": "TIKORA Rank 010",
+      "assetId": "rank-ribbon-010",
+      "finish": "obsidian"
+    },
+    {
+      "position": 11,
+      "name": "TIKORA Rank 011",
+      "assetId": "rank-ribbon-011",
+      "finish": "champagne gold"
+    },
+    {
+      "position": 12,
+      "name": "TIKORA Rank 012",
+      "assetId": "rank-ribbon-012",
+      "finish": "platinum silver"
+    },
+    {
+      "position": 13,
+      "name": "TIKORA Rank 013",
+      "assetId": "rank-ribbon-013",
+      "finish": "burnished bronze"
+    },
+    {
+      "position": 14,
+      "name": "TIKORA Rank 014",
+      "assetId": "rank-ribbon-014",
+      "finish": "sapphire steel"
+    },
+    {
+      "position": 15,
+      "name": "TIKORA Rank 015",
+      "assetId": "rank-ribbon-015",
+      "finish": "amethyst steel"
+    },
+    {
+      "position": 16,
+      "name": "TIKORA Rank 016",
+      "assetId": "rank-ribbon-016",
+      "finish": "emerald steel"
+    },
+    {
+      "position": 17,
+      "name": "TIKORA Rank 017",
+      "assetId": "rank-ribbon-017",
+      "finish": "ruby steel"
+    },
+    {
+      "position": 18,
+      "name": "TIKORA Rank 018",
+      "assetId": "rank-ribbon-018",
+      "finish": "titanium"
+    },
+    {
+      "position": 19,
+      "name": "TIKORA Rank 019",
+      "assetId": "rank-ribbon-019",
+      "finish": "pearl silver"
+    },
+    {
+      "position": 20,
+      "name": "TIKORA Rank 020",
+      "assetId": "rank-ribbon-020",
+      "finish": "obsidian"
+    },
+    {
+      "position": 21,
+      "name": "TIKORA Rank 021",
+      "assetId": "rank-ribbon-021",
+      "finish": "champagne gold"
+    },
+    {
+      "position": 22,
+      "name": "TIKORA Rank 022",
+      "assetId": "rank-ribbon-022",
+      "finish": "platinum silver"
+    },
+    {
+      "position": 23,
+      "name": "TIKORA Rank 023",
+      "assetId": "rank-ribbon-023",
+      "finish": "burnished bronze"
+    },
+    {
+      "position": 24,
+      "name": "TIKORA Rank 024",
+      "assetId": "rank-ribbon-024",
+      "finish": "sapphire steel"
+    },
+    {
+      "position": 25,
+      "name": "TIKORA Rank 025",
+      "assetId": "rank-ribbon-025",
+      "finish": "amethyst steel"
+    },
+    {
+      "position": 26,
+      "name": "TIKORA Rank 026",
+      "assetId": "rank-ribbon-026",
+      "finish": "emerald steel"
+    },
+    {
+      "position": 27,
+      "name": "TIKORA Rank 027",
+      "assetId": "rank-ribbon-027",
+      "finish": "ruby steel"
+    },
+    {
+      "position": 28,
+      "name": "TIKORA Rank 028",
+      "assetId": "rank-ribbon-028",
+      "finish": "titanium"
+    },
+    {
+      "position": 29,
+      "name": "TIKORA Rank 029",
+      "assetId": "rank-ribbon-029",
+      "finish": "pearl silver"
+    },
+    {
+      "position": 30,
+      "name": "TIKORA Rank 030",
+      "assetId": "rank-ribbon-030",
+      "finish": "obsidian"
+    },
+    {
+      "position": 31,
+      "name": "TIKORA Rank 031",
+      "assetId": "rank-ribbon-031",
+      "finish": "champagne gold"
+    },
+    {
+      "position": 32,
+      "name": "TIKORA Rank 032",
+      "assetId": "rank-ribbon-032",
+      "finish": "platinum silver"
+    },
+    {
+      "position": 33,
+      "name": "TIKORA Rank 033",
+      "assetId": "rank-ribbon-033",
+      "finish": "burnished bronze"
+    },
+    {
+      "position": 34,
+      "name": "TIKORA Rank 034",
+      "assetId": "rank-ribbon-034",
+      "finish": "sapphire steel"
+    },
+    {
+      "position": 35,
+      "name": "TIKORA Rank 035",
+      "assetId": "rank-ribbon-035",
+      "finish": "amethyst steel"
+    },
+    {
+      "position": 36,
+      "name": "TIKORA Rank 036",
+      "assetId": "rank-ribbon-036",
+      "finish": "emerald steel"
+    },
+    {
+      "position": 37,
+      "name": "TIKORA Rank 037",
+      "assetId": "rank-ribbon-037",
+      "finish": "ruby steel"
+    },
+    {
+      "position": 38,
+      "name": "TIKORA Rank 038",
+      "assetId": "rank-ribbon-038",
+      "finish": "titanium"
+    },
+    {
+      "position": 39,
+      "name": "TIKORA Rank 039",
+      "assetId": "rank-ribbon-039",
+      "finish": "pearl silver"
+    },
+    {
+      "position": 40,
+      "name": "TIKORA Rank 040",
+      "assetId": "rank-ribbon-040",
+      "finish": "obsidian"
+    },
+    {
+      "position": 41,
+      "name": "TIKORA Rank 041",
+      "assetId": "rank-ribbon-041",
+      "finish": "champagne gold"
+    },
+    {
+      "position": 42,
+      "name": "TIKORA Rank 042",
+      "assetId": "rank-ribbon-042",
+      "finish": "platinum silver"
+    },
+    {
+      "position": 43,
+      "name": "TIKORA Rank 043",
+      "assetId": "rank-ribbon-043",
+      "finish": "burnished bronze"
+    },
+    {
+      "position": 44,
+      "name": "TIKORA Rank 044",
+      "assetId": "rank-ribbon-044",
+      "finish": "sapphire steel"
+    },
+    {
+      "position": 45,
+      "name": "TIKORA Rank 045",
+      "assetId": "rank-ribbon-045",
+      "finish": "amethyst steel"
+    },
+    {
+      "position": 46,
+      "name": "TIKORA Rank 046",
+      "assetId": "rank-ribbon-046",
+      "finish": "emerald steel"
+    },
+    {
+      "position": 47,
+      "name": "TIKORA Rank 047",
+      "assetId": "rank-ribbon-047",
+      "finish": "ruby steel"
+    },
+    {
+      "position": 48,
+      "name": "TIKORA Rank 048",
+      "assetId": "rank-ribbon-048",
+      "finish": "titanium"
+    },
+    {
+      "position": 49,
+      "name": "TIKORA Rank 049",
+      "assetId": "rank-ribbon-049",
+      "finish": "pearl silver"
+    },
+    {
+      "position": 50,
+      "name": "TIKORA Rank 050",
+      "assetId": "rank-ribbon-050",
+      "finish": "obsidian"
+    },
+    {
+      "position": 51,
+      "name": "TIKORA Rank 051",
+      "assetId": "rank-ribbon-051",
+      "finish": "champagne gold"
+    },
+    {
+      "position": 52,
+      "name": "TIKORA Rank 052",
+      "assetId": "rank-ribbon-052",
+      "finish": "platinum silver"
+    },
+    {
+      "position": 53,
+      "name": "TIKORA Rank 053",
+      "assetId": "rank-ribbon-053",
+      "finish": "burnished bronze"
+    },
+    {
+      "position": 54,
+      "name": "TIKORA Rank 054",
+      "assetId": "rank-ribbon-054",
+      "finish": "sapphire steel"
+    },
+    {
+      "position": 55,
+      "name": "TIKORA Rank 055",
+      "assetId": "rank-ribbon-055",
+      "finish": "amethyst steel"
+    },
+    {
+      "position": 56,
+      "name": "TIKORA Rank 056",
+      "assetId": "rank-ribbon-056",
+      "finish": "emerald steel"
+    },
+    {
+      "position": 57,
+      "name": "TIKORA Rank 057",
+      "assetId": "rank-ribbon-057",
+      "finish": "ruby steel"
+    },
+    {
+      "position": 58,
+      "name": "TIKORA Rank 058",
+      "assetId": "rank-ribbon-058",
+      "finish": "titanium"
+    },
+    {
+      "position": 59,
+      "name": "TIKORA Rank 059",
+      "assetId": "rank-ribbon-059",
+      "finish": "pearl silver"
+    },
+    {
+      "position": 60,
+      "name": "TIKORA Rank 060",
+      "assetId": "rank-ribbon-060",
+      "finish": "obsidian"
+    },
+    {
+      "position": 61,
+      "name": "TIKORA Rank 061",
+      "assetId": "rank-ribbon-061",
+      "finish": "champagne gold"
+    },
+    {
+      "position": 62,
+      "name": "TIKORA Rank 062",
+      "assetId": "rank-ribbon-062",
+      "finish": "platinum silver"
+    },
+    {
+      "position": 63,
+      "name": "TIKORA Rank 063",
+      "assetId": "rank-ribbon-063",
+      "finish": "burnished bronze"
+    },
+    {
+      "position": 64,
+      "name": "TIKORA Rank 064",
+      "assetId": "rank-ribbon-064",
+      "finish": "sapphire steel"
+    },
+    {
+      "position": 65,
+      "name": "TIKORA Rank 065",
+      "assetId": "rank-ribbon-065",
+      "finish": "amethyst steel"
+    },
+    {
+      "position": 66,
+      "name": "TIKORA Rank 066",
+      "assetId": "rank-ribbon-066",
+      "finish": "emerald steel"
+    },
+    {
+      "position": 67,
+      "name": "TIKORA Rank 067",
+      "assetId": "rank-ribbon-067",
+      "finish": "ruby steel"
+    },
+    {
+      "position": 68,
+      "name": "TIKORA Rank 068",
+      "assetId": "rank-ribbon-068",
+      "finish": "titanium"
+    },
+    {
+      "position": 69,
+      "name": "TIKORA Rank 069",
+      "assetId": "rank-ribbon-069",
+      "finish": "pearl silver"
+    },
+    {
+      "position": 70,
+      "name": "TIKORA Rank 070",
+      "assetId": "rank-ribbon-070",
+      "finish": "obsidian"
+    },
+    {
+      "position": 71,
+      "name": "TIKORA Rank 071",
+      "assetId": "rank-ribbon-071",
+      "finish": "champagne gold"
+    },
+    {
+      "position": 72,
+      "name": "TIKORA Rank 072",
+      "assetId": "rank-ribbon-072",
+      "finish": "platinum silver"
+    },
+    {
+      "position": 73,
+      "name": "TIKORA Rank 073",
+      "assetId": "rank-ribbon-073",
+      "finish": "burnished bronze"
+    },
+    {
+      "position": 74,
+      "name": "TIKORA Rank 074",
+      "assetId": "rank-ribbon-074",
+      "finish": "sapphire steel"
+    },
+    {
+      "position": 75,
+      "name": "TIKORA Rank 075",
+      "assetId": "rank-ribbon-075",
+      "finish": "amethyst steel"
+    },
+    {
+      "position": 76,
+      "name": "TIKORA Rank 076",
+      "assetId": "rank-ribbon-076",
+      "finish": "emerald steel"
+    },
+    {
+      "position": 77,
+      "name": "TIKORA Rank 077",
+      "assetId": "rank-ribbon-077",
+      "finish": "ruby steel"
+    },
+    {
+      "position": 78,
+      "name": "TIKORA Rank 078",
+      "assetId": "rank-ribbon-078",
+      "finish": "titanium"
+    },
+    {
+      "position": 79,
+      "name": "TIKORA Rank 079",
+      "assetId": "rank-ribbon-079",
+      "finish": "pearl silver"
+    },
+    {
+      "position": 80,
+      "name": "TIKORA Rank 080",
+      "assetId": "rank-ribbon-080",
+      "finish": "obsidian"
+    },
+    {
+      "position": 81,
+      "name": "TIKORA Rank 081",
+      "assetId": "rank-ribbon-081",
+      "finish": "champagne gold"
+    },
+    {
+      "position": 82,
+      "name": "TIKORA Rank 082",
+      "assetId": "rank-ribbon-082",
+      "finish": "platinum silver"
+    },
+    {
+      "position": 83,
+      "name": "TIKORA Rank 083",
+      "assetId": "rank-ribbon-083",
+      "finish": "burnished bronze"
+    },
+    {
+      "position": 84,
+      "name": "TIKORA Rank 084",
+      "assetId": "rank-ribbon-084",
+      "finish": "sapphire steel"
+    },
+    {
+      "position": 85,
+      "name": "TIKORA Rank 085",
+      "assetId": "rank-ribbon-085",
+      "finish": "amethyst steel"
+    },
+    {
+      "position": 86,
+      "name": "TIKORA Rank 086",
+      "assetId": "rank-ribbon-086",
+      "finish": "emerald steel"
+    },
+    {
+      "position": 87,
+      "name": "TIKORA Rank 087",
+      "assetId": "rank-ribbon-087",
+      "finish": "ruby steel"
+    },
+    {
+      "position": 88,
+      "name": "TIKORA Rank 088",
+      "assetId": "rank-ribbon-088",
+      "finish": "titanium"
+    },
+    {
+      "position": 89,
+      "name": "TIKORA Rank 089",
+      "assetId": "rank-ribbon-089",
+      "finish": "pearl silver"
+    },
+    {
+      "position": 90,
+      "name": "TIKORA Rank 090",
+      "assetId": "rank-ribbon-090",
+      "finish": "obsidian"
+    },
+    {
+      "position": 91,
+      "name": "TIKORA Rank 091",
+      "assetId": "rank-ribbon-091",
+      "finish": "champagne gold"
+    },
+    {
+      "position": 92,
+      "name": "TIKORA Rank 092",
+      "assetId": "rank-ribbon-092",
+      "finish": "platinum silver"
+    },
+    {
+      "position": 93,
+      "name": "TIKORA Rank 093",
+      "assetId": "rank-ribbon-093",
+      "finish": "burnished bronze"
+    },
+    {
+      "position": 94,
+      "name": "TIKORA Rank 094",
+      "assetId": "rank-ribbon-094",
+      "finish": "sapphire steel"
+    },
+    {
+      "position": 95,
+      "name": "TIKORA Rank 095",
+      "assetId": "rank-ribbon-095",
+      "finish": "amethyst steel"
+    },
+    {
+      "position": 96,
+      "name": "TIKORA Rank 096",
+      "assetId": "rank-ribbon-096",
+      "finish": "emerald steel"
+    },
+    {
+      "position": 97,
+      "name": "TIKORA Rank 097",
+      "assetId": "rank-ribbon-097",
+      "finish": "ruby steel"
+    },
+    {
+      "position": 98,
+      "name": "TIKORA Rank 098",
+      "assetId": "rank-ribbon-098",
+      "finish": "titanium"
+    },
+    {
+      "position": 99,
+      "name": "TIKORA Rank 099",
+      "assetId": "rank-ribbon-099",
+      "finish": "pearl silver"
+    },
+    {
+      "position": 100,
+      "name": "TIKORA Rank 100",
+      "assetId": "rank-ribbon-100",
+      "finish": "obsidian"
     }
   ],
   "artDirection": {
     "silhouette": "Original faceted crest shield with layered machined rim, inset prism and per-level geometry variation",
     "materials": "Physically based metal, enamel and gemstone finishes",
     "profile": "Compact art with readable level number and accessible text label",
-    "ribbon": "Original folded-ribbon silhouette with large rank number",
+    "ribbon": "Original folded-ribbon silhouette with rank number embossed on the medallion; individual model and finish for positions 1–100.",
     "accessibility": "No colour-only meaning; reduced-motion static variant required"
   },
   "releasePolicy": {
@@ -524,7 +1074,8 @@
       "GLB validation and checksums",
       "Mobile and desktop performance checks",
       "Contrast and reduced-motion checks",
-      "TIKORA profile, LIVE chat and ranking integration QA"
+      "TIKORA profile, LIVE chat and ranking integration QA",
+      "Verify all 100 rank ribbon positions display the correct embossed number."
     ]
   }
 }
