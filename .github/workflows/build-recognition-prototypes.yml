@@ -41,7 +41,7 @@ jobs:
           cp -a build/gifts/. assets/live-gifts/generated/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/badges-achievements/generated/
+          git add assets/badges-achievements/generated/ assets/live-gifts/generated/
           if git diff --cached --quiet; then echo "No generated asset changes."; else git commit -m "Build original TIKORA gifter crests and rank ribbons"; git push; fi
       - uses: actions/upload-artifact@v4
         with:
