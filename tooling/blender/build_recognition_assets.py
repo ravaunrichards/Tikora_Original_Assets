@@ -93,3 +93,5 @@ for level,name in enumerate(NAMES,1):
 for position,(name,color) in enumerate(RANKS,1):
  package("rank-ribbon-"+str(position).zfill(2),name,"ranking-ribbons",{"position":position,"color":list(color)})
 print("Built 50 gifter crests and 10 ranking ribbons.")
+
+# CI trigger: recognition prototype generation is intentionally reproducible and remains marked prototype until review.
