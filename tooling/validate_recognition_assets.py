@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import hashlib,json,pathlib,sys
 root=pathlib.Path(__file__).resolve().parents[1]; errors=[]
-expected=[("gifter-level-"+str(i).zfill(2),"gifter-badges",i) for i in range(1,51)]+[("rank-ribbon-"+str(i).zfill(2),"ranking-ribbons",i) for i in range(1,11)]
+expected=[("gifter-level-"+str(i).zfill(2),"gifter-badges",i) for i in range(1,51)]+[("rank-ribbon-"+str(i).zfill(3),"ranking-ribbons",i) for i in range(1,101)]
 for aid,collection,num in expected:
  d=root/"build"/"recognition"/aid; mf=d/"manifest.json"
  if not mf.is_file(): errors.append(aid+": manifest missing"); continue
@@ -44,4 +44,4 @@ for index in range(1,9):
   if b[:4]!=b"glTF" or int.from_bytes(b[8:12],"little")!=len(b): errors.append(aid+": invalid GLB container")
 
 if errors: print("\n".join("FAIL "+e for e in errors)); sys.exit(1)
-print("PASS: 50 original gifter crests, 10 ranking ribbons and 8 original 3D gift families with 64 variants each; metadata, manifests, checksums and GLB headers verified.")
+print("PASS: 50 original gifter crests, 100 ranking ribbons and 8 original 3D gift families with 64 variants each with 64 variants each; metadata, manifests, checksums and GLB headers verified.")
