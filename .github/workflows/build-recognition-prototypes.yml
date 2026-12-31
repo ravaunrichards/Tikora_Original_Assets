@@ -36,6 +36,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p assets/badges-achievements/generated
+          for old in {01..10}; do rm -rf "assets/badges-achievements/generated/rank-ribbon-${old}"; done
           cp -a build/recognition/. assets/badges-achievements/generated/
           mkdir -p assets/live-gifts/generated
           cp -a build/gifts/. assets/live-gifts/generated/
