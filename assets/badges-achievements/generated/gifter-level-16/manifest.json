@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-16",
+  "name": "Azure Guard",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 16,
+    "tier": "Aegis",
+    "thresholdCoins": 6420
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3016548,
+      "sha256": "6be617eca5cff9984dd4328b362c3087183e6b8861a6e135c9af62f0e6115327"
+    },
+    "model.glb": {
+      "bytes": 488824,
+      "sha256": "9b0c2c15b9d93368aacb6e379ac7cb2d96d87506180d31cb0766dd140de21713"
+    },
+    "preview.png": {
+      "bytes": 218727,
+      "sha256": "269ceab758aa44578134ea088b87bd4a138c547173dcd4cb8ebf1961e4bbe9f7"
+    }
+  },
+  "approvalRequired": true
+}

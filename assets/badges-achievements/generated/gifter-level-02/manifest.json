@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-02",
+  "name": "Kindled Flame",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 2,
+    "tier": "Spark",
+    "thresholdCoins": 8
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 1755624,
+      "sha256": "1320037d3a7729185b22ad4cae64df0640e75d5e23b1d2a43ec1a8616be1833f"
+    },
+    "model.glb": {
+      "bytes": 459572,
+      "sha256": "704889f38c04165e96a2b55639d0e72c9f67edd31c7b5a62077189ba1b429709"
+    },
+    "preview.png": {
+      "bytes": 219009,
+      "sha256": "54fe5a498fa69c9f579c9c162ba3e20bf991e0d8673ac39a3a8cf7ccf0fc6ec1"
+    }
+  },
+  "approvalRequired": true
+}

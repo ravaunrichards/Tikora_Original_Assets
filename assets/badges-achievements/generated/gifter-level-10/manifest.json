@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-10",
+  "name": "Blazing Crest",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 10,
+    "tier": "Ember",
+    "thresholdCoins": 530
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2776820,
+      "sha256": "e45b00602cc067533c42de793d33506cfaeea9af40a6f141bd0ab8944e7b8aee"
+    },
+    "model.glb": {
+      "bytes": 582468,
+      "sha256": "75565a4ba7a93756dfb12adf45a47c563f83fe1e08d66a5156c23b8ef3921f8b"
+    },
+    "preview.png": {
+      "bytes": 221061,
+      "sha256": "aded57b5e864515376d5dbda0fb06830574ca1f5c0bbeace81604e1db221c22b"
+    }
+  },
+  "approvalRequired": true
+}

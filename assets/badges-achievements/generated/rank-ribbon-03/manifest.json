@@ -1,0 +1,31 @@
+{
+  "assetId": "rank-ribbon-03",
+  "name": "Crown Three",
+  "collection": "ranking-ribbons",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "position": 3,
+    "color": [
+      0.58,
+      0.32,
+      0.2
+    ]
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5492780,
+      "sha256": "099867073b8469396e199818ce89b051b7d9610531efd54b987d55504c47010b"
+    },
+    "model.glb": {
+      "bytes": 263840,
+      "sha256": "1832747db8763bfe1f2cdc2f1b8a37357fd2ea140c54ab272f32214105df9693"
+    },
+    "preview.png": {
+      "bytes": 174687,
+      "sha256": "8933f893723851d00b7f0134f69b06cb6810a6824f900c6d31f8a45e0fe1ae65"
+    }
+  },
+  "approvalRequired": true
+}

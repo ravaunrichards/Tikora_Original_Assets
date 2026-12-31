@@ -1,0 +1,31 @@
+{
+  "assetId": "rank-ribbon-01",
+  "name": "Crown One",
+  "collection": "ranking-ribbons",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "position": 1,
+    "color": [
+      0.82,
+      0.59,
+      0.24
+    ]
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5364956,
+      "sha256": "3c7be9b7f6cf249288f9c649f9be7b6b90509c9db8b0f1bb22b7abd47f7106f8"
+    },
+    "model.glb": {
+      "bytes": 220140,
+      "sha256": "a64f8d6feef34aee06db08d90f3e6afce6dfc7dc5e23b465225841fcf9a8b701"
+    },
+    "preview.png": {
+      "bytes": 174729,
+      "sha256": "67e1695fa1bbca54e2baf860235bb7ae26180e9a7cba3828ae287292e912b3af"
+    }
+  },
+  "approvalRequired": true
+}

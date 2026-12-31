@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-32",
+  "name": "Mythic Herald",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 32,
+    "tier": "Mythic",
+    "thresholdCoins": 1120000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4312120,
+      "sha256": "9b4bc2b9cfab7a54d1c61c36f06278cc32298ab36f9ecfdc418b3b700931e3fd"
+    },
+    "model.glb": {
+      "bytes": 452104,
+      "sha256": "35ca688004b9fba7c10cd721e358f142d09dea02b978901c928c81d2932620b2"
+    },
+    "preview.png": {
+      "bytes": 219023,
+      "sha256": "dd04e53448a5b5d6f5ec359d2ac840d0ed8654cfad940f60200cf48b4f25bee7"
+    }
+  },
+  "approvalRequired": true
+}

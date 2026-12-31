@@ -1,0 +1,31 @@
+{
+  "assetId": "rank-ribbon-04",
+  "name": "Vanguard Four",
+  "collection": "ranking-ribbons",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "position": 4,
+    "color": [
+      0.16,
+      0.38,
+      0.68
+    ]
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5556692,
+      "sha256": "5b66b52263786458db0f1e5a6192c2108360b4c01eb6aaf14e7c70063eb9c013"
+    },
+    "model.glb": {
+      "bytes": 224032,
+      "sha256": "d0f4d547b20834e7a6002695ee320f401d958ef07825dd511c099b9ad1d04b18"
+    },
+    "preview.png": {
+      "bytes": 175415,
+      "sha256": "051e5d0c52bb44591f7b24360825b588abcce7b601b72dd71b34aa4b562b03a5"
+    }
+  },
+  "approvalRequired": true
+}

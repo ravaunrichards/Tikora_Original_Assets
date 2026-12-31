@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-14",
+  "name": "Crownward",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 14,
+    "tier": "Crest",
+    "thresholdCoins": 2840
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2914008,
+      "sha256": "650fca60883bc9447c1acd972d887bb5c09d6f576cb03198b49bb65a3780425c"
+    },
+    "model.glb": {
+      "bytes": 516004,
+      "sha256": "ff3569603cf41a148265e9ebc4483f1827af568449d19a78a4f38767a9a5ff29"
+    },
+    "preview.png": {
+      "bytes": 220502,
+      "sha256": "75ffaae67710a6b04d5d74c5bc9038873da0d5917209c9ed5b061d06f5cca89a"
+    }
+  },
+  "approvalRequired": true
+}

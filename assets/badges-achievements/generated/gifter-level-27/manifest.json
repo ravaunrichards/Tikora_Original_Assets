@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-27",
+  "name": "Amethyst Crown",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 27,
+    "tier": "Sovereign",
+    "thresholdCoins": 265000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3953960,
+      "sha256": "229837ba0a6b79adf01f9d3c8e467aab68472e45591a2cd334d43d9b46491294"
+    },
+    "model.glb": {
+      "bytes": 508592,
+      "sha256": "0e31e359ef8c23069b184a76790b3511dc5cc07d119d67478e15cb5fe986f32e"
+    },
+    "preview.png": {
+      "bytes": 218942,
+      "sha256": "d32038a8b0057e8597a0005a920827d1f1a795a6a20b068787d3b704f262acef"
+    }
+  },
+  "approvalRequired": true
+}

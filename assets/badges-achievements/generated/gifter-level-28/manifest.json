@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-28",
+  "name": "Royal Constellation",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 28,
+    "tier": "Sovereign",
+    "thresholdCoins": 357000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4174960,
+      "sha256": "ed06d9afb107c3e940cd236c74249214dbaccba45bd0674d940005a6587ae1a9"
+    },
+    "model.glb": {
+      "bytes": 590340,
+      "sha256": "446e55b04000524f7e9ddc3a342a407bb4fa71b9cb94a6e24cc699321dbd3c03"
+    },
+    "preview.png": {
+      "bytes": 220108,
+      "sha256": "78fadd1d6e2262d0c30516c2e507d8d1da1c7263069ba1be6fa226f342cc7da1"
+    }
+  },
+  "approvalRequired": true
+}

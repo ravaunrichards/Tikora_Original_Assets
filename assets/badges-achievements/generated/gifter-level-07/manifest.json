@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-07",
+  "name": "Golden Flicker",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 7,
+    "tier": "Ember",
+    "thresholdCoins": 140
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2113812,
+      "sha256": "e7a21f51c481f4b68d2ae7706e9c1936efcbfd42f3a7a84a765cc3f85280ad97"
+    },
+    "model.glb": {
+      "bytes": 408196,
+      "sha256": "85fd9e6059bb50eff86265acd7139d8a659f6504b88ee3aed594f1f9d6d6e774"
+    },
+    "preview.png": {
+      "bytes": 217773,
+      "sha256": "22eae200f1e9137935ee97aa13b6ff508d9e8f8dbfcc3aaca22ddad866c88435"
+    }
+  },
+  "approvalRequired": true
+}

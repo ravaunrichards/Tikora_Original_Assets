@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-19",
+  "name": "Aegis Keeper",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 19,
+    "tier": "Aegis",
+    "thresholdCoins": 19400
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3272196,
+      "sha256": "4f51f0bf26ea29920ff0e8984aec164ba1ba93f56eb888e99f1c6c01b7b509ee"
+    },
+    "model.glb": {
+      "bytes": 475728,
+      "sha256": "4bc7c38ad5ddb92b0120ef560d87b9889523f9535b1236a6e187b2a6f43cda83"
+    },
+    "preview.png": {
+      "bytes": 219119,
+      "sha256": "5da94f69bb525fe583d909f40c1b4050aa94bfe41a07d6c7b736d5b19cf669f0"
+    }
+  },
+  "approvalRequired": true
+}

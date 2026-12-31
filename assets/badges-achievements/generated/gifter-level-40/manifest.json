@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-40",
+  "name": "Eternal Prime",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 40,
+    "tier": "Eternal",
+    "thresholdCoins": 8780000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5333316,
+      "sha256": "2f2afa695489964cae6feea025b17a5a297ae46913506f480bdc6fa80f6dc8a0"
+    },
+    "model.glb": {
+      "bytes": 578900,
+      "sha256": "887bac553de5874b49efd7e1a7d298b926b594530a520b3a580ca875d876d685"
+    },
+    "preview.png": {
+      "bytes": 220069,
+      "sha256": "463a66001730cea3d2fee0b96a4608578b7909aa6247e1aa5f9d3bcef9fe5304"
+    }
+  },
+  "approvalRequired": true
+}

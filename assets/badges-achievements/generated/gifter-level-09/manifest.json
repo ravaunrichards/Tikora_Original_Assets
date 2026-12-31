@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-09",
+  "name": "Radiant Heart",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 9,
+    "tier": "Ember",
+    "thresholdCoins": 340
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2555812,
+      "sha256": "19d056f91930dd302a149313799f055fd16748d59aa64da1a888ae455c8e187c"
+    },
+    "model.glb": {
+      "bytes": 534152,
+      "sha256": "36a14a21e98f58fb0ae686f3befa265fc019308673707fb0802128de090d924f"
+    },
+    "preview.png": {
+      "bytes": 217344,
+      "sha256": "287f28b49fa24fe0168a081e4d71b74cc848b5ff0eeb3a0617ea1484f2935b28"
+    }
+  },
+  "approvalRequired": true
+}

@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-33",
+  "name": "Celestial Sigil",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 33,
+    "tier": "Mythic",
+    "thresholdCoins": 1470000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4533120,
+      "sha256": "1a1be6fff506ec8829a4abf7f84d4acd760c901d7ea9c14196dfa6667b0fe786"
+    },
+    "model.glb": {
+      "bytes": 514376,
+      "sha256": "da5cc5830aa708665a942d3f41ef3a41cefe4f63562b07fc06329e5697c62932"
+    },
+    "preview.png": {
+      "bytes": 217896,
+      "sha256": "beb541b2b3f3b1701c58d01d1e51b6551f363093b1fffc5d1169ab709ccd9927"
+    }
+  },
+  "approvalRequired": true
+}

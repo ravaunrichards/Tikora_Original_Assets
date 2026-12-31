@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-39",
+  "name": "Eternal Crown",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 39,
+    "tier": "Eternal",
+    "thresholdCoins": 6890000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5112316,
+      "sha256": "a6809c3804f4b80d0661f3a203a00759cfff89d2e633497d87016064e00a5cbc"
+    },
+    "model.glb": {
+      "bytes": 551216,
+      "sha256": "ac2d942dd5a659c9f1d2e2432e55f588afc693cfaa945d9b8dd25241427c1e68"
+    },
+    "preview.png": {
+      "bytes": 219444,
+      "sha256": "9323fa401c221295b6f8dcdc81ba1cbc2d6c99b4b834a64a964038aebb8971b3"
+    }
+  },
+  "approvalRequired": true
+}

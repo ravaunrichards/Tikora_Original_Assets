@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-06",
+  "name": "Warm Welcome",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 6,
+    "tier": "Ember",
+    "thresholdCoins": 90
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 1892812,
+      "sha256": "280421dcb120fcccdad7c45a17c5a654ba1f4cdf0f1e354923ca00de741e3afa"
+    },
+    "model.glb": {
+      "bytes": 365156,
+      "sha256": "cc1cae76b59325db175c9f350c9c828907b5c7fdf04c013c77c688d7d328bbc7"
+    },
+    "preview.png": {
+      "bytes": 214502,
+      "sha256": "3145f67a5f2993c35f78ec2b4fd882269fc4d5ecdfce953a0cb5394ae27a6769"
+    }
+  },
+  "approvalRequired": true
+}

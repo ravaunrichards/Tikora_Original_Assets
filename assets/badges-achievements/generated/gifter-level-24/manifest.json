@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-24",
+  "name": "Solar Beacon",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 24,
+    "tier": "Luminary",
+    "thresholdCoins": 105000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3630412,
+      "sha256": "ec4e5f758a4e4b69ea9e8427bcb620380e949f1676dfc411ca086d5ad441136d"
+    },
+    "model.glb": {
+      "bytes": 452068,
+      "sha256": "568176e03e35070c7a4f3eb4c92c6ec70e91404ff23f8c90cd8565e05a4b5568"
+    },
+    "preview.png": {
+      "bytes": 213963,
+      "sha256": "b13a7eb96386184773982f0d847f56fe0fc4b484e84711844a9555f6fcd75a92"
+    }
+  },
+  "approvalRequired": true
+}

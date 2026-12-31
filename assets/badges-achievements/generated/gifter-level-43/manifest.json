@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-43",
+  "name": "Ascendant Crest",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 43,
+    "tier": "Ascendant",
+    "thresholdCoins": 17800000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5249524,
+      "sha256": "9c5e1db0167a7750cae7c8892f985f88d00b17afb7c339876c9754c2748417c1"
+    },
+    "model.glb": {
+      "bytes": 470404,
+      "sha256": "506e03f230df7cf30c761ef59939176041f6c12d3904b0c7849bf0a1d5376471"
+    },
+    "preview.png": {
+      "bytes": 217976,
+      "sha256": "8019aae96e498100d5455e2e5f108786ceb292fe74836889841a378fd212b3a4"
+    }
+  },
+  "approvalRequired": true
+}

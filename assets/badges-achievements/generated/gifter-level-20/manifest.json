@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-20",
+  "name": "Aegis Prime",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 20,
+    "tier": "Aegis",
+    "thresholdCoins": 27600
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3493196,
+      "sha256": "c2c522f4da11aaf09fa05c48e80bc9523ebe9a13d566c4c4f3ce5a46b6523f35"
+    },
+    "model.glb": {
+      "bytes": 551216,
+      "sha256": "11c2399da0506a28b72698605c4acf2588f1445904f844ada14b965b6d25b411"
+    },
+    "preview.png": {
+      "bytes": 220383,
+      "sha256": "20f2bf39b1698bb72544868e4859ad84e2494ae490a2230be31108fff5eaae4b"
+    }
+  },
+  "approvalRequired": true
+}

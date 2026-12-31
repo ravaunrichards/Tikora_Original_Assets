@@ -1,0 +1,31 @@
+{
+  "assetId": "rank-ribbon-02",
+  "name": "Crown Two",
+  "collection": "ranking-ribbons",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "position": 2,
+    "color": [
+      0.72,
+      0.79,
+      0.88
+    ]
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5428868,
+      "sha256": "2183e84585134bfb7b336af933bd4840ee4992e529d870c275194963dbefd209"
+    },
+    "model.glb": {
+      "bytes": 246008,
+      "sha256": "e4636c90cbce927eb87719ca089f719206544863a43cb98d43aaeb308a553bdb"
+    },
+    "preview.png": {
+      "bytes": 175411,
+      "sha256": "e37211b10e0221c047ea2fb7a1db8bdf830cc75497246faf2ed14faca2f147d3"
+    }
+  },
+  "approvalRequired": true
+}

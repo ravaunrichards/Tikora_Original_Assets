@@ -1,0 +1,31 @@
+{
+  "assetId": "rank-ribbon-08",
+  "name": "Vanguard Eight",
+  "collection": "ranking-ribbons",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "position": 8,
+    "color": [
+      0.42,
+      0.48,
+      0.57
+    ]
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5812340,
+      "sha256": "ee2894cea90a1c4f297043466f1492201c55cb989718b6a6aeee66bcb40d9ac5"
+    },
+    "model.glb": {
+      "bytes": 277680,
+      "sha256": "4948f827abd9940df863ddae2ff1c358c429fc640b3c5caf23a1dfd845d702b5"
+    },
+    "preview.png": {
+      "bytes": 175271,
+      "sha256": "babe68d091a2eebdd217d96436499e265fe29f004a7f2e4c6e0b93c0965ce891"
+    }
+  },
+  "approvalRequired": true
+}

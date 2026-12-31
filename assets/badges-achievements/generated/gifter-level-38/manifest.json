@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-38",
+  "name": "Eternal Crest",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 38,
+    "tier": "Eternal",
+    "thresholdCoins": 5380000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4891316,
+      "sha256": "6916dfb85400ba416dd375708ac447c63b5d7737700a43ad1572bbcfd07e25fb"
+    },
+    "model.glb": {
+      "bytes": 507040,
+      "sha256": "4eb51c6854072b36ecad2f43c5b17ce4b9cbb184aebc299ce905e5b2f00e225e"
+    },
+    "preview.png": {
+      "bytes": 221035,
+      "sha256": "a5010613a7a464f45fa5aeeea6ec8c5378adfb7215c1bd0080bbd739d3b8e750"
+    }
+  },
+  "approvalRequired": true
+}

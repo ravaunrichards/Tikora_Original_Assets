@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-34",
+  "name": "Mythic Crown",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 34,
+    "tier": "Mythic",
+    "thresholdCoins": 1920000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4754120,
+      "sha256": "3d9466241df8def672025eaa39044a8d3b2b3957c9232d29e759597fab22703d"
+    },
+    "model.glb": {
+      "bytes": 562540,
+      "sha256": "e7476598fe9703beb9d621b555db28214c62dc41758795af00c977152e3bf7eb"
+    },
+    "preview.png": {
+      "bytes": 220837,
+      "sha256": "07837ba90723b905f64824b9b238b5178e54cf38a8e36776f4513117acf9a093"
+    }
+  },
+  "approvalRequired": true
+}

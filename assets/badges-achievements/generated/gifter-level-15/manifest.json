@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-15",
+  "name": "High Crest",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 15,
+    "tier": "Crest",
+    "thresholdCoins": 4340
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3135008,
+      "sha256": "90f17c7baef13550ff881911c4b163d5c6b0652a6a105d11a6680a365b3c4303"
+    },
+    "model.glb": {
+      "bytes": 571112,
+      "sha256": "6c40595231cb8aa649d8eb8f8323c54562464b2996806a1afd5f7053558dd74c"
+    },
+    "preview.png": {
+      "bytes": 218842,
+      "sha256": "ecbe71832e96d08fd8c15d5951279d9c7eaf083412e28486092fcbb5624bf933"
+    }
+  },
+  "approvalRequired": true
+}

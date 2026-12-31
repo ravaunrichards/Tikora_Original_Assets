@@ -1,0 +1,31 @@
+{
+  "assetId": "rank-ribbon-10",
+  "name": "Vanguard Ten",
+  "collection": "ranking-ribbons",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "position": 10,
+    "color": [
+      0.16,
+      0.19,
+      0.25
+    ]
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5940180,
+      "sha256": "b95b4391fd4a6097613142c8015ad4bef4e1072d5c612950068db5432bfe2b6e"
+    },
+    "model.glb": {
+      "bytes": 249588,
+      "sha256": "d13be082fece6896ad08e30261446dd14e1ca7e3b5d77db65c6aef2724f5f3c2"
+    },
+    "preview.png": {
+      "bytes": 173720,
+      "sha256": "a03bc4ae1d79f2937fded9ca16aa7c09272634b245e109697fede71a20c17138"
+    }
+  },
+  "approvalRequired": true
+}

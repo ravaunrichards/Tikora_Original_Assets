@@ -1,0 +1,31 @@
+{
+  "assetId": "rank-ribbon-06",
+  "name": "Vanguard Six",
+  "collection": "ranking-ribbons",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "position": 6,
+    "color": [
+      0.18,
+      0.52,
+      0.39
+    ]
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5684516,
+      "sha256": "f8e6cd897fd9ede6f22def5799eae891c71787c48a6b3616b61113d9381057cb"
+    },
+    "model.glb": {
+      "bytes": 255920,
+      "sha256": "b42fbc23200416b2dc525a454e57f371f705aa6a565b2257a1baddbf17cd5091"
+    },
+    "preview.png": {
+      "bytes": 175636,
+      "sha256": "86a14fb817a4c0ef3d880909b82ff2cf823cedc22737802fa3fd4123007af371"
+    }
+  },
+  "approvalRequired": true
+}

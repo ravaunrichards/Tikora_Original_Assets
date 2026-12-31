@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-04",
+  "name": "Steady Glow",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 4,
+    "tier": "Spark",
+    "thresholdCoins": 34
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2197624,
+      "sha256": "f81f59fa220aa8c5cbecad5603c95c7849dc61b58db56277cc760289f8937725"
+    },
+    "model.glb": {
+      "bytes": 555148,
+      "sha256": "5bdd600a4fad9b4259271f3c688e70e1036a816089e3a199df0a75e3f6900641"
+    },
+    "preview.png": {
+      "bytes": 218623,
+      "sha256": "dad87e3355bdc7380d4d397ac57c67da68d06fe47fce03f98ca937b819bb8fe3"
+    }
+  },
+  "approvalRequired": true
+}

@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-26",
+  "name": "Violet Regent",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 26,
+    "tier": "Sovereign",
+    "thresholdCoins": 196000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3732960,
+      "sha256": "6b28363745815fd703c913afc5cf0332ca0636f6b117283ac3eabdf1e10116f3"
+    },
+    "model.glb": {
+      "bytes": 472924,
+      "sha256": "76602826d648c971e8ecfd1937e693adc3feaae16abadb3150251036df9bfded"
+    },
+    "preview.png": {
+      "bytes": 220409,
+      "sha256": "1c378ed0d3fddb5ee8e4365f56f4c024cea1e35fd7ed6cc811d9c0927ae20442"
+    }
+  },
+  "approvalRequired": true
+}

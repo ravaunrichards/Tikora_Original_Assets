@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-35",
+  "name": "Mythic Prime",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 35,
+    "tier": "Mythic",
+    "thresholdCoins": 2500000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4975120,
+      "sha256": "c828b6f66a6ef3405a953cb142282cf156b458fbdef78fb4e8ab7488f750ffe4"
+    },
+    "model.glb": {
+      "bytes": 625032,
+      "sha256": "23e687b3aa3ea8c5551b1dcd19728933f80c93e40024d2db131147bc5ec487d3"
+    },
+    "preview.png": {
+      "bytes": 224093,
+      "sha256": "e1904b21f49cd94d759337ca16e48b59be30864dc94995148b154718a4705b0a"
+    }
+  },
+  "approvalRequired": true
+}

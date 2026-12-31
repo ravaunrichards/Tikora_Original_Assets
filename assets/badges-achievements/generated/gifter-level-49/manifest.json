@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-49",
+  "name": "Apex Crown",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 49,
+    "tier": "Apex",
+    "thresholdCoins": 75000000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5828668,
+      "sha256": "a705e2ff832188cb9f47576edd7ace2b97e40ad6cc1783be105eec99d7f2e9bd"
+    },
+    "model.glb": {
+      "bytes": 460816,
+      "sha256": "c56714ae7eb07bc5ce275b01806ebf91446f57d9a340b4e7009f241cbc26e8bc"
+    },
+    "preview.png": {
+      "bytes": 216885,
+      "sha256": "ee6edd5ef11ddb86ed92a652fdfdfbf73b369fb184c7c4b0c48b92576b91688f"
+    }
+  },
+  "approvalRequired": true
+}

@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-23",
+  "name": "Luminous Path",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 23,
+    "tier": "Luminary",
+    "thresholdCoins": 75800
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3816764,
+      "sha256": "28c1f072ce56a0c1215e15de0442b76a4d2352bc59e39d867c7acdc8e79eb433"
+    },
+    "model.glb": {
+      "bytes": 571060,
+      "sha256": "cfd29d953be102a90025f24ddd1e058c5015e6c3844897f32089dd70fa6a3311"
+    },
+    "preview.png": {
+      "bytes": 222862,
+      "sha256": "53a8c198e2e68e43f87040772be384df7935f045d942220bbc1c202a2a36f4af"
+    }
+  },
+  "approvalRequired": true
+}

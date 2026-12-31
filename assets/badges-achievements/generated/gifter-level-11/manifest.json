@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-11",
+  "name": "Silver Laurel",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 11,
+    "tier": "Crest",
+    "thresholdCoins": 820
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2658360,
+      "sha256": "c4b2b16376a8d8989ef84cdf6cb0199e6ed0065de49896271c5f6d7f11a34f13"
+    },
+    "model.glb": {
+      "bytes": 499120,
+      "sha256": "491da8c827678097cbbc249017c69df180229661a1a7595324573606d8533bd1"
+    },
+    "preview.png": {
+      "bytes": 222169,
+      "sha256": "2ce76f83d09f610fff5233c4c2335d450f7ccf8f1f211f7ecb73c0c7d86924d3"
+    }
+  },
+  "approvalRequired": true
+}

@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-08",
+  "name": "Flamekeeper",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 8,
+    "tier": "Ember",
+    "thresholdCoins": 220
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2334812,
+      "sha256": "1248ffdcba788e3610f7b49a50d9c8aa8ecfaed452810ac3f45107adc75380d2"
+    },
+    "model.glb": {
+      "bytes": 497416,
+      "sha256": "dd442f57e594031e3b80fb30340a0d62aa07ae6788579add49db50c2aa8ee11a"
+    },
+    "preview.png": {
+      "bytes": 219061,
+      "sha256": "0f3eb552af3146b665a9d62d409e25f49ca8b7baa9e93d2ad93a97d084e27f16"
+    }
+  },
+  "approvalRequired": true
+}

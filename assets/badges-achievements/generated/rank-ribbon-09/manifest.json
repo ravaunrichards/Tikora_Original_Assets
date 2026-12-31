@@ -1,0 +1,31 @@
+{
+  "assetId": "rank-ribbon-09",
+  "name": "Vanguard Nine",
+  "collection": "ranking-ribbons",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "position": 9,
+    "color": [
+      0.74,
+      0.78,
+      0.83
+    ]
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5876252,
+      "sha256": "2fdb86e2ebdbb6ea20eca1a16ea8f70bd39668468a56c00a2361b6ac4e97941b"
+    },
+    "model.glb": {
+      "bytes": 259564,
+      "sha256": "7c1fb288b2bda942b8147c8332bb6b6dcb78cb6fec5d380181699831cf501e13"
+    },
+    "preview.png": {
+      "bytes": 175176,
+      "sha256": "2a2aac6ea17f72e84c2b4177493b046b0e11ef7bf9b9219479ca63c752d731f7"
+    }
+  },
+  "approvalRequired": true
+}

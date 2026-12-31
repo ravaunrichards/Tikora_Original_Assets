@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-03",
+  "name": "Bright Ember",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 3,
+    "tier": "Spark",
+    "thresholdCoins": 18
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 1976624,
+      "sha256": "121abaa3775698700cedb9be0f6292137062680e0b48f30e781e0385e56ce824"
+    },
+    "model.glb": {
+      "bytes": 514420,
+      "sha256": "fb6be3b6aaf2087021e08cfc40ef846ab6d223a1bb8d348e3743ac1aa814d2d3"
+    },
+    "preview.png": {
+      "bytes": 217730,
+      "sha256": "e65f3093cdb54c03b34afd1f0010fb3d538469be159da078b6079af95e948100"
+    }
+  },
+  "approvalRequired": true
+}

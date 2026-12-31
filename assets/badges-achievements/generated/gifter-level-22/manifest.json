@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-22",
+  "name": "Nova Herald",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 22,
+    "tier": "Luminary",
+    "thresholdCoins": 54600
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3595764,
+      "sha256": "b80b009f52c5ee0f4d5b8fde44ea45794af5dd8dff0887f0bb8be029f383df3c"
+    },
+    "model.glb": {
+      "bytes": 508824,
+      "sha256": "03ca888388c3b3b23b1cc9cc0361f62ba284cc52a023049051462eea39e06734"
+    },
+    "preview.png": {
+      "bytes": 220038,
+      "sha256": "2e60754392626d9d5680f8bbfc56dad8cd7a63fe8aa1faaaa780d51d1fc6f961"
+    }
+  },
+  "approvalRequired": true
+}

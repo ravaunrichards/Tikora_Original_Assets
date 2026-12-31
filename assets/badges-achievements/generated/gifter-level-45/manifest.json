@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-45",
+  "name": "Ascendant Prime",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 45,
+    "tier": "Ascendant",
+    "thresholdCoins": 30000000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5691524,
+      "sha256": "76d707128b4ca9f56581a961c4f9912abbe636cb7ed00ace248ce0e7ad5731a9"
+    },
+    "model.glb": {
+      "bytes": 581140,
+      "sha256": "c1474a5545848b3e87251a3c6173d86db5a6bc67dff2e75bcf3d478e33d59c74"
+    },
+    "preview.png": {
+      "bytes": 217702,
+      "sha256": "d15555f0dc5e7adb91836357d02d70d50227bd513a35cb78bb2ea98e1ab6c247"
+    }
+  },
+  "approvalRequired": true
+}

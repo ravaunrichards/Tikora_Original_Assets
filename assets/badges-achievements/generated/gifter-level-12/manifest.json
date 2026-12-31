@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-12",
+  "name": "Gilded Laurel",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 12,
+    "tier": "Crest",
+    "thresholdCoins": 1260
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2472008,
+      "sha256": "b2bad27c8f30e808dd3d6d1a1a868fc91672fc1a156dbe8c82c43abfc5bff50a"
+    },
+    "model.glb": {
+      "bytes": 405580,
+      "sha256": "4a460a525487025d50577d394f1a7e3de744c29e801531e097091747b310a082"
+    },
+    "preview.png": {
+      "bytes": 213676,
+      "sha256": "3b36a1706a84c572b3f85439d94ddfea7afef1773c6ce00ad63b9f17536e6987"
+    }
+  },
+  "approvalRequired": true
+}

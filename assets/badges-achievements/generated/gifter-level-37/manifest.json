@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-37",
+  "name": "Eternal Beacon",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 37,
+    "tier": "Eternal",
+    "thresholdCoins": 4180000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4670316,
+      "sha256": "1c9e0f7f6aece713d6137a6c7d2f5abfddc23f4698f52d7159b4d900635c9a5d"
+    },
+    "model.glb": {
+      "bytes": 402972,
+      "sha256": "ee5c188d5569b94ff5cddcd01a1f77fadb98f71c22d73e6a86b5273a0016df55"
+    },
+    "preview.png": {
+      "bytes": 217770,
+      "sha256": "ce656a02e701c535b39a722b364654a0636652d2fb4bea0df531bdd65c56feec"
+    }
+  },
+  "approvalRequired": true
+}

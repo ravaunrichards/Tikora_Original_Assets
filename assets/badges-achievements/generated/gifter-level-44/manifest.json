@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-44",
+  "name": "Ascendant Crown",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 44,
+    "tier": "Ascendant",
+    "thresholdCoins": 22300000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5470524,
+      "sha256": "23047171ff0b78d3f545b0879935d7a7e4835df7072d1db6fc2ce899259dff38"
+    },
+    "model.glb": {
+      "bytes": 511180,
+      "sha256": "576cba7c667d88ad8ee5af1b505fdd9592124e7dff68c1b384c0ef4dcbe0a748"
+    },
+    "preview.png": {
+      "bytes": 218835,
+      "sha256": "df10fef8683736756d6d4a480a27c7d344f5b16c7fc135ccefe695706c921cb7"
+    }
+  },
+  "approvalRequired": true
+}

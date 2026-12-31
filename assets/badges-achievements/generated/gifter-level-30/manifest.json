@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-30",
+  "name": "Sovereign Prime",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 30,
+    "tier": "Sovereign",
+    "thresholdCoins": 637000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4209608,
+      "sha256": "106632e7f53fcbf9572da85d81e741c773bf9afccf0c539d43c627b708631ca3"
+    },
+    "model.glb": {
+      "bytes": 531416,
+      "sha256": "3b28b08d53a2bce2eae4bb460236be7f22ef89344f1e6201843a5e696b383f0d"
+    },
+    "preview.png": {
+      "bytes": 216983,
+      "sha256": "adbccae3790e5f15260496014067b119ac0328cc9f3d681b7c8d7e31caa7c157"
+    }
+  },
+  "approvalRequired": true
+}

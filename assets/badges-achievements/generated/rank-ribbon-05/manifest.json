@@ -1,0 +1,31 @@
+{
+  "assetId": "rank-ribbon-05",
+  "name": "Vanguard Five",
+  "collection": "ranking-ribbons",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "position": 5,
+    "color": [
+      0.42,
+      0.25,
+      0.65
+    ]
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5620604,
+      "sha256": "ee09d64951e0049b290fdad8dd1bac5683aaed336279b79d7efbffadc76bdb5a"
+    },
+    "model.glb": {
+      "bytes": 242640,
+      "sha256": "53a3b3c42637576d6bf58e2ffd0fa8ed2a056fa0403db293eb6a0135c3a3cc7e"
+    },
+    "preview.png": {
+      "bytes": 175844,
+      "sha256": "7f47e988afb8235cb8c65a24abeca6508cc8397010494a84abf30e2b3e9ef79a"
+    }
+  },
+  "approvalRequired": true
+}

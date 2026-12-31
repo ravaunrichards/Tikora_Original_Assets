@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-31",
+  "name": "Arcane Signal",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 31,
+    "tier": "Mythic",
+    "thresholdCoins": 845000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4091120,
+      "sha256": "d6e429208117dbd394812d9339e6eef1990604ddf718e8017236f005b949c36a"
+    },
+    "model.glb": {
+      "bytes": 385880,
+      "sha256": "08ba834da4323a8dfa99814213d81740f478ace0a9e6879826c1db2d493eae82"
+    },
+    "preview.png": {
+      "bytes": 217576,
+      "sha256": "7421efd1ca0bea7890b9302f533b5bb530d3027b4b0f19a66a132ca460e6691e"
+    }
+  },
+  "approvalRequired": true
+}

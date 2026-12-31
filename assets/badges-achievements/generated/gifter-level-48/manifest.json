@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-48",
+  "name": "Apex Sovereign",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 48,
+    "tier": "Apex",
+    "thresholdCoins": 60000000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5607668,
+      "sha256": "88ba2d174ef7abe165423deefcb6980f2a755a5965631200a8be6981279a86b2"
+    },
+    "model.glb": {
+      "bytes": 416692,
+      "sha256": "71a31f7f44a9ddd11c5c8e5c77e2c233b55e2a0bf8cf676b13246dd64b880f57"
+    },
+    "preview.png": {
+      "bytes": 213192,
+      "sha256": "825501cb0549bc4ca9605f64924c4b41dd2ede3cf1b7d5966901c6a8f8d3fca3"
+    }
+  },
+  "approvalRequired": true
+}

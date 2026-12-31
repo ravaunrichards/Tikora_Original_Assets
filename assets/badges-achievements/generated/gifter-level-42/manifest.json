@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-42",
+  "name": "Aurora Ascendant",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 42,
+    "tier": "Ascendant",
+    "thresholdCoins": 14100000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5028524,
+      "sha256": "d994b67aa14c75842d598d2e1b466843bb989e015ad6f332fb8cdbc10567e9a9"
+    },
+    "model.glb": {
+      "bytes": 408176,
+      "sha256": "2880e8259cb962e9dfa91eea72eb40a91dca4fd0ed20fe8b8b465e955477bc42"
+    },
+    "preview.png": {
+      "bytes": 215032,
+      "sha256": "fef8f492ea154a10956b69d8e64d724873585400d7fa435ee4077765a3211f08"
+    }
+  },
+  "approvalRequired": true
+}

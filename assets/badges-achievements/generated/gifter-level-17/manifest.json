@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-17",
+  "name": "Sapphire Sentinel",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 17,
+    "tier": "Aegis",
+    "thresholdCoins": 9280
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3237548,
+      "sha256": "c0f13e624341b04df93f6aa418c1a1919a796117151cab524c0848a75cbbabcc"
+    },
+    "model.glb": {
+      "bytes": 524440,
+      "sha256": "95f7fa702bcd7f4365b788974f7f7289cb333f31b393a0f29802ff4a9446b9e8"
+    },
+    "preview.png": {
+      "bytes": 222734,
+      "sha256": "a933edb3f6eb7c0e9b585d97c836ed05f1cea1a67a979397ca098cef6272c29e"
+    }
+  },
+  "approvalRequired": true
+}

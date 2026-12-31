@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-18",
+  "name": "Prism Aegis",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 18,
+    "tier": "Aegis",
+    "thresholdCoins": 13500
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3051196,
+      "sha256": "b802af175e0665334f312b7d7215dec0963bbef64fbc1f4ae34b9d828bd138eb"
+    },
+    "model.glb": {
+      "bytes": 431604,
+      "sha256": "dbeb0561cee8aa274742c7d87e9893fd6149af8690697842ff8f54e60fc2bfc1"
+    },
+    "preview.png": {
+      "bytes": 216255,
+      "sha256": "b7c24b6cdcb5ddeabff4dd4ebb1762262213cc304612db37ebb5e42ac6252210"
+    }
+  },
+  "approvalRequired": true
+}

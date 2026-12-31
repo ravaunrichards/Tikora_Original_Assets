@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-46",
+  "name": "Diamond Vanguard",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 46,
+    "tier": "Apex",
+    "thresholdCoins": 37500000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5573020,
+      "sha256": "80b50af5c18ef8b9c14b5a68e5d8488b7a4868d998883426ff8404daf1d3a33e"
+    },
+    "model.glb": {
+      "bytes": 459052,
+      "sha256": "34e012ee84c2860ef19109b9565edf66510b0fc60416c5a76e2bf69b4beaa206"
+    },
+    "preview.png": {
+      "bytes": 218829,
+      "sha256": "80d16b285c6902dc86fb77f2ceef0a5c211163dc42e42b8ca402bdef7692a698"
+    }
+  },
+  "approvalRequired": true
+}

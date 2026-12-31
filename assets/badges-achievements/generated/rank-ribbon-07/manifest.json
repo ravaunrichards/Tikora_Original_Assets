@@ -1,0 +1,31 @@
+{
+  "assetId": "rank-ribbon-07",
+  "name": "Vanguard Seven",
+  "collection": "ranking-ribbons",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "position": 7,
+    "color": [
+      0.68,
+      0.2,
+      0.27
+    ]
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5748428,
+      "sha256": "1f3800b81bf72fddcb1db5fc1bbfabb4b923d39c83a943d400c8e176deee1238"
+    },
+    "model.glb": {
+      "bytes": 220772,
+      "sha256": "c09a62a8b9fcb477bd17d4fb2e6d4ba36eb473496cea581a070d343ced433f91"
+    },
+    "preview.png": {
+      "bytes": 174833,
+      "sha256": "b71877fc0dcf227ad1504265691ea852e82ed3b7c8caaa8d38a293bce3e94558"
+    }
+  },
+  "approvalRequired": true
+}

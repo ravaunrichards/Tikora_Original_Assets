@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-01",
+  "name": "First Spark",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 1,
+    "tier": "Spark",
+    "thresholdCoins": 1
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 1534624,
+      "sha256": "717cca0e0e9a8f62f1fbfd317d8bda8e71b6fee637d2ae2ca7e152ae68132049"
+    },
+    "model.glb": {
+      "bytes": 385888,
+      "sha256": "b6dc824af0215776c123788b646dfa0fcbc1a7519837a895561d04f69779c310"
+    },
+    "preview.png": {
+      "bytes": 215901,
+      "sha256": "75d268ee45096da010e313412983c2c76de531a740c87406d98a64b85b6910da"
+    }
+  },
+  "approvalRequired": true
+}

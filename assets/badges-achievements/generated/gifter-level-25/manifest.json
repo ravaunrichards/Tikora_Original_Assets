@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-25",
+  "name": "Luminary Prime",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 25,
+    "tier": "Luminary",
+    "thresholdCoins": 144000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3851412,
+      "sha256": "56fefe61f23844785a848e5365fd7514d0e6f85529d9dcc3a71ea02480ba9434"
+    },
+    "model.glb": {
+      "bytes": 499696,
+      "sha256": "3806fdebe072cefe81c9c2eed033263027ba1e28b71037050d749eb6cf15e21b"
+    },
+    "preview.png": {
+      "bytes": 217759,
+      "sha256": "1df2b8a8692323b8f020471cdab15d1b94fcda4b10126e8a7360dc47e689d34d"
+    }
+  },
+  "approvalRequired": true
+}

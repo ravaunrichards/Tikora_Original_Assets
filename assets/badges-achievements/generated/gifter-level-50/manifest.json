@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-50",
+  "name": "Apex Eternal",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 50,
+    "tier": "Apex",
+    "thresholdCoins": 97500000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 6049668,
+      "sha256": "86aa7d3ed118b24108f9ab6b17aeff672ea9e1aced07763c39d3bf9ba26d16ea"
+    },
+    "model.glb": {
+      "bytes": 517808,
+      "sha256": "122648c467a700f13cf0fa2085dd7539b38f25d0a4b36104ec362126aa79c620"
+    },
+    "preview.png": {
+      "bytes": 219977,
+      "sha256": "5bfb3c9fb9de476939aef2aa401c70d6d32f6954128a8133b01af8b9dd16a049"
+    }
+  },
+  "approvalRequired": true
+}

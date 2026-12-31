@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-05",
+  "name": "Rising Fire",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 5,
+    "tier": "Spark",
+    "thresholdCoins": 56
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2418624,
+      "sha256": "9e40eaaa625b4e98bdd6f0de2f88137cb2c30df434a76635e919ca044cee3f54"
+    },
+    "model.glb": {
+      "bytes": 639940,
+      "sha256": "64d91341b0ac12e8b6b9c92b658da2594ba53ceecb1bfb8917cf23420e64e87a"
+    },
+    "preview.png": {
+      "bytes": 222662,
+      "sha256": "a5485544e710615e653cdc23c15904be860e51482ea44bb45bfd4482dc8e987e"
+    }
+  },
+  "approvalRequired": true
+}

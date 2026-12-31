@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-47",
+  "name": "Apex Radiance",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 47,
+    "tier": "Apex",
+    "thresholdCoins": 47500000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5794020,
+      "sha256": "38a04d52140ffb10b28e9ee69398a572c27b975ab85830459cf5c7aa6acbfc26"
+    },
+    "model.glb": {
+      "bytes": 502100,
+      "sha256": "aa9f34ed732584d9b263f77bbf744edbd40cabdee722d45480c07ef2fdc67f36"
+    },
+    "preview.png": {
+      "bytes": 221459,
+      "sha256": "89c7c9a98c629156a24c24b1385fee556feaa1ea08806815dd7bc86a8a231e07"
+    }
+  },
+  "approvalRequired": true
+}

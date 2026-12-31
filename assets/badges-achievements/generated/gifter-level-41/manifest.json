@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-41",
+  "name": "Skyward Oath",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 41,
+    "tier": "Ascendant",
+    "thresholdCoins": 11200000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 5214876,
+      "sha256": "15cf06ba749bc74734abf1dd6d1e3cef19a705e0cbacbcd7ffa4663f25317e6c"
+    },
+    "model.glb": {
+      "bytes": 501720,
+      "sha256": "ab13704b7210a70c08c5ad68f81c04946a62e104bd931c1739c59bd118062b97"
+    },
+    "preview.png": {
+      "bytes": 221176,
+      "sha256": "dcbf72b8106823f67e18424ff0b50c7fc791c2eccbccde97d5c3a47e7c4922a7"
+    }
+  },
+  "approvalRequired": true
+}

@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-13",
+  "name": "Crestbearer",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 13,
+    "tier": "Crest",
+    "thresholdCoins": 1920
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 2693008,
+      "sha256": "47cb20d5ae9f0cb03f214ddfcc6d063f776ec4495832a5e7c72e594ee165f7a4"
+    },
+    "model.glb": {
+      "bytes": 475240,
+      "sha256": "91467dfe5f5aec239b6291e56b13d6d1943bfd9f719f98801ae2eea56be3e46b"
+    },
+    "preview.png": {
+      "bytes": 217610,
+      "sha256": "19fd1624ffb5f80480495b134d26ef67568903331da0169056ea19a4f41d0a76"
+    }
+  },
+  "approvalRequired": true
+}

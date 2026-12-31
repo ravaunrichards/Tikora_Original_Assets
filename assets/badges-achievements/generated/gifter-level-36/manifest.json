@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-36",
+  "name": "Everlight",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 36,
+    "tier": "Eternal",
+    "thresholdCoins": 3230000
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 4449316,
+      "sha256": "2180aed1011dd8de2c757b60a139d6e60b9d8f13c292366ba7b780c5292f3100"
+    },
+    "model.glb": {
+      "bytes": 374788,
+      "sha256": "3091e3e1ee8b82272c38a2ac6bac4c9fd1b85e653628a724ec4a64ab5caa494a"
+    },
+    "preview.png": {
+      "bytes": 213746,
+      "sha256": "b13527f42b4fd31a0a60b64961ebcd5fc802b3af495e9fdcb3f1ba45c212107f"
+    }
+  },
+  "approvalRequired": true
+}

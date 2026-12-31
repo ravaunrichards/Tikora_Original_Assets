@@ -1,0 +1,28 @@
+{
+  "assetId": "gifter-level-21",
+  "name": "Starforged",
+  "collection": "gifter-badges",
+  "status": "prototype",
+  "generator": "tooling/blender/build_recognition_assets.py",
+  "metadata": {
+    "level": 21,
+    "tier": "Luminary",
+    "thresholdCoins": 39600
+  },
+  "blenderVersion": "4.0.2",
+  "deliverables": {
+    "source.blend": {
+      "bytes": 3374764,
+      "sha256": "61234da59935632f2801a45ac5e37d58b2924b299bada9e3b5ae1d084fcaf387"
+    },
+    "model.glb": {
+      "bytes": 442644,
+      "sha256": "5c49bf337e89bf8d05aa37f960ad44abcdddc4d41e85d4d14a287d883778ac93"
+    },
+    "preview.png": {
+      "bytes": 216091,
+      "sha256": "364bc0550cf85e62ba66ef4f375bc9c76a6801978d6fd9e04356cad8e9aa60ed"
+    }
+  },
+  "approvalRequired": true
+}
