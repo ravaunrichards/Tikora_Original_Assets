@@ -39,12 +39,6 @@ jobs:
       - name: Validate all GLB packages and checksums
         run: python3 tooling/validate_recognition_build.py
 
-      - name: Register concept packages in the asset catalogue
-        run: python3 tooling/register_recognition_assets.py
-
-      - name: Validate the complete original asset catalogue
-        run: python3 tooling/validate_library.py
-
       - name: Copy generated packages into their collection folders
         run: |
           set -euo pipefail
@@ -60,6 +54,11 @@ jobs:
             mkdir -p "${destination}"
             cp -a "build/recognition/ranking-ribbons/${asset_id}/." "${destination}/"
           done
+
+      - name: Register and validate catalogue concept records
+        run: |
+          python3 tooling/register_recognition_assets.py
+          python3 tooling/validate_library.py
 
       - name: Commit verified concept assets
         run: |
