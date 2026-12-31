@@ -22,7 +22,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install --yes blender python3-numpy libegl1 libgl1 libxrender1 libxi6 libxfixes3 libxxf86vm1
-      - name: Build 50 gifter crests and 10 rank ribbons
+      - name: Build 50 gifter crests, 10 rank ribbons and 8 original 3D gift families
         run: blender --background --factory-startup --python-exit-code 1 --python tooling/blender/build_recognition_assets.py
         env:
           PYTHONPATH: /usr/lib/python3/dist-packages
@@ -33,6 +33,8 @@ jobs:
           set -euo pipefail
           mkdir -p assets/badges-achievements/generated
           cp -a build/recognition/. assets/badges-achievements/generated/
+          mkdir -p assets/live-gifts/generated
+          cp -a build/gifts/. assets/live-gifts/generated/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/badges-achievements/generated/
@@ -40,6 +42,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: tikora-premium-recognition-prototypes
-          path: build/recognition/
+          path: |
+            build/recognition/
+            build/gifts/
           if-no-files-found: error
           retention-days: 30
