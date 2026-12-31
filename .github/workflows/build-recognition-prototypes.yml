@@ -2,7 +2,7 @@ name: Build TIKORA Premium Recognition Prototypes
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, feature/tikora-premium-recognition-system]
     paths:
       - "tooling/blender/build_recognition_assets.py"
       - "tooling/validate_recognition_assets.py"
