@@ -33,7 +33,7 @@ def label(txt,loc,size,m):
  o=bpy.data.objects.new("TIKORA | "+txt,c); bpy.context.collection.objects.link(o); o.location=loc; o.rotation_euler=(math.pi/2,0,0); apply(o,m)
 def scene_setup(name,scale=4.5):
  bpy.ops.object.select_all(action="SELECT"); bpy.ops.object.delete(use_global=False)
- s=bpy.context.scene; s.render.engine="BLENDER_EEVEE_NEXT"; s.eevee.taa_render_samples=24
+ s=bpy.context.scene; s.render.engine="BLENDER_EEVEE"; s.eevee.taa_render_samples=24
  s.render.resolution_x=512; s.render.resolution_y=512; s.render.image_settings.file_format="PNG"; s.render.image_settings.color_mode="RGBA"; s.render.film_transparent=True
  s.view_settings.view_transform="AgX"
  w=bpy.data.worlds.new(name+" world") if not bpy.data.worlds else bpy.data.worlds[0]; s.world=w; w.use_nodes=True; w.node_tree.nodes["Background"].inputs[0].default_value=(.012,.018,.03,1); w.node_tree.nodes["Background"].inputs[1].default_value=.35
@@ -77,7 +77,6 @@ def sha(p):
  return h.hexdigest()
 def package(aid,name,collection,metadata):
  folder=os.path.join(OUT,aid); os.makedirs(folder,exist_ok=True)
- scene_setup(name)
  if collection=="gifter-badges": build_badge(metadata["level"])
  else: build_ribbon(metadata["position"],name,metadata["color"])
  s=bpy.context.scene; s.render.filepath=os.path.join(folder,"preview.png")
