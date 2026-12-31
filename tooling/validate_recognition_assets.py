@@ -18,5 +18,23 @@ for aid,collection,num in expected:
  if glb.is_file():
   b=glb.read_bytes()
   if b[:4]!=b"glTF" or int.from_bytes(b[8:12],"little")!=len(b): errors.append(aid+": invalid GLB container")
+for index in range(1,9):
+ aid="gift-family-"+str(index).zfill(2)
+ d=root/"build"/"gifts"/aid
+ mf=d/"manifest.json"
+ if not mf.is_file(): errors.append(aid+": manifest missing"); continue
+ try: m=json.loads(mf.read_text())
+ except Exception as e: errors.append(aid+": invalid manifest "+str(e)); continue
+ if m.get("status")!="prototype" or m.get("collection")!="live-gifts": errors.append(aid+": invalid gift prototype status or collection")
+ if m.get("metadata",{}).get("familyIndex")!=index: errors.append(aid+": family metadata mismatch")
+ for fn in ("source.blend","model.glb","preview.png"):
+  p=d/fn
+  if not p.is_file() or p.stat().st_size<128: errors.append(aid+": missing/empty "+fn); continue
+  if hashlib.sha256(p.read_bytes()).hexdigest()!=m.get("deliverables",{}).get(fn,{}).get("sha256"): errors.append(aid+": checksum mismatch "+fn)
+ glb=d/"model.glb"
+ if glb.is_file():
+  b=glb.read_bytes()
+  if b[:4]!=b"glTF" or int.from_bytes(b[8:12],"little")!=len(b): errors.append(aid+": invalid GLB container")
+
 if errors: print("\n".join("FAIL "+e for e in errors)); sys.exit(1)
-print("PASS: 50 original gifter crests and 10 ranking ribbons; metadata, manifests, checksums and GLB headers verified.")
+print("PASS: 50 original gifter crests, 10 ranking ribbons and 8 original 3D gift families; metadata, manifests, checksums and GLB headers verified.")
