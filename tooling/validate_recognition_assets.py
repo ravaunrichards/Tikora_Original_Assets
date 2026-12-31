@@ -18,5 +18,5 @@ for aid,collection,num in expected:
  if glb.is_file():
   b=glb.read_bytes()
   if b[:4]!=b"glTF" or int.from_bytes(b[8:12],"little")!=len(b): errors.append(aid+": invalid GLB container")
-if errors: print("\\n".join("FAIL "+e for e in errors)); sys.exit(1)
+if errors: print("\n".join("FAIL "+e for e in errors)); sys.exit(1)
 print("PASS: 50 original gifter crests and 10 ranking ribbons; metadata, manifests, checksums and GLB headers verified.")
