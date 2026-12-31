@@ -1,4 +1,4 @@
-"""Generate original TIKORA gifter crest and rank ribbon prototypes with Blender."""
+"""Generate 50 original TIKORA gifter crests, 10 rank ribbons and 8 3D gift families."""
 import bpy, math, json, os, hashlib
 from mathutils import Vector
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),"..",".."))
