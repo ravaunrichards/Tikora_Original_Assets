@@ -72,7 +72,30 @@ jobs:
             git commit -m "Build 50 TIKORA gifter badges and 10 ranking ribbons"
           fi
           git fetch origin "${GITHUB_REF_NAME}"
-          git rebase "origin/${GITHUB_REF_NAME}"
+          if ! git rebase "origin/${GITHUB_REF_NAME}"; then
+            git rebase --abort
+            git reset --hard "origin/${GITHUB_REF_NAME}"
+            # A concurrent build may have published the same binary paths. Reapply this
+            # validated build on the latest branch tip instead of trying to merge binaries.
+            for level in $(seq -w 1 50); do
+              asset_id="gifter-badge-level-${level}"
+              destination="assets/badges-achievements/${asset_id}/prototype"
+              mkdir -p "${destination}"
+              cp -a "build/recognition/gifter-badges/${asset_id}/." "${destination}/"
+            done
+            for position in $(seq -w 1 10); do
+              asset_id="ranking-ribbon-position-${position}"
+              destination="assets/ranking-ribbons/${asset_id}/prototype"
+              mkdir -p "${destination}"
+              cp -a "build/recognition/ranking-ribbons/${asset_id}/." "${destination}/"
+            done
+            python3 tooling/register_recognition_assets.py
+            python3 tooling/validate_library.py
+            git add catalog/ASSET_CATALOG.json assets/badges-achievements/gifter-badge-level-*/prototype/ assets/ranking-ribbons/*/prototype/
+            if ! git diff --cached --quiet; then
+              git commit -m "Publish validated TIKORA recognition 3D concepts"
+            fi
+          fi
           git push origin "HEAD:${GITHUB_REF_NAME}"
 
       - name: Publish validated recognition package
