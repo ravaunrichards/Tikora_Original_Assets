@@ -27,6 +27,13 @@ for index in range(1,9):
  except Exception as e: errors.append(aid+": invalid manifest "+str(e)); continue
  if m.get("status")!="prototype" or m.get("collection")!="live-gifts": errors.append(aid+": invalid gift prototype status or collection")
  if m.get("metadata",{}).get("familyIndex")!=index: errors.append(aid+": family metadata mismatch")
+ variants=m.get("variants",[])
+ if len(variants)!=64: errors.append(aid+": expected 64 distinct 3D variants")
+ if len({item.get("variantSeed") for item in variants})!=64: errors.append(aid+": duplicate or missing variant seeds")
+ for item in variants:
+  p=d/item.get("file","")
+  if not p.is_file() or p.stat().st_size<128: errors.append(aid+": missing/empty "+str(item.get("file"))); continue
+  if hashlib.sha256(p.read_bytes()).hexdigest()!=item.get("sha256"): errors.append(aid+": variant checksum mismatch "+str(item.get("file")))
  for fn in ("source.blend","model.glb","preview.png"):
   p=d/fn
   if not p.is_file() or p.stat().st_size<128: errors.append(aid+": missing/empty "+fn); continue
@@ -37,4 +44,4 @@ for index in range(1,9):
   if b[:4]!=b"glTF" or int.from_bytes(b[8:12],"little")!=len(b): errors.append(aid+": invalid GLB container")
 
 if errors: print("\n".join("FAIL "+e for e in errors)); sys.exit(1)
-print("PASS: 50 original gifter crests, 10 ranking ribbons and 8 original 3D gift families; metadata, manifests, checksums and GLB headers verified.")
+print("PASS: 50 original gifter crests, 10 ranking ribbons and 8 original 3D gift families with 64 variants each; metadata, manifests, checksums and GLB headers verified.")
